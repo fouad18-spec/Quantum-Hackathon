@@ -1,11 +1,8 @@
-# Can quantum computing help a lunar lander decide?
+# Can a four-qubit quantum kernel learn to fly a lunar lander?
 
-**Q//Horizon 2026 Quantum Computing Hackathon.** We test two ways a small quantum computer could help a spacecraft:
+**Q//Horizon 2026 Quantum Computing Competition.** We built a quantum machine-learning classifier (a four-qubit fidelity kernel) and compared it fairly with a classical Gaussian (RBF) kernel on public expert-pilot data: from 8 lander sensor values, predict which of 4 engines the expert fires next. We then tested what changes the quantum result (entanglement, angle encoding, finite measurement shots), whether better classification means better flying, and where quantum does pay off (one-shot entangled sensing).
 
-- **Learn:** copy an expert pilot's engine commands from public LunarLander data, then fly.
-- **Sense:** after a computer restart, use one quick measurement to make one irreversible landing burn.
-
-Every quantum circuit is exactly simulated on a CPU (4–8 qubits) and compared with a matched classical baseline.
+Every quantum circuit is exactly simulated on a CPU (4–8 qubits) and checked against PennyLane.
 
 | Deliverable | File |
 |---|---|
@@ -16,14 +13,14 @@ Every quantum circuit is exactly simulated on a CPU (4–8 qubits) and compared 
 
 ## Results in one table
 
-| Question | Quantum | Classical | Takeaway |
+| Experiment | Quantum | Classical | Takeaway |
 |---|---:|---:|---|
-| Copy the expert (4-qubit kernel vs RBF, macro-F1, 1,024 rows) | 66.0% | **76.6%** | Classical wins by 10.6 pts; removing entanglement helps quantum (+2.8) |
+| **Main: classify expert actions** (4-qubit kernel vs RBF, test macro-F1, 1,024 training rows) | 66.0% | **76.6%** | Classical wins by 10.6 pts (95% CI 10.05–11.17), same learner and protocol |
+| Quantum ablation: remove entanglement (no CZ) | 68.8% | — | Entanglement hurt this feature map (+2.76 pts without it) |
 | Same kernel with 1,024 measurement shots per entry | 57.9% | — | Realistic measurement widens the gap |
-| Fly 40 LunarLander-v3 flights (Mirror Burn) | **37/40** | 32/40 | Imitation score did not predict landings |
-| 8-qubit variational pilot, 100 flights | 26% | **100%** | Classical network of the same size lands every time |
-| Emergency final burn, entangled vs best independent sensors | **85.94%** | 84.01% | +1.92 pts (95% CI +0.26 to +3.90), significant |
-| Same, at 95% sensor coherence | 82.64% | 84.01% | Noise erases the edge |
+| Fly 40 LunarLander-v3 flights with each classifier (Mirror Burn) | **37/40** | 32/40 | Classification score did not predict landings |
+| Trained 8-qubit variational classifier, 100 flights | 26% | **100%** | Why we chose a fixed kernel and a convex learner |
+| Where quantum helps: one-shot emergency burn, entangled vs best independent sensors | **85.94%** | 84.01% | +1.92 pts (95% CI +0.26 to +3.90), but erased by ~1–5% sensor noise |
 
 **Dataset:** [NathanGavenski/LunarLander-v2](https://huggingface.co/datasets/NathanGavenski/LunarLander-v2) (revision `dc78c086`), 383,994 expert transitions from 1,000 flights, split by whole flight into 800/100/100. The prepared data ship in `data/`, so no download is needed.
 
