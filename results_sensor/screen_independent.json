@@ -1,0 +1,35 @@
+{
+  "config": {
+    "columns": [
+      2,
+      3,
+      4
+    ],
+    "strength": 0.7,
+    "training_rows": 2048,
+    "screen_rows": 2048,
+    "sensor": "Three independent pure sensor qubits, RY(0.7*atan(z_i))|0>, one copy per decision",
+    "controls": "Optimized adaptive local projective measurement; optimal classical lookup decoder; all 6 measurement orders and 2 initializations",
+    "selection": "Measurement parameters and decoder fit on training rows only. Screening data used for early falsification, never confirmation."
+  },
+  "quantum_train_certificate": {
+    "solver": "optimal",
+    "seconds": 0.019045699999878707,
+    "train_lower": 0.541106575959934,
+    "train_upper": 0.5411065906931407,
+    "duality_gap": 1.473320609957085e-08
+  },
+  "quantum_screen_accuracy": 0.5467711721158786,
+  "classical_screen_accuracy": 0.5466803210981086,
+  "classical_train_accuracy": 0.5408529192056118,
+  "comparison": {
+    "difference": 9.08510177700168e-05,
+    "episode_bootstrap_ci95": [
+      -6.320118225359855e-05,
+      0.0002516950100327005
+    ],
+    "episodes": 100,
+    "note": "Exact expected one-copy accuracy; CI resamples complete episodes, conditional on training."
+  },
+  "classical_seconds": 5.091398199999276
+}

@@ -1,0 +1,113 @@
+{
+  "config": {
+    "columns": [
+      2,
+      3,
+      4,
+      5
+    ],
+    "strength": 0.7,
+    "copies": 2,
+    "sensor_qubits": 8,
+    "ancillas_max": 2,
+    "objective": "Equal weight for all four action classes; lateral speed, vertical speed, attitude and angular velocity"
+  },
+  "quantum_train": {
+    "solver": "optimal",
+    "seconds": 0.1321154999995997,
+    "objective": "balanced_accuracy",
+    "train_lower": 0.456939256865686,
+    "train_upper": 0.4569392704986024,
+    "duality_gap": 1.3632916406880469e-08
+  },
+  "product_train": {
+    "solver": "optimal",
+    "seconds": 8.406925000000228,
+    "objective": "balanced_accuracy",
+    "train_lower": 0.4160635135268496,
+    "train_upper": 0.4162540703578576,
+    "duality_gap": 0.00019055683100799303
+  },
+  "quantum_screen": {
+    "expected_accuracy": 0.4358230992344254,
+    "single_copy_sampled_accuracy": 0.4384765625,
+    "expected_confusion": [
+      [
+        351.58015698340563,
+        84.19184148256757,
+        93.9951346072122,
+        88.23286025335965
+      ],
+      [
+        39.87709403658804,
+        82.30024821163185,
+        44.32409624399963,
+        26.498560837699753
+      ],
+      [
+        170.8042073462009,
+        241.5421360126144,
+        367.29711077918967,
+        243.35654310155755
+      ],
+      [
+        40.918323800032454,
+        37.73525577565936,
+        43.95822872767517,
+        91.38819125787597
+      ]
+    ],
+    "expected_macro_f1": 0.39402479320695977,
+    "episodes": 100
+  },
+  "product_screen": {
+    "expected_accuracy": 0.4046246850082011,
+    "single_copy_sampled_accuracy": 0.41455078125,
+    "expected_confusion": [
+      [
+        337.88853679626266,
+        92.81491882549099,
+        94.38319451932573,
+        92.91335591142763
+      ],
+      [
+        48.82417422030027,
+        72.22760377563982,
+        43.54466383830565,
+        28.403553351162937
+      ],
+      [
+        226.2422972532171,
+        225.0613284670961,
+        338.164814715034,
+        233.53153237879044
+      ],
+      [
+        52.72545178906661,
+        35.16900141309696,
+        45.71514149101629,
+        80.39039960985912
+      ]
+    ],
+    "expected_macro_f1": 0.361383405914928,
+    "episodes": 100
+  },
+  "accuracy_comparison": {
+    "difference": 0.031198414226224266,
+    "episode_bootstrap_ci95": [
+      0.026704284222014655,
+      0.03556223253396098
+    ],
+    "episodes": 100,
+    "note": "Exact expected one-copy accuracy; CI resamples complete episodes, conditional on training."
+  },
+  "balanced_accuracy_comparison": {
+    "difference": 0.03855336506969388,
+    "episode_bootstrap_ci95": [
+      0.033212420249651806,
+      0.044289331789165026
+    ],
+    "episodes": 100,
+    "note": "Exact expected one-copy accuracy; CI resamples complete episodes, conditional on training."
+  }
+}

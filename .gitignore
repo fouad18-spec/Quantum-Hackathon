@@ -1,0 +1,15 @@
+# Local environments, downloads and credentials
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.test-tmp/
+*.log
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+data/hf_cache/
+data_stock/IBM_1min_unadjusted.csv

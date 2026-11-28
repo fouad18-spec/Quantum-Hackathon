@@ -1,0 +1,8 @@
+{
+  "burn_frames": 8,
+  "delay_frames": 6,
+  "horizon_frames": 300,
+  "control": "One selection between early and delayed equal-budget final burns, followed by no more main-engine fuel",
+  "lateral": "Identical lateral stabilizer for both schedules",
+  "grid": "Predeclared mechanistic screen, synthetic states; no ML training or quantum comparison"
+}

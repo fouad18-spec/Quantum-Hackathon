@@ -1,0 +1,29 @@
+{
+  "protocol": {
+    "cases": 256,
+    "seed": 773,
+    "source": "Reserved confirmation source episodes",
+    "models": "Frozen models.npz from 128 training cases; no refitting",
+    "primary": "Difference in expected mission landing probability, episode-cluster bootstrap 95% CI",
+    "stopping": "One confirmation only; reject significant-advantage claim if interval contains zero",
+    "measurement": "Exact Born expectation over one simultaneous sensing window; no probabilities supplied to controller"
+  },
+  "cases": 256,
+  "source_episodes": 86,
+  "quantum_expected_landing_rate": 0.8593663731385656,
+  "optimized_independent_probe_expected_landing_rate": 0.840122647711971,
+  "always_early_landing_rate": 0.37109375,
+  "always_late_landing_rate": 0.83203125,
+  "perfect_observation_landing_ceiling": 0.90625,
+  "comparison": {
+    "difference": 0.01924372542659461,
+    "episode_bootstrap_ci95": [
+      0.0026047725896483453,
+      0.03904017970960709
+    ],
+    "episodes": 86,
+    "note": "Expected mission landing probability; CI resamples source episodes, conditional on frozen training."
+  },
+  "significant": true,
+  "scope": "Numerically optimized pure-product preparation and exact joint measurement; no universal classical bound or quantum hardware claim"
+}

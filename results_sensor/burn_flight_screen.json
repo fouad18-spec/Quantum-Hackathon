@@ -1,0 +1,206 @@
+{
+  "quantum": {
+    "mean_reward": 226.93333472202778,
+    "landing_rate": 1.0,
+    "episodes": [
+      {
+        "seed": 4000,
+        "reward": 215.13985972462189,
+        "length": 565,
+        "outcome": "landed"
+      },
+      {
+        "seed": 4001,
+        "reward": 228.99807908048294,
+        "length": 503,
+        "outcome": "landed"
+      },
+      {
+        "seed": 4002,
+        "reward": 247.83945158388894,
+        "length": 481,
+        "outcome": "landed"
+      },
+      {
+        "seed": 4003,
+        "reward": 240.77047048542275,
+        "length": 462,
+        "outcome": "landed"
+      },
+      {
+        "seed": 4004,
+        "reward": 230.00557025954254,
+        "length": 519,
+        "outcome": "landed"
+      },
+      {
+        "seed": 4005,
+        "reward": 238.03648697084628,
+        "length": 471,
+        "outcome": "landed"
+      },
+      {
+        "seed": 4006,
+        "reward": 207.39950730284056,
+        "length": 504,
+        "outcome": "landed"
+      },
+      {
+        "seed": 4007,
+        "reward": 226.25285635371839,
+        "length": 530,
+        "outcome": "landed"
+      },
+      {
+        "seed": 4008,
+        "reward": 235.87617629409255,
+        "length": 497,
+        "outcome": "landed"
+      },
+      {
+        "seed": 4009,
+        "reward": 258.92918428395103,
+        "length": 456,
+        "outcome": "landed"
+      },
+      {
+        "seed": 4010,
+        "reward": 224.82385297488852,
+        "length": 489,
+        "outcome": "landed"
+      },
+      {
+        "seed": 4011,
+        "reward": 219.96256703874394,
+        "length": 512,
+        "outcome": "landed"
+      },
+      {
+        "seed": 4012,
+        "reward": 240.7244159390495,
+        "length": 488,
+        "outcome": "landed"
+      },
+      {
+        "seed": 4013,
+        "reward": 227.11438043100057,
+        "length": 534,
+        "outcome": "landed"
+      },
+      {
+        "seed": 4014,
+        "reward": 191.32081521559692,
+        "length": 521,
+        "outcome": "landed"
+      },
+      {
+        "seed": 4015,
+        "reward": 197.73968161375697,
+        "length": 480,
+        "outcome": "landed"
+      }
+    ]
+  },
+  "product_joint": {
+    "mean_reward": -68.97517145118445,
+    "landing_rate": 0.0625,
+    "episodes": [
+      {
+        "seed": 4000,
+        "reward": -199.04707853089633,
+        "length": 1000,
+        "outcome": "timeout"
+      },
+      {
+        "seed": 4001,
+        "reward": -112.0382478458419,
+        "length": 1000,
+        "outcome": "timeout"
+      },
+      {
+        "seed": 4002,
+        "reward": 174.886770439145,
+        "length": 887,
+        "outcome": "landed"
+      },
+      {
+        "seed": 4003,
+        "reward": -43.33695775726203,
+        "length": 1000,
+        "outcome": "timeout"
+      },
+      {
+        "seed": 4004,
+        "reward": -62.85680803479059,
+        "length": 1000,
+        "outcome": "timeout"
+      },
+      {
+        "seed": 4005,
+        "reward": -39.6045210854316,
+        "length": 1000,
+        "outcome": "timeout"
+      },
+      {
+        "seed": 4006,
+        "reward": -55.59365365439419,
+        "length": 1000,
+        "outcome": "timeout"
+      },
+      {
+        "seed": 4007,
+        "reward": -150.5098927388058,
+        "length": 1000,
+        "outcome": "timeout"
+      },
+      {
+        "seed": 4008,
+        "reward": -75.1941555835328,
+        "length": 1000,
+        "outcome": "timeout"
+      },
+      {
+        "seed": 4009,
+        "reward": 2.3495697859428826,
+        "length": 1000,
+        "outcome": "timeout"
+      },
+      {
+        "seed": 4010,
+        "reward": -68.20571445535664,
+        "length": 1000,
+        "outcome": "timeout"
+      },
+      {
+        "seed": 4011,
+        "reward": -96.90392683128111,
+        "length": 1000,
+        "outcome": "timeout"
+      },
+      {
+        "seed": 4012,
+        "reward": -27.795571783197907,
+        "length": 1000,
+        "outcome": "timeout"
+      },
+      {
+        "seed": 4013,
+        "reward": -52.203857290900594,
+        "length": 1000,
+        "outcome": "timeout"
+      },
+      {
+        "seed": 4014,
+        "reward": -133.46929790012268,
+        "length": 1000,
+        "outcome": "timeout"
+      },
+      {
+        "seed": 4015,
+        "reward": -164.07939995222497,
+        "length": 1000,
+        "outcome": "timeout"
+      }
+    ]
+  }
+}

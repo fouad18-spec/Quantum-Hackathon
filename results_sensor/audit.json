@@ -1,0 +1,55 @@
+{
+  "status": "Single-exposure classifier advantage confirmed; significant full-controller advantage not achieved",
+  "classification": {
+    "frozen": {
+      "candidate": "burn_s0.4",
+      "strength": 0.4,
+      "copies": 4,
+      "columns": [
+        1,
+        3
+      ],
+      "training": "Same fixed 1635 public burn/coast examples, no further fit",
+      "confirmation": "Original test episodes, not previously used in this sensor search",
+      "flight_protocol": {
+        "first_look": 32,
+        "max_episodes": 100,
+        "start_seed": 5000,
+        "alpha_per_look": 0.025,
+        "comparison": "Frozen quantum controller vs learned-dynamics classical observer",
+        "stop": "Stop for a clear failure or a two-sided paired exact sign-test p<.025 with positive reward difference. Otherwise extend to at most 100 episodes."
+      }
+    },
+    "rows": 30228,
+    "episodes": 100,
+    "quantum_accuracy": 0.7667266670782124,
+    "product_joint_accuracy": 0.7008497449738919,
+    "comparison": {
+      "difference": 0.06587692210432035,
+      "episode_bootstrap_ci95": [
+        0.06345017192449864,
+        0.06838182028176876
+      ],
+      "episodes": 100,
+      "note": "Exact expected one-copy accuracy; CI resamples complete episodes, conditional on training."
+    },
+    "product_confirmation_oracle_accuracy": 0.7014370673246655,
+    "gap_above_product_oracle": 0.06528959975354687
+  },
+  "flight_stage1": {
+    "episodes": 32,
+    "quantum_landing_rate": 0.96875,
+    "classical_memory_landing_rate": 0.9375,
+    "quantum_mean_reward": 222.68052503140018,
+    "classical_memory_mean_reward": 226.94813272093086,
+    "paired_reward_difference": -4.267607689530657,
+    "paired_reward_ci95_descriptive": [
+      -28.10770327119184,
+      21.55407925149473
+    ],
+    "quantum_only_successes": 2,
+    "classical_only_successes": 1,
+    "paired_success_exact_two_sided_p": 1.0,
+    "decision": "Stop at futility; no extension to 100 flights justified."
+  }
+}

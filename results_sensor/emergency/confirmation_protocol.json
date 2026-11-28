@@ -1,0 +1,9 @@
+{
+  "cases": 256,
+  "seed": 773,
+  "source": "Reserved confirmation source episodes",
+  "models": "Frozen models.npz from 128 training cases; no refitting",
+  "primary": "Difference in expected mission landing probability, episode-cluster bootstrap 95% CI",
+  "stopping": "One confirmation only; reject significant-advantage claim if interval contains zero",
+  "measurement": "Exact Born expectation over one simultaneous sensing window; no probabilities supplied to controller"
+}

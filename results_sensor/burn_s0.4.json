@@ -1,0 +1,26 @@
+{
+  "config": {
+    "columns": [
+      1,
+      3
+    ],
+    "copies": 4,
+    "strength": 0.4,
+    "sensing_qubits": 8,
+    "task": "Vertical burn/coast sub-policy, expert labels 0 and 2; identical independent attitude stabilizer used in flight",
+    "readout": "Learned binary projective measurement, no additional readout ancilla required"
+  },
+  "train_rows": 1635,
+  "screen_rows": 1641,
+  "quantum_accuracy": 0.7655655742818043,
+  "product_joint_accuracy": 0.6988233062945906,
+  "comparison": {
+    "difference": 0.06674226798721368,
+    "episode_bootstrap_ci95": [
+      0.06093876388375292,
+      0.07262502798125763
+    ],
+    "episodes": 100,
+    "note": "Exact expected one-copy accuracy; CI resamples complete episodes, conditional on training."
+  }
+}

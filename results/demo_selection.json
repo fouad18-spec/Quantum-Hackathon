@@ -1,0 +1,7 @@
+{
+  "rule": "First seed per available outcome category in the fixed test order",
+  "categories": {
+    "different": 1000,
+    "both_land": 1002
+  }
+}

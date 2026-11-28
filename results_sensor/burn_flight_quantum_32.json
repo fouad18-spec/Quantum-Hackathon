@@ -1,0 +1,200 @@
+{
+  "quantum": {
+    "mean_reward": 222.68052503140018,
+    "landing_rate": 0.96875,
+    "episodes": [
+      {
+        "seed": 5000,
+        "reward": 212.6212363958219,
+        "length": 510,
+        "outcome": "landed"
+      },
+      {
+        "seed": 5001,
+        "reward": 213.86260583775322,
+        "length": 566,
+        "outcome": "landed"
+      },
+      {
+        "seed": 5002,
+        "reward": 13.953021624201853,
+        "length": 364,
+        "outcome": "failure"
+      },
+      {
+        "seed": 5003,
+        "reward": 248.5241688861247,
+        "length": 517,
+        "outcome": "landed"
+      },
+      {
+        "seed": 5004,
+        "reward": 217.0633522378075,
+        "length": 482,
+        "outcome": "landed"
+      },
+      {
+        "seed": 5005,
+        "reward": 245.50306238073637,
+        "length": 519,
+        "outcome": "landed"
+      },
+      {
+        "seed": 5006,
+        "reward": 248.17846272350033,
+        "length": 486,
+        "outcome": "landed"
+      },
+      {
+        "seed": 5007,
+        "reward": 217.2637770223028,
+        "length": 499,
+        "outcome": "landed"
+      },
+      {
+        "seed": 5008,
+        "reward": 246.6827021927511,
+        "length": 487,
+        "outcome": "landed"
+      },
+      {
+        "seed": 5009,
+        "reward": 259.8833889878395,
+        "length": 446,
+        "outcome": "landed"
+      },
+      {
+        "seed": 5010,
+        "reward": 235.06144202203356,
+        "length": 472,
+        "outcome": "landed"
+      },
+      {
+        "seed": 5011,
+        "reward": 212.3137539255967,
+        "length": 509,
+        "outcome": "landed"
+      },
+      {
+        "seed": 5012,
+        "reward": 258.98581783801285,
+        "length": 467,
+        "outcome": "landed"
+      },
+      {
+        "seed": 5013,
+        "reward": 201.59566218061929,
+        "length": 516,
+        "outcome": "landed"
+      },
+      {
+        "seed": 5014,
+        "reward": 238.93064287119978,
+        "length": 508,
+        "outcome": "landed"
+      },
+      {
+        "seed": 5015,
+        "reward": 222.66085913433125,
+        "length": 509,
+        "outcome": "landed"
+      },
+      {
+        "seed": 5016,
+        "reward": 211.95366446346304,
+        "length": 519,
+        "outcome": "landed"
+      },
+      {
+        "seed": 5017,
+        "reward": 240.95929391316227,
+        "length": 533,
+        "outcome": "landed"
+      },
+      {
+        "seed": 5018,
+        "reward": 197.11826872679214,
+        "length": 544,
+        "outcome": "landed"
+      },
+      {
+        "seed": 5019,
+        "reward": 224.22616439416413,
+        "length": 480,
+        "outcome": "landed"
+      },
+      {
+        "seed": 5020,
+        "reward": 249.74487743209912,
+        "length": 536,
+        "outcome": "landed"
+      },
+      {
+        "seed": 5021,
+        "reward": 275.2228293588139,
+        "length": 479,
+        "outcome": "landed"
+      },
+      {
+        "seed": 5022,
+        "reward": 205.60525642580853,
+        "length": 525,
+        "outcome": "landed"
+      },
+      {
+        "seed": 5023,
+        "reward": 220.83135559573986,
+        "length": 511,
+        "outcome": "landed"
+      },
+      {
+        "seed": 5024,
+        "reward": 230.3263633965646,
+        "length": 515,
+        "outcome": "landed"
+      },
+      {
+        "seed": 5025,
+        "reward": 234.4481931784818,
+        "length": 501,
+        "outcome": "landed"
+      },
+      {
+        "seed": 5026,
+        "reward": 219.87209690808618,
+        "length": 519,
+        "outcome": "landed"
+      },
+      {
+        "seed": 5027,
+        "reward": 189.3178200056496,
+        "length": 508,
+        "outcome": "landed"
+      },
+      {
+        "seed": 5028,
+        "reward": 228.271644619144,
+        "length": 518,
+        "outcome": "landed"
+      },
+      {
+        "seed": 5029,
+        "reward": 257.9268977544861,
+        "length": 538,
+        "outcome": "landed"
+      },
+      {
+        "seed": 5030,
+        "reward": 183.57366506074922,
+        "length": 534,
+        "outcome": "landed"
+      },
+      {
+        "seed": 5031,
+        "reward": 263.29445351096945,
+        "length": 440,
+        "outcome": "landed"
+      }
+    ]
+  }
+}

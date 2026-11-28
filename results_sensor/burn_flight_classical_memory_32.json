@@ -1,0 +1,214 @@
+{
+  "configuration": {
+    "sensing_qubits": 8,
+    "exposures_per_frame": 1,
+    "sensor_readings": "Four independent X-basis readings of height and vertical velocity",
+    "observer": "Particle filter with dynamics fitted on training trajectories and own prior commands",
+    "policy": "HGB trained on true height/vertical-speed inputs from the identical public burn/coast training subset; applied to the inferred state distribution",
+    "particles": 512,
+    "dynamics_coefficients": [
+      -0.02667337122445637,
+      0.04662180819102915,
+      0.00011534542356420143,
+      -3.638309856070208e-05
+    ],
+    "process_std": 0.010128330367843963,
+    "readout_resource": "Same eight conventional probes per frame; past outcomes stored in classical memory"
+  },
+  "mean_reward": 226.94813272093086,
+  "landing_rate": 0.9375,
+  "episodes": [
+    {
+      "seed": 5000,
+      "reward": 228.7466937224782,
+      "length": 423,
+      "outcome": "landed"
+    },
+    {
+      "seed": 5001,
+      "reward": 231.44767687517285,
+      "length": 448,
+      "outcome": "landed"
+    },
+    {
+      "seed": 5002,
+      "reward": 245.80562202549328,
+      "length": 463,
+      "outcome": "landed"
+    },
+    {
+      "seed": 5003,
+      "reward": 21.34724683852447,
+      "length": 382,
+      "outcome": "failure"
+    },
+    {
+      "seed": 5004,
+      "reward": 230.56029523188388,
+      "length": 399,
+      "outcome": "landed"
+    },
+    {
+      "seed": 5005,
+      "reward": 262.7254904585145,
+      "length": 461,
+      "outcome": "landed"
+    },
+    {
+      "seed": 5006,
+      "reward": 251.12020311923885,
+      "length": 451,
+      "outcome": "landed"
+    },
+    {
+      "seed": 5007,
+      "reward": 236.82241957838917,
+      "length": 403,
+      "outcome": "landed"
+    },
+    {
+      "seed": 5008,
+      "reward": 262.1398597136272,
+      "length": 420,
+      "outcome": "landed"
+    },
+    {
+      "seed": 5009,
+      "reward": 266.036215581837,
+      "length": 411,
+      "outcome": "landed"
+    },
+    {
+      "seed": 5010,
+      "reward": 242.970764906299,
+      "length": 445,
+      "outcome": "landed"
+    },
+    {
+      "seed": 5011,
+      "reward": 225.85690181082853,
+      "length": 454,
+      "outcome": "landed"
+    },
+    {
+      "seed": 5012,
+      "reward": 269.3030975812252,
+      "length": 348,
+      "outcome": "landed"
+    },
+    {
+      "seed": 5013,
+      "reward": 218.51072355278444,
+      "length": 404,
+      "outcome": "landed"
+    },
+    {
+      "seed": 5014,
+      "reward": 252.4114143138705,
+      "length": 411,
+      "outcome": "landed"
+    },
+    {
+      "seed": 5015,
+      "reward": 228.64506251379515,
+      "length": 455,
+      "outcome": "landed"
+    },
+    {
+      "seed": 5016,
+      "reward": 225.31607823517624,
+      "length": 462,
+      "outcome": "landed"
+    },
+    {
+      "seed": 5017,
+      "reward": 257.3679517219866,
+      "length": 466,
+      "outcome": "landed"
+    },
+    {
+      "seed": 5018,
+      "reward": 204.29084459925951,
+      "length": 457,
+      "outcome": "landed"
+    },
+    {
+      "seed": 5019,
+      "reward": 241.02322482817243,
+      "length": 413,
+      "outcome": "landed"
+    },
+    {
+      "seed": 5020,
+      "reward": 260.95827945994597,
+      "length": 449,
+      "outcome": "landed"
+    },
+    {
+      "seed": 5021,
+      "reward": 22.859372818677585,
+      "length": 339,
+      "outcome": "failure"
+    },
+    {
+      "seed": 5022,
+      "reward": 228.5422747844055,
+      "length": 363,
+      "outcome": "landed"
+    },
+    {
+      "seed": 5023,
+      "reward": 225.1982699908491,
+      "length": 514,
+      "outcome": "landed"
+    },
+    {
+      "seed": 5024,
+      "reward": 256.55428783466243,
+      "length": 396,
+      "outcome": "landed"
+    },
+    {
+      "seed": 5025,
+      "reward": 245.34558939749488,
+      "length": 416,
+      "outcome": "landed"
+    },
+    {
+      "seed": 5026,
+      "reward": 241.27461179820264,
+      "length": 400,
+      "outcome": "landed"
+    },
+    {
+      "seed": 5027,
+      "reward": 196.2115974731818,
+      "length": 452,
+      "outcome": "landed"
+    },
+    {
+      "seed": 5028,
+      "reward": 247.46889750568167,
+      "length": 419,
+      "outcome": "landed"
+    },
+    {
+      "seed": 5029,
+      "reward": 275.4078637135861,
+      "length": 468,
+      "outcome": "landed"
+    },
+    {
+      "seed": 5030,
+      "reward": 200.119734954448,
+      "length": 402,
+      "outcome": "landed"
+    },
+    {
+      "seed": 5031,
+      "reward": 259.95168013009504,
+      "length": 421,
+      "outcome": "landed"
+    }
+  ]
+}

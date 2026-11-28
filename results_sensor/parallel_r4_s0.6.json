@@ -1,0 +1,45 @@
+{
+  "config": {
+    "columns": [
+      3,
+      4
+    ],
+    "strength": 0.6,
+    "copies_per_signal": 4,
+    "sensing_qubits": 8,
+    "readout_ancillas_max": 2,
+    "deadline": "One simultaneous exposure per probe; repeated sequential exposures would exceed the time budget",
+    "signals": "vertical velocity and attitude, standardized on training episodes, phase=strength*atan(z)",
+    "quantum_preparation": "GHZ within each equal-signal sensor group",
+    "conventional_preparation": "Independent equatorial probes, same sensor count and interaction strength",
+    "physical_status": "Proposed ideal sensing model, not existing LunarLander observations or flight hardware"
+  },
+  "quantum_train_certificate": {
+    "solver": "optimal",
+    "seconds": 0.015290800000002491,
+    "train_lower": 0.6054569297368068,
+    "train_upper": 0.6054569461274942,
+    "duality_gap": 1.6384528733759396e-08
+  },
+  "product_train_certificate": {
+    "solver": "optimal",
+    "seconds": 0.8059452999996211,
+    "train_lower": 0.5839546186458296,
+    "train_upper": 0.5839546520133629,
+    "duality_gap": 3.3340397997960736e-08
+  },
+  "quantum_screen_accuracy": 0.6070469322047903,
+  "product_joint_screen_accuracy": 0.5867669276601526,
+  "product_screen_oracle_upper": 0.5870991001038796,
+  "gap_above_product_screen_oracle": 0.01994783210091078,
+  "comparison": {
+    "difference": 0.02028000454463774,
+    "episode_bootstrap_ci95": [
+      0.01344070443648057,
+      0.026694702497112786
+    ],
+    "episodes": 100,
+    "note": "Exact expected one-copy accuracy; CI resamples complete episodes, conditional on training."
+  },
+  "warning": "Product joint decoder permits entangling readout and is stronger than the classical readout class for this specified probe preparation. No bound over arbitrary product-state preparations or repeated observations is claimed."
+}

@@ -1,0 +1,58 @@
+{
+  "linear": {
+    "mean_reward_difference_vs_mlp": 0.6531796640337688,
+    "paired_episode_ci95": [
+      -2.2063699491109845,
+      2.750319406640887
+    ]
+  },
+  "tiny_mlp": {
+    "mean_reward_difference_vs_mlp": -12.160498981821583,
+    "paired_episode_ci95": [
+      -32.72187129810753,
+      0.7236771274277188
+    ]
+  },
+  "mlp": {
+    "mean_reward_difference_vs_mlp": 0.0,
+    "paired_episode_ci95": [
+      0.0,
+      0.0
+    ]
+  },
+  "q1": {
+    "mean_reward_difference_vs_mlp": -800.2569809918709,
+    "paired_episode_ci95": [
+      -835.8972770014458,
+      -767.3871380355715
+    ]
+  },
+  "q2": {
+    "mean_reward_difference_vs_mlp": -772.5892812306,
+    "paired_episode_ci95": [
+      -835.7165131789585,
+      -710.858693499017
+    ]
+  },
+  "q3": {
+    "mean_reward_difference_vs_mlp": -827.486934078416,
+    "paired_episode_ci95": [
+      -931.8198869714271,
+      -743.2068791577373
+    ]
+  },
+  "matched_mlp": {
+    "mean_reward_difference_vs_mlp": 0.2386725021820908,
+    "paired_episode_ci95": [
+      -1.1219704202464402,
+      1.6153406145173588
+    ]
+  },
+  "q4": {
+    "mean_reward_difference_vs_mlp": -462.2231451651746,
+    "paired_episode_ci95": [
+      -551.8087538175484,
+      -378.2687608977452
+    ]
+  }
+}

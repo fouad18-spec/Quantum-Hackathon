@@ -1,0 +1,14 @@
+torch>=2.9,<3
+numpy>=2.3,<3
+datasets>=4.4,<5
+huggingface-hub>=0.36,<1
+gymnasium==1.4.0
+Box2D==2.3.10
+pygame-ce==2.5.8
+scikit-learn>=1.7,<2
+matplotlib>=3.10,<4
+imageio>=2.37,<3
+imageio-ffmpeg>=0.6,<1
+pennylane==0.45.1
+pytest>=9,<10
+markdown-it-py>=4,<5

@@ -1,0 +1,36 @@
+{
+  "frozen": {
+    "candidate": "burn_s0.4",
+    "strength": 0.4,
+    "copies": 4,
+    "columns": [
+      1,
+      3
+    ],
+    "training": "Same fixed 1635 public burn/coast examples, no further fit",
+    "confirmation": "Original test episodes, not previously used in this sensor search",
+    "flight_protocol": {
+      "first_look": 32,
+      "max_episodes": 100,
+      "start_seed": 5000,
+      "alpha_per_look": 0.025,
+      "comparison": "Frozen quantum controller vs learned-dynamics classical observer",
+      "stop": "Stop for a clear failure or a two-sided paired exact sign-test p<.025 with positive reward difference. Otherwise extend to at most 100 episodes."
+    }
+  },
+  "rows": 30228,
+  "episodes": 100,
+  "quantum_accuracy": 0.7667266670782124,
+  "product_joint_accuracy": 0.7008497449738919,
+  "comparison": {
+    "difference": 0.06587692210432035,
+    "episode_bootstrap_ci95": [
+      0.06345017192449864,
+      0.06838182028176876
+    ],
+    "episodes": 100,
+    "note": "Exact expected one-copy accuracy; CI resamples complete episodes, conditional on training."
+  },
+  "product_confirmation_oracle_accuracy": 0.7014370673246655,
+  "gap_above_product_oracle": 0.06528959975354687
+}

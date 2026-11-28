@@ -1,0 +1,8486 @@
+{
+  "data_sha256": "08528c7e3abc0f3023080adf1a62bc37dbf6ee321d273f8da4f467b96ee9b0c7",
+  "train_rows": 1024,
+  "validation_rows": 4096,
+  "test_rows": 38241,
+  "test_episodes": 100,
+  "seeds": [
+    7,
+    17,
+    27
+  ],
+  "scales": [
+    0.3,
+    0.6,
+    1.0
+  ],
+  "ridges": [
+    0.003,
+    0.03,
+    0.3
+  ],
+  "models": {
+    "rbf": {
+      "runs": {
+        "baseline": [
+          {
+            "seed": 7,
+            "scale": 0.6,
+            "ridge": 0.003,
+            "validation_macro_f1": 0.7710785276310295,
+            "macro_f1": 0.7642875903986474,
+            "recall": [
+              0.8320651687404887,
+              0.6427676109300576,
+              0.9540851130818072,
+              0.5236083499005965
+            ],
+            "mirror_action_disagreement": 0.361328125,
+            "confusion": [
+              [
+                9295,
+                283,
+                1204,
+                389
+              ],
+              [
+                709,
+                2564,
+                678,
+                38
+              ],
+              [
+                232,
+                449,
+                18182,
+                194
+              ],
+              [
+                908,
+                140,
+                869,
+                2107
+              ]
+            ]
+          },
+          {
+            "seed": 17,
+            "scale": 0.6,
+            "ridge": 0.003,
+            "validation_macro_f1": 0.7637464677487699,
+            "macro_f1": 0.7704568869716469,
+            "recall": [
+              0.8392265687941992,
+              0.5863624968663825,
+              0.959804796137902,
+              0.5670974155069582
+            ],
+            "mirror_action_disagreement": 0.40576171875,
+            "confusion": [
+              [
+                9375,
+                297,
+                1273,
+                226
+              ],
+              [
+                770,
+                2339,
+                792,
+                88
+              ],
+              [
+                251,
+                303,
+                18291,
+                212
+              ],
+              [
+                952,
+                54,
+                736,
+                2282
+              ]
+            ]
+          },
+          {
+            "seed": 27,
+            "scale": 0.6,
+            "ridge": 0.03,
+            "validation_macro_f1": 0.7681930708476759,
+            "macro_f1": 0.7639365834351807,
+            "recall": [
+              0.8471041088532808,
+              0.6492855352218602,
+              0.9728183869444299,
+              0.4572564612326044
+            ],
+            "mirror_action_disagreement": 0.42431640625,
+            "confusion": [
+              [
+                9463,
+                330,
+                1187,
+                191
+              ],
+              [
+                691,
+                2590,
+                695,
+                13
+              ],
+              [
+                93,
+                273,
+                18539,
+                152
+              ],
+              [
+                1090,
+                157,
+                937,
+                1840
+              ]
+            ]
+          }
+        ],
+        "score_average": [
+          {
+            "seed": 7,
+            "scale": 0.6,
+            "ridge": 0.003,
+            "validation_macro_f1": 0.6210921950710974,
+            "macro_f1": 0.6205951372809425,
+            "recall": [
+              0.7797869483484021,
+              0.5901228378039609,
+              0.7792412236973291,
+              0.3635685884691849
+            ],
+            "mirror_action_disagreement": 0.0,
+            "confusion": [
+              [
+                8711,
+                271,
+                1428,
+                761
+              ],
+              [
+                748,
+                2354,
+                668,
+                219
+              ],
+              [
+                779,
+                2786,
+                14850,
+                642
+              ],
+              [
+                718,
+                68,
+                1775,
+                1463
+              ]
+            ]
+          },
+          {
+            "seed": 17,
+            "scale": 0.6,
+            "ridge": 0.03,
+            "validation_macro_f1": 0.5995734452541434,
+            "macro_f1": 0.5996740224234098,
+            "recall": [
+              0.8103124160773432,
+              0.4497367761343695,
+              0.7848559584404681,
+              0.3136182902584493
+            ],
+            "mirror_action_disagreement": 0.0,
+            "confusion": [
+              [
+                9052,
+                132,
+                1440,
+                547
+              ],
+              [
+                1323,
+                1794,
+                763,
+                109
+              ],
+              [
+                2076,
+                1682,
+                14957,
+                342
+              ],
+              [
+                695,
+                27,
+                2040,
+                1262
+              ]
+            ]
+          },
+          {
+            "seed": 27,
+            "scale": 0.6,
+            "ridge": 0.03,
+            "validation_macro_f1": 0.6092814370691186,
+            "macro_f1": 0.6112271831580798,
+            "recall": [
+              0.8120132485900994,
+              0.5314615191777388,
+              0.7867450280736737,
+              0.3101391650099404
+            ],
+            "mirror_action_disagreement": 0.0,
+            "confusion": [
+              [
+                9071,
+                59,
+                1328,
+                713
+              ],
+              [
+                1095,
+                2120,
+                667,
+                107
+              ],
+              [
+                1368,
+                2235,
+                14993,
+                461
+              ],
+              [
+                722,
+                52,
+                2002,
+                1248
+              ]
+            ]
+          }
+        ],
+        "reflection_kernel": [
+          {
+            "seed": 7,
+            "scale": 0.6,
+            "ridge": 0.003,
+            "validation_macro_f1": 0.6844027762367341,
+            "macro_f1": 0.6805315562462597,
+            "recall": [
+              0.7934831259511235,
+              0.5216846327400351,
+              0.9184026866768117,
+              0.39835984095427435
+            ],
+            "mirror_action_disagreement": 0.0,
+            "confusion": [
+              [
+                8864,
+                162,
+                1490,
+                655
+              ],
+              [
+                937,
+                2081,
+                837,
+                134
+              ],
+              [
+                316,
+                850,
+                17502,
+                389
+              ],
+              [
+                660,
+                92,
+                1669,
+                1603
+              ]
+            ]
+          },
+          {
+            "seed": 17,
+            "scale": 0.6,
+            "ridge": 0.003,
+            "validation_macro_f1": 0.6951087253738523,
+            "macro_f1": 0.6946354041644037,
+            "recall": [
+              0.8237400411780503,
+              0.4993732765104036,
+              0.9214986619090099,
+              0.41998011928429424
+            ],
+            "mirror_action_disagreement": 0.0,
+            "confusion": [
+              [
+                9202,
+                177,
+                1396,
+                396
+              ],
+              [
+                986,
+                1992,
+                913,
+                98
+              ],
+              [
+                478,
+                714,
+                17561,
+                304
+              ],
+              [
+                743,
+                34,
+                1557,
+                1690
+              ]
+            ]
+          },
+          {
+            "seed": 27,
+            "scale": 0.6,
+            "ridge": 0.003,
+            "validation_macro_f1": 0.6881886131227677,
+            "macro_f1": 0.6869048110453047,
+            "recall": [
+              0.8241876286814073,
+              0.5449987465530208,
+              0.9331479246471113,
+              0.33101391650099404
+            ],
+            "mirror_action_disagreement": 0.0,
+            "confusion": [
+              [
+                9207,
+                132,
+                1401,
+                431
+              ],
+              [
+                1022,
+                2174,
+                737,
+                56
+              ],
+              [
+                396,
+                612,
+                17783,
+                266
+              ],
+              [
+                809,
+                43,
+                1840,
+                1332
+              ]
+            ]
+          }
+        ]
+      },
+      "paired_vs_baseline_95": {
+        "score_average": [
+          -0.16308274375234552,
+          -0.1485662386705452
+        ],
+        "reflection_kernel": [
+          -0.08541141657713125,
+          -0.07235637443426159
+        ]
+      }
+    },
+    "quantum": {
+      "runs": {
+        "baseline": [
+          {
+            "seed": 7,
+            "scale": 1.0,
+            "ridge": 0.003,
+            "validation_macro_f1": 0.6783257262088094,
+            "macro_f1": 0.6654085328101426,
+            "recall": [
+              0.7993912809954347,
+              0.5394835798445726,
+              0.9562890276538805,
+              0.2544731610337972
+            ],
+            "mirror_action_disagreement": 0.31201171875,
+            "confusion": [
+              [
+                8930,
+                447,
+                1588,
+                206
+              ],
+              [
+                890,
+                2152,
+                940,
+                7
+              ],
+              [
+                369,
+                347,
+                18224,
+                117
+              ],
+              [
+                875,
+                184,
+                1941,
+                1024
+              ]
+            ]
+          },
+          {
+            "seed": 17,
+            "scale": 0.6,
+            "ridge": 0.003,
+            "validation_macro_f1": 0.6703593949930562,
+            "macro_f1": 0.6573328893930123,
+            "recall": [
+              0.8080744785605586,
+              0.36675858611180745,
+              0.9846250721519652,
+              0.3096421471172962
+            ],
+            "mirror_action_disagreement": 0.30029296875,
+            "confusion": [
+              [
+                9027,
+                194,
+                1747,
+                203
+              ],
+              [
+                1038,
+                1463,
+                1375,
+                113
+              ],
+              [
+                65,
+                152,
+                18764,
+                76
+              ],
+              [
+                982,
+                57,
+                1739,
+                1246
+              ]
+            ]
+          },
+          {
+            "seed": 27,
+            "scale": 0.6,
+            "ridge": 0.003,
+            "validation_macro_f1": 0.6655898303637838,
+            "macro_f1": 0.6580017997826091,
+            "recall": [
+              0.8157729836182974,
+              0.4725495111556781,
+              0.9816865193892008,
+              0.23061630218687873
+            ],
+            "mirror_action_disagreement": 0.33251953125,
+            "confusion": [
+              [
+                9113,
+                326,
+                1638,
+                94
+              ],
+              [
+                944,
+                1885,
+                1159,
+                1
+              ],
+              [
+                72,
+                238,
+                18708,
+                39
+              ],
+              [
+                1037,
+                182,
+                1877,
+                928
+              ]
+            ]
+          }
+        ],
+        "score_average": [
+          {
+            "seed": 7,
+            "scale": 1.0,
+            "ridge": 0.003,
+            "validation_macro_f1": 0.5907850068406825,
+            "macro_f1": 0.589897567672619,
+            "recall": [
+              0.7133649628502372,
+              0.402607169716721,
+              0.9021881723251298,
+              0.23409542743538767
+            ],
+            "mirror_action_disagreement": 0.0,
+            "confusion": [
+              [
+                7969,
+                161,
+                2266,
+                775
+              ],
+              [
+                1010,
+                1606,
+                1266,
+                107
+              ],
+              [
+                1126,
+                527,
+                17193,
+                211
+              ],
+              [
+                551,
+                89,
+                2442,
+                942
+              ]
+            ]
+          },
+          {
+            "seed": 17,
+            "scale": 1.0,
+            "ridge": 0.003,
+            "validation_macro_f1": 0.5694337368739306,
+            "macro_f1": 0.566227174063377,
+            "recall": [
+              0.754632530659744,
+              0.3231386312358987,
+              0.8808311906386105,
+              0.2124751491053678
+            ],
+            "mirror_action_disagreement": 0.0,
+            "confusion": [
+              [
+                8430,
+                178,
+                2163,
+                400
+              ],
+              [
+                1462,
+                1289,
+                1173,
+                65
+              ],
+              [
+                1470,
+                639,
+                16786,
+                162
+              ],
+              [
+                582,
+                37,
+                2550,
+                855
+              ]
+            ]
+          },
+          {
+            "seed": 27,
+            "scale": 1.0,
+            "ridge": 0.003,
+            "validation_macro_f1": 0.5727450305641874,
+            "macro_f1": 0.5780517460574303,
+            "recall": [
+              0.7855160683913706,
+              0.41363750313361747,
+              0.8241066274859632,
+              0.2194333996023857
+            ],
+            "mirror_action_disagreement": 0.0,
+            "confusion": [
+              [
+                8775,
+                161,
+                1596,
+                639
+              ],
+              [
+                1224,
+                1650,
+                1049,
+                66
+              ],
+              [
+                2305,
+                783,
+                15705,
+                264
+              ],
+              [
+                716,
+                66,
+                2359,
+                883
+              ]
+            ]
+          }
+        ],
+        "reflection_kernel": [
+          {
+            "seed": 7,
+            "scale": 1.0,
+            "ridge": 0.003,
+            "validation_macro_f1": 0.6101296291949174,
+            "macro_f1": 0.6041431817095034,
+            "recall": [
+              0.7539163906543729,
+              0.40686888944597643,
+              0.9307341134491263,
+              0.2154572564612326
+            ],
+            "mirror_action_disagreement": 0.0,
+            "confusion": [
+              [
+                8422,
+                161,
+                2017,
+                571
+              ],
+              [
+                1039,
+                1623,
+                1296,
+                31
+              ],
+              [
+                654,
+                601,
+                17737,
+                65
+              ],
+              [
+                677,
+                77,
+                2403,
+                867
+              ]
+            ]
+          },
+          {
+            "seed": 17,
+            "scale": 1.0,
+            "ridge": 0.003,
+            "validation_macro_f1": 0.5712274553339137,
+            "macro_f1": 0.5682385480178911,
+            "recall": [
+              0.757228538179214,
+              0.29556279769365756,
+              0.9376607021042137,
+              0.18141153081510936
+            ],
+            "mirror_action_disagreement": 0.0,
+            "confusion": [
+              [
+                8459,
+                119,
+                2264,
+                329
+              ],
+              [
+                1394,
+                1179,
+                1375,
+                41
+              ],
+              [
+                601,
+                507,
+                17869,
+                80
+              ],
+              [
+                647,
+                24,
+                2623,
+                730
+              ]
+            ]
+          },
+          {
+            "seed": 27,
+            "scale": 1.0,
+            "ridge": 0.003,
+            "validation_macro_f1": 0.5909309447616778,
+            "macro_f1": 0.5957452063769881,
+            "recall": [
+              0.748992928117447,
+              0.3848082226121835,
+              0.9391824526420738,
+              0.1963220675944334
+            ],
+            "mirror_action_disagreement": 0.0,
+            "confusion": [
+              [
+                8367,
+                150,
+                2137,
+                517
+              ],
+              [
+                1113,
+                1535,
+                1312,
+                29
+              ],
+              [
+                606,
+                477,
+                17898,
+                76
+              ],
+              [
+                595,
+                69,
+                2570,
+                790
+              ]
+            ]
+          }
+        ]
+      },
+      "paired_vs_baseline_95": {
+        "score_average": [
+          -0.0900722152924015,
+          -0.07485763456372448
+        ],
+        "reflection_kernel": [
+          -0.07937266936949036,
+          -0.06264553837770807
+        ]
+      }
+    }
+  },
+  "rollouts": {
+    "environment": "LunarLander-v3",
+    "gymnasium": "1.4.0",
+    "simulation_hz": 50,
+    "training_seed": 17,
+    "seeds": [
+      4200,
+      4201,
+      4202,
+      4203,
+      4204,
+      4205,
+      4206,
+      4207,
+      4208,
+      4209,
+      4210,
+      4211,
+      4212,
+      4213,
+      4214,
+      4215,
+      4216,
+      4217,
+      4218,
+      4219,
+      4220,
+      4221,
+      4222,
+      4223,
+      4224,
+      4225,
+      4226,
+      4227,
+      4228,
+      4229,
+      4230,
+      4231,
+      4232,
+      4233,
+      4234,
+      4235,
+      4236,
+      4237,
+      4238,
+      4239
+    ],
+    "summary": {
+      "rbf_baseline": {
+        "landings": 32,
+        "flights": 40,
+        "mean_reward": 157.39755908985816
+      },
+      "rbf_score_average": {
+        "landings": 40,
+        "flights": 40,
+        "mean_reward": 245.6917200083948
+      },
+      "rbf_reflection_kernel": {
+        "landings": 34,
+        "flights": 40,
+        "mean_reward": 209.9091005937333
+      },
+      "quantum_baseline": {
+        "landings": 37,
+        "flights": 40,
+        "mean_reward": 200.96473620319105
+      },
+      "quantum_score_average": {
+        "landings": 24,
+        "flights": 40,
+        "mean_reward": -63.322405323166095
+      },
+      "quantum_reflection_kernel": {
+        "landings": 8,
+        "flights": 40,
+        "mean_reward": -103.90147177947192
+      }
+    },
+    "episodes": {
+      "rbf_baseline": [
+        {
+          "seed": 4200,
+          "reward": -205.50949182812744,
+          "steps": 97,
+          "side_actions": 23,
+          "outcome": "out_of_bounds"
+        },
+        {
+          "seed": 4201,
+          "reward": -369.19699952192394,
+          "steps": 98,
+          "side_actions": 0,
+          "outcome": "out_of_bounds"
+        },
+        {
+          "seed": 4202,
+          "reward": 249.69515064561477,
+          "steps": 374,
+          "side_actions": 48,
+          "outcome": "landed"
+        },
+        {
+          "seed": 4203,
+          "reward": -366.95228502184904,
+          "steps": 98,
+          "side_actions": 0,
+          "outcome": "out_of_bounds"
+        },
+        {
+          "seed": 4204,
+          "reward": 206.1202486163661,
+          "steps": 381,
+          "side_actions": 68,
+          "outcome": "landed"
+        },
+        {
+          "seed": 4205,
+          "reward": 228.22988282230403,
+          "steps": 393,
+          "side_actions": 60,
+          "outcome": "landed"
+        },
+        {
+          "seed": 4206,
+          "reward": 261.41387440172065,
+          "steps": 386,
+          "side_actions": 56,
+          "outcome": "landed"
+        },
+        {
+          "seed": 4207,
+          "reward": 257.5893426988455,
+          "steps": 381,
+          "side_actions": 51,
+          "outcome": "landed"
+        },
+        {
+          "seed": 4208,
+          "reward": 255.39105459945705,
+          "steps": 365,
+          "side_actions": 54,
+          "outcome": "landed"
+        },
+        {
+          "seed": 4209,
+          "reward": 14.135155041269797,
+          "steps": 379,
+          "side_actions": 83,
+          "outcome": "crash"
+        },
+        {
+          "seed": 4210,
+          "reward": 271.0062896323415,
+          "steps": 347,
+          "side_actions": 71,
+          "outcome": "landed"
+        },
+        {
+          "seed": 4211,
+          "reward": 232.68166080973907,
+          "steps": 384,
+          "side_actions": 54,
+          "outcome": "landed"
+        },
+        {
+          "seed": 4212,
+          "reward": 254.2838907190827,
+          "steps": 369,
+          "side_actions": 42,
+          "outcome": "landed"
+        },
+        {
+          "seed": 4213,
+          "reward": 206.54038254262338,
+          "steps": 383,
+          "side_actions": 54,
+          "outcome": "landed"
+        },
+        {
+          "seed": 4214,
+          "reward": 224.93024823992727,
+          "steps": 424,
+          "side_actions": 63,
+          "outcome": "landed"
+        },
+        {
+          "seed": 4215,
+          "reward": 246.49532700373595,
+          "steps": 380,
+          "side_actions": 53,
+          "outcome": "landed"
+        },
+        {
+          "seed": 4216,
+          "reward": 265.77679448944525,
+          "steps": 364,
+          "side_actions": 50,
+          "outcome": "landed"
+        },
+        {
+          "seed": 4217,
+          "reward": 262.9685884717869,
+          "steps": 425,
+          "side_actions": 60,
+          "outcome": "landed"
+        },
+        {
+          "seed": 4218,
+          "reward": 259.22126278053815,
+          "steps": 357,
+          "side_actions": 56,
+          "outcome": "landed"
+        },
+        {
+          "seed": 4219,
+          "reward": -77.94283655300092,
+          "steps": 179,
+          "side_actions": 17,
+          "outcome": "crash"
+        },
+        {
+          "seed": 4220,
+          "reward": 232.18198681325308,
+          "steps": 417,
+          "side_actions": 67,
+          "outcome": "landed"
+        },
+        {
+          "seed": 4221,
+          "reward": 85.34767442240852,
+          "steps": 1000,
+          "side_actions": 313,
+          "outcome": "timeout"
+        },
+        {
+          "seed": 4222,
+          "reward": 233.6849904009181,
+          "steps": 394,
+          "side_actions": 72,
+          "outcome": "landed"
+        },
+        {
+          "seed": 4223,
+          "reward": 248.8679585705183,
+          "steps": 397,
+          "side_actions": 74,
+          "outcome": "landed"
+        },
+        {
+          "seed": 4224,
+          "reward": 234.85067008431568,
+          "steps": 419,
+          "side_actions": 60,
+          "outcome": "landed"
+        },
+        {
+          "seed": 4225,
+          "reward": 245.33474010316445,
+          "steps": 432,
+          "side_actions": 75,
+          "outcome": "landed"
+        },
+        {
+          "seed": 4226,
+          "reward": -211.52943998187584,
+          "steps": 203,
+          "side_actions": 67,
+          "outcome": "crash"
+        },
+        {
+          "seed": 4227,
+          "reward": 187.42111009232804,
+          "steps": 414,
+          "side_actions": 66,
+          "outcome": "landed"
+        },
+        {
+          "seed": 4228,
+          "reward": 231.60402078456673,
+          "steps": 404,
+          "side_actions": 44,
+          "outcome": "landed"
+        },
+        {
+          "seed": 4229,
+          "reward": 252.40841000653666,
+          "steps": 374,
+          "side_actions": 41,
+          "outcome": "landed"
+        },
+        {
+          "seed": 4230,
+          "reward": 249.25629160805934,
+          "steps": 386,
+          "side_actions": 46,
+          "outcome": "landed"
+        },
+        {
+          "seed": 4231,
+          "reward": 209.21298186888123,
+          "steps": 410,
+          "side_actions": 71,
+          "outcome": "landed"
+        },
+        {
+          "seed": 4232,
+          "reward": 250.6578377547326,
+          "steps": 365,
+          "side_actions": 61,
+          "outcome": "landed"
+        },
+        {
+          "seed": 4233,
+          "reward": -249.99200961579285,
+          "steps": 146,
+          "side_actions": 63,
+          "outcome": "crash"
+        },
+        {
+          "seed": 4234,
+          "reward": 238.8336698122444,
+          "steps": 379,
+          "side_actions": 42,
+          "outcome": "landed"
+        },
+        {
+          "seed": 4235,
+          "reward": 241.6426734334203,
+          "steps": 385,
+          "side_actions": 41,
+          "outcome": "landed"
+        },
+        {
+          "seed": 4236,
+          "reward": 236.31396766759147,
+          "steps": 412,
+          "side_actions": 78,
+          "outcome": "landed"
+        },
+        {
+          "seed": 4237,
+          "reward": 242.5151179849458,
+          "steps": 407,
+          "side_actions": 60,
+          "outcome": "landed"
+        },
+        {
+          "seed": 4238,
+          "reward": 231.1039652388855,
+          "steps": 399,
+          "side_actions": 63,
+          "outcome": "landed"
+        },
+        {
+          "seed": 4239,
+          "reward": 229.3082059553281,
+          "steps": 376,
+          "side_actions": 49,
+          "outcome": "landed"
+        }
+      ],
+      "rbf_score_average": [
+        {
+          "seed": 4200,
+          "reward": 269.52109952956596,
+          "steps": 386,
+          "side_actions": 65,
+          "outcome": "landed"
+        },
+        {
+          "seed": 4201,
+          "reward": 261.11867992280406,
+          "steps": 403,
+          "side_actions": 62,
+          "outcome": "landed"
+        },
+        {
+          "seed": 4202,
+          "reward": 254.33789506158521,
+          "steps": 375,
+          "side_actions": 28,
+          "outcome": "landed"
+        },
+        {
+          "seed": 4203,
+          "reward": 260.0251752374927,
+          "steps": 396,
+          "side_actions": 69,
+          "outcome": "landed"
+        },
+        {
+          "seed": 4204,
+          "reward": 210.30491497503886,
+          "steps": 388,
+          "side_actions": 37,
+          "outcome": "landed"
+        },
+        {
+          "seed": 4205,
+          "reward": 233.38466412207723,
+          "steps": 390,
+          "side_actions": 45,
+          "outcome": "landed"
+        },
+        {
+          "seed": 4206,
+          "reward": 270.962223527255,
+          "steps": 408,
+          "side_actions": 74,
+          "outcome": "landed"
+        },
+        {
+          "seed": 4207,
+          "reward": 261.91545741557957,
+          "steps": 381,
+          "side_actions": 50,
+          "outcome": "landed"
+        },
+        {
+          "seed": 4208,
+          "reward": 250.92502474376263,
+          "steps": 375,
+          "side_actions": 39,
+          "outcome": "landed"
+        },
+        {
+          "seed": 4209,
+          "reward": 242.23719614645157,
+          "steps": 425,
+          "side_actions": 66,
+          "outcome": "landed"
+        },
+        {
+          "seed": 4210,
+          "reward": 275.54691584329623,
+          "steps": 377,
+          "side_actions": 56,
+          "outcome": "landed"
+        },
+        {
+          "seed": 4211,
+          "reward": 236.53544188141288,
+          "steps": 385,
+          "side_actions": 32,
+          "outcome": "landed"
+        },
+        {
+          "seed": 4212,
+          "reward": 258.53825818587984,
+          "steps": 372,
+          "side_actions": 30,
+          "outcome": "landed"
+        },
+        {
+          "seed": 4213,
+          "reward": 218.95658040571422,
+          "steps": 396,
+          "side_actions": 46,
+          "outcome": "landed"
+        },
+        {
+          "seed": 4214,
+          "reward": 212.19389822827014,
+          "steps": 408,
+          "side_actions": 58,
+          "outcome": "landed"
+        },
+        {
+          "seed": 4215,
+          "reward": 237.59782738725443,
+          "steps": 392,
+          "side_actions": 41,
+          "outcome": "landed"
+        },
+        {
+          "seed": 4216,
+          "reward": 258.2234536587779,
+          "steps": 383,
+          "side_actions": 40,
+          "outcome": "landed"
+        },
+        {
+          "seed": 4217,
+          "reward": 260.00963382676355,
+          "steps": 436,
+          "side_actions": 62,
+          "outcome": "landed"
+        },
+        {
+          "seed": 4218,
+          "reward": 254.4453502007502,
+          "steps": 381,
+          "side_actions": 31,
+          "outcome": "landed"
+        },
+        {
+          "seed": 4219,
+          "reward": 280.71390476182,
+          "steps": 364,
+          "side_actions": 90,
+          "outcome": "landed"
+        },
+        {
+          "seed": 4220,
+          "reward": 233.7262399159447,
+          "steps": 404,
+          "side_actions": 48,
+          "outcome": "landed"
+        },
+        {
+          "seed": 4221,
+          "reward": 215.9770994046484,
+          "steps": 397,
+          "side_actions": 44,
+          "outcome": "landed"
+        },
+        {
+          "seed": 4222,
+          "reward": 236.45305982153485,
+          "steps": 386,
+          "side_actions": 59,
+          "outcome": "landed"
+        },
+        {
+          "seed": 4223,
+          "reward": 250.2580062124606,
+          "steps": 407,
+          "side_actions": 60,
+          "outcome": "landed"
+        },
+        {
+          "seed": 4224,
+          "reward": 227.1564063866107,
+          "steps": 421,
+          "side_actions": 55,
+          "outcome": "landed"
+        },
+        {
+          "seed": 4225,
+          "reward": 246.18464721222963,
+          "steps": 410,
+          "side_actions": 50,
+          "outcome": "landed"
+        },
+        {
+          "seed": 4226,
+          "reward": 267.39841048188964,
+          "steps": 379,
+          "side_actions": 70,
+          "outcome": "landed"
+        },
+        {
+          "seed": 4227,
+          "reward": 206.06259829556566,
+          "steps": 385,
+          "side_actions": 54,
+          "outcome": "landed"
+        },
+        {
+          "seed": 4228,
+          "reward": 226.66104218117437,
+          "steps": 399,
+          "side_actions": 45,
+          "outcome": "landed"
+        },
+        {
+          "seed": 4229,
+          "reward": 258.77173395551745,
+          "steps": 365,
+          "side_actions": 55,
+          "outcome": "landed"
+        },
+        {
+          "seed": 4230,
+          "reward": 248.81242395403547,
+          "steps": 376,
+          "side_actions": 38,
+          "outcome": "landed"
+        },
+        {
+          "seed": 4231,
+          "reward": 210.29415555584654,
+          "steps": 392,
+          "side_actions": 51,
+          "outcome": "landed"
+        },
+        {
+          "seed": 4232,
+          "reward": 264.78848354009165,
+          "steps": 364,
+          "side_actions": 65,
+          "outcome": "landed"
+        },
+        {
+          "seed": 4233,
+          "reward": 276.77515364187815,
+          "steps": 378,
+          "side_actions": 78,
+          "outcome": "landed"
+        },
+        {
+          "seed": 4234,
+          "reward": 247.48935972409376,
+          "steps": 378,
+          "side_actions": 32,
+          "outcome": "landed"
+        },
+        {
+          "seed": 4235,
+          "reward": 246.60360358721024,
+          "steps": 386,
+          "side_actions": 39,
+          "outcome": "landed"
+        },
+        {
+          "seed": 4236,
+          "reward": 242.95602509066413,
+          "steps": 417,
+          "side_actions": 71,
+          "outcome": "landed"
+        },
+        {
+          "seed": 4237,
+          "reward": 246.02292874954193,
+          "steps": 398,
+          "side_actions": 43,
+          "outcome": "landed"
+        },
+        {
+          "seed": 4238,
+          "reward": 232.60548069693485,
+          "steps": 401,
+          "side_actions": 46,
+          "outcome": "landed"
+        },
+        {
+          "seed": 4239,
+          "reward": 235.17834686636616,
+          "steps": 387,
+          "side_actions": 50,
+          "outcome": "landed"
+        }
+      ],
+      "rbf_reflection_kernel": [
+        {
+          "seed": 4200,
+          "reward": -232.00327538745321,
+          "steps": 98,
+          "side_actions": 30,
+          "outcome": "crash"
+        },
+        {
+          "seed": 4201,
+          "reward": 116.19382588286871,
+          "steps": 1000,
+          "side_actions": 218,
+          "outcome": "timeout"
+        },
+        {
+          "seed": 4202,
+          "reward": 253.5100859985051,
+          "steps": 375,
+          "side_actions": 35,
+          "outcome": "landed"
+        },
+        {
+          "seed": 4203,
+          "reward": 120.27858879883188,
+          "steps": 1000,
+          "side_actions": 207,
+          "outcome": "timeout"
+        },
+        {
+          "seed": 4204,
+          "reward": 210.27682554028166,
+          "steps": 383,
+          "side_actions": 51,
+          "outcome": "landed"
+        },
+        {
+          "seed": 4205,
+          "reward": 233.4658223965698,
+          "steps": 397,
+          "side_actions": 55,
+          "outcome": "landed"
+        },
+        {
+          "seed": 4206,
+          "reward": 265.2089395466684,
+          "steps": 390,
+          "side_actions": 57,
+          "outcome": "landed"
+        },
+        {
+          "seed": 4207,
+          "reward": 254.74626842911493,
+          "steps": 419,
+          "side_actions": 57,
+          "outcome": "landed"
+        },
+        {
+          "seed": 4208,
+          "reward": 240.29863509359797,
+          "steps": 383,
+          "side_actions": 46,
+          "outcome": "landed"
+        },
+        {
+          "seed": 4209,
+          "reward": 243.74638805016102,
+          "steps": 417,
+          "side_actions": 75,
+          "outcome": "landed"
+        },
+        {
+          "seed": 4210,
+          "reward": 265.9518522606605,
+          "steps": 402,
+          "side_actions": 41,
+          "outcome": "landed"
+        },
+        {
+          "seed": 4211,
+          "reward": 230.92328736382578,
+          "steps": 423,
+          "side_actions": 41,
+          "outcome": "landed"
+        },
+        {
+          "seed": 4212,
+          "reward": 116.09353806762604,
+          "steps": 1000,
+          "side_actions": 322,
+          "outcome": "timeout"
+        },
+        {
+          "seed": 4213,
+          "reward": 224.11308702868456,
+          "steps": 388,
+          "side_actions": 38,
+          "outcome": "landed"
+        },
+        {
+          "seed": 4214,
+          "reward": 224.36664113119667,
+          "steps": 413,
+          "side_actions": 86,
+          "outcome": "landed"
+        },
+        {
+          "seed": 4215,
+          "reward": 243.16982124082418,
+          "steps": 382,
+          "side_actions": 33,
+          "outcome": "landed"
+        },
+        {
+          "seed": 4216,
+          "reward": 259.15269746863186,
+          "steps": 378,
+          "side_actions": 33,
+          "outcome": "landed"
+        },
+        {
+          "seed": 4217,
+          "reward": 259.55339425427286,
+          "steps": 440,
+          "side_actions": 72,
+          "outcome": "landed"
+        },
+        {
+          "seed": 4218,
+          "reward": 257.4791149213107,
+          "steps": 379,
+          "side_actions": 34,
+          "outcome": "landed"
+        },
+        {
+          "seed": 4219,
+          "reward": 273.4837064567267,
+          "steps": 369,
+          "side_actions": 48,
+          "outcome": "landed"
+        },
+        {
+          "seed": 4220,
+          "reward": 230.60061466247186,
+          "steps": 405,
+          "side_actions": 42,
+          "outcome": "landed"
+        },
+        {
+          "seed": 4221,
+          "reward": 81.06374538755728,
+          "steps": 1000,
+          "side_actions": 165,
+          "outcome": "timeout"
+        },
+        {
+          "seed": 4222,
+          "reward": 237.71282597887662,
+          "steps": 394,
+          "side_actions": 54,
+          "outcome": "landed"
+        },
+        {
+          "seed": 4223,
+          "reward": 253.412459036471,
+          "steps": 423,
+          "side_actions": 66,
+          "outcome": "landed"
+        },
+        {
+          "seed": 4224,
+          "reward": 240.80789040671328,
+          "steps": 426,
+          "side_actions": 67,
+          "outcome": "landed"
+        },
+        {
+          "seed": 4225,
+          "reward": 246.02018361736395,
+          "steps": 423,
+          "side_actions": 48,
+          "outcome": "landed"
+        },
+        {
+          "seed": 4226,
+          "reward": 269.3578828930275,
+          "steps": 398,
+          "side_actions": 42,
+          "outcome": "landed"
+        },
+        {
+          "seed": 4227,
+          "reward": 207.58174073329712,
+          "steps": 397,
+          "side_actions": 59,
+          "outcome": "landed"
+        },
+        {
+          "seed": 4228,
+          "reward": 228.23790449564603,
+          "steps": 391,
+          "side_actions": 55,
+          "outcome": "landed"
+        },
+        {
+          "seed": 4229,
+          "reward": 257.44164170586214,
+          "steps": 391,
+          "side_actions": 46,
+          "outcome": "landed"
+        },
+        {
+          "seed": 4230,
+          "reward": 244.78908417382692,
+          "steps": 386,
+          "side_actions": 46,
+          "outcome": "landed"
+        },
+        {
+          "seed": 4231,
+          "reward": 204.6647244826486,
+          "steps": 410,
+          "side_actions": 61,
+          "outcome": "landed"
+        },
+        {
+          "seed": 4232,
+          "reward": 263.1059326181519,
+          "steps": 382,
+          "side_actions": 34,
+          "outcome": "landed"
+        },
+        {
+          "seed": 4233,
+          "reward": -64.44880760876873,
+          "steps": 146,
+          "side_actions": 22,
+          "outcome": "crash"
+        },
+        {
+          "seed": 4234,
+          "reward": 248.67824841391717,
+          "steps": 375,
+          "side_actions": 39,
+          "outcome": "landed"
+        },
+        {
+          "seed": 4235,
+          "reward": 245.69072473035166,
+          "steps": 390,
+          "side_actions": 31,
+          "outcome": "landed"
+        },
+        {
+          "seed": 4236,
+          "reward": 241.70453339458956,
+          "steps": 415,
+          "side_actions": 70,
+          "outcome": "landed"
+        },
+        {
+          "seed": 4237,
+          "reward": 239.54399828146578,
+          "steps": 401,
+          "side_actions": 52,
+          "outcome": "landed"
+        },
+        {
+          "seed": 4238,
+          "reward": 227.03148474743824,
+          "steps": 398,
+          "side_actions": 39,
+          "outcome": "landed"
+        },
+        {
+          "seed": 4239,
+          "reward": 233.35796705551897,
+          "steps": 404,
+          "side_actions": 49,
+          "outcome": "landed"
+        }
+      ],
+      "quantum_baseline": [
+        {
+          "seed": 4200,
+          "reward": -557.996293871809,
+          "steps": 115,
+          "side_actions": 36,
+          "outcome": "out_of_bounds"
+        },
+        {
+          "seed": 4201,
+          "reward": 254.95259974467174,
+          "steps": 391,
+          "side_actions": 52,
+          "outcome": "landed"
+        },
+        {
+          "seed": 4202,
+          "reward": 224.4201432846802,
+          "steps": 389,
+          "side_actions": 79,
+          "outcome": "landed"
+        },
+        {
+          "seed": 4203,
+          "reward": 261.50936800818374,
+          "steps": 386,
+          "side_actions": 81,
+          "outcome": "landed"
+        },
+        {
+          "seed": 4204,
+          "reward": 206.92803839507405,
+          "steps": 393,
+          "side_actions": 29,
+          "outcome": "landed"
+        },
+        {
+          "seed": 4205,
+          "reward": 236.57146924264475,
+          "steps": 400,
+          "side_actions": 41,
+          "outcome": "landed"
+        },
+        {
+          "seed": 4206,
+          "reward": 264.0004427419909,
+          "steps": 404,
+          "side_actions": 70,
+          "outcome": "landed"
+        },
+        {
+          "seed": 4207,
+          "reward": 262.30258273026277,
+          "steps": 384,
+          "side_actions": 79,
+          "outcome": "landed"
+        },
+        {
+          "seed": 4208,
+          "reward": 245.10093419837318,
+          "steps": 384,
+          "side_actions": 35,
+          "outcome": "landed"
+        },
+        {
+          "seed": 4209,
+          "reward": 169.703557328741,
+          "steps": 649,
+          "side_actions": 83,
+          "outcome": "landed"
+        },
+        {
+          "seed": 4210,
+          "reward": 275.5639960676409,
+          "steps": 375,
+          "side_actions": 75,
+          "outcome": "landed"
+        },
+        {
+          "seed": 4211,
+          "reward": 217.15194944133427,
+          "steps": 444,
+          "side_actions": 23,
+          "outcome": "landed"
+        },
+        {
+          "seed": 4212,
+          "reward": 259.274535139544,
+          "steps": 390,
+          "side_actions": 50,
+          "outcome": "landed"
+        },
+        {
+          "seed": 4213,
+          "reward": 227.4878154703748,
+          "steps": 395,
+          "side_actions": 41,
+          "outcome": "landed"
+        },
+        {
+          "seed": 4214,
+          "reward": 208.41765633143797,
+          "steps": 427,
+          "side_actions": 50,
+          "outcome": "landed"
+        },
+        {
+          "seed": 4215,
+          "reward": 241.85211359691988,
+          "steps": 408,
+          "side_actions": 49,
+          "outcome": "landed"
+        },
+        {
+          "seed": 4216,
+          "reward": 257.8877317222542,
+          "steps": 381,
+          "side_actions": 65,
+          "outcome": "landed"
+        },
+        {
+          "seed": 4217,
+          "reward": 256.9702777437095,
+          "steps": 428,
+          "side_actions": 37,
+          "outcome": "landed"
+        },
+        {
+          "seed": 4218,
+          "reward": 256.5741534358002,
+          "steps": 369,
+          "side_actions": 42,
+          "outcome": "landed"
+        },
+        {
+          "seed": 4219,
+          "reward": 257.24729896759476,
+          "steps": 370,
+          "side_actions": 91,
+          "outcome": "landed"
+        },
+        {
+          "seed": 4220,
+          "reward": 214.2120417869977,
+          "steps": 432,
+          "side_actions": 35,
+          "outcome": "landed"
+        },
+        {
+          "seed": 4221,
+          "reward": 202.16752034176196,
+          "steps": 396,
+          "side_actions": 35,
+          "outcome": "landed"
+        },
+        {
+          "seed": 4222,
+          "reward": 232.27323555961485,
+          "steps": 383,
+          "side_actions": 46,
+          "outcome": "landed"
+        },
+        {
+          "seed": 4223,
+          "reward": 257.0988775639817,
+          "steps": 411,
+          "side_actions": 26,
+          "outcome": "landed"
+        },
+        {
+          "seed": 4224,
+          "reward": 238.93125288206647,
+          "steps": 428,
+          "side_actions": 39,
+          "outcome": "landed"
+        },
+        {
+          "seed": 4225,
+          "reward": 229.02130750871268,
+          "steps": 421,
+          "side_actions": 86,
+          "outcome": "landed"
+        },
+        {
+          "seed": 4226,
+          "reward": -164.2472537027481,
+          "steps": 214,
+          "side_actions": 106,
+          "outcome": "crash"
+        },
+        {
+          "seed": 4227,
+          "reward": 180.81893834107342,
+          "steps": 443,
+          "side_actions": 35,
+          "outcome": "landed"
+        },
+        {
+          "seed": 4228,
+          "reward": 221.32073852657686,
+          "steps": 407,
+          "side_actions": 42,
+          "outcome": "landed"
+        },
+        {
+          "seed": 4229,
+          "reward": 251.67873594991596,
+          "steps": 392,
+          "side_actions": 57,
+          "outcome": "landed"
+        },
+        {
+          "seed": 4230,
+          "reward": 248.85840223771035,
+          "steps": 378,
+          "side_actions": 25,
+          "outcome": "landed"
+        },
+        {
+          "seed": 4231,
+          "reward": 208.3666125445591,
+          "steps": 419,
+          "side_actions": 25,
+          "outcome": "landed"
+        },
+        {
+          "seed": 4232,
+          "reward": 261.92386129121286,
+          "steps": 366,
+          "side_actions": 59,
+          "outcome": "landed"
+        },
+        {
+          "seed": 4233,
+          "reward": 274.2495430885634,
+          "steps": 422,
+          "side_actions": 49,
+          "outcome": "landed"
+        },
+        {
+          "seed": 4234,
+          "reward": 247.42421329263448,
+          "steps": 376,
+          "side_actions": 27,
+          "outcome": "landed"
+        },
+        {
+          "seed": 4235,
+          "reward": 248.04902357415475,
+          "steps": 385,
+          "side_actions": 22,
+          "outcome": "landed"
+        },
+        {
+          "seed": 4236,
+          "reward": 236.98983332505662,
+          "steps": 449,
+          "side_actions": 35,
+          "outcome": "landed"
+        },
+        {
+          "seed": 4237,
+          "reward": 0.34992532472074345,
+          "steps": 371,
+          "side_actions": 45,
+          "outcome": "crash"
+        },
+        {
+          "seed": 4238,
+          "reward": 196.18472521846815,
+          "steps": 417,
+          "side_actions": 102,
+          "outcome": "landed"
+        },
+        {
+          "seed": 4239,
+          "reward": 226.99754375318446,
+          "steps": 388,
+          "side_actions": 32,
+          "outcome": "landed"
+        }
+      ],
+      "quantum_score_average": [
+        {
+          "seed": 4200,
+          "reward": -424.76870212668064,
+          "steps": 192,
+          "side_actions": 49,
+          "outcome": "crash"
+        },
+        {
+          "seed": 4201,
+          "reward": -722.4758878800816,
+          "steps": 207,
+          "side_actions": 53,
+          "outcome": "out_of_bounds"
+        },
+        {
+          "seed": 4202,
+          "reward": -655.6430783696999,
+          "steps": 562,
+          "side_actions": 136,
+          "outcome": "crash"
+        },
+        {
+          "seed": 4203,
+          "reward": -471.90571279223275,
+          "steps": 191,
+          "side_actions": 46,
+          "outcome": "crash"
+        },
+        {
+          "seed": 4204,
+          "reward": 206.68447951969824,
+          "steps": 391,
+          "side_actions": 25,
+          "outcome": "landed"
+        },
+        {
+          "seed": 4205,
+          "reward": 235.32106106468055,
+          "steps": 408,
+          "side_actions": 31,
+          "outcome": "landed"
+        },
+        {
+          "seed": 4206,
+          "reward": -413.0875099075597,
+          "steps": 174,
+          "side_actions": 47,
+          "outcome": "crash"
+        },
+        {
+          "seed": 4207,
+          "reward": -584.7298451545914,
+          "steps": 189,
+          "side_actions": 45,
+          "outcome": "crash"
+        },
+        {
+          "seed": 4208,
+          "reward": 227.85628796565675,
+          "steps": 382,
+          "side_actions": 39,
+          "outcome": "landed"
+        },
+        {
+          "seed": 4209,
+          "reward": 168.2611997579176,
+          "steps": 740,
+          "side_actions": 75,
+          "outcome": "landed"
+        },
+        {
+          "seed": 4210,
+          "reward": -440.7272695970995,
+          "steps": 244,
+          "side_actions": 48,
+          "outcome": "crash"
+        },
+        {
+          "seed": 4211,
+          "reward": 214.22919904261366,
+          "steps": 488,
+          "side_actions": 43,
+          "outcome": "landed"
+        },
+        {
+          "seed": 4212,
+          "reward": 259.84927508428524,
+          "steps": 384,
+          "side_actions": 37,
+          "outcome": "landed"
+        },
+        {
+          "seed": 4213,
+          "reward": 221.12710076544744,
+          "steps": 402,
+          "side_actions": 31,
+          "outcome": "landed"
+        },
+        {
+          "seed": 4214,
+          "reward": 222.61885990934533,
+          "steps": 415,
+          "side_actions": 31,
+          "outcome": "landed"
+        },
+        {
+          "seed": 4215,
+          "reward": 249.13352058708224,
+          "steps": 391,
+          "side_actions": 44,
+          "outcome": "landed"
+        },
+        {
+          "seed": 4216,
+          "reward": 231.09180563044174,
+          "steps": 405,
+          "side_actions": 103,
+          "outcome": "landed"
+        },
+        {
+          "seed": 4217,
+          "reward": -585.8642625781656,
+          "steps": 220,
+          "side_actions": 62,
+          "outcome": "crash"
+        },
+        {
+          "seed": 4218,
+          "reward": 255.57936700373625,
+          "steps": 375,
+          "side_actions": 18,
+          "outcome": "landed"
+        },
+        {
+          "seed": 4219,
+          "reward": -480.4859326759606,
+          "steps": 237,
+          "side_actions": 42,
+          "outcome": "crash"
+        },
+        {
+          "seed": 4220,
+          "reward": -410.8640217016099,
+          "steps": 331,
+          "side_actions": 38,
+          "outcome": "crash"
+        },
+        {
+          "seed": 4221,
+          "reward": 214.8822667271117,
+          "steps": 408,
+          "side_actions": 28,
+          "outcome": "landed"
+        },
+        {
+          "seed": 4222,
+          "reward": 217.23589294706596,
+          "steps": 397,
+          "side_actions": 33,
+          "outcome": "landed"
+        },
+        {
+          "seed": 4223,
+          "reward": -702.7993615311417,
+          "steps": 252,
+          "side_actions": 73,
+          "outcome": "crash"
+        },
+        {
+          "seed": 4224,
+          "reward": 231.66097378520678,
+          "steps": 435,
+          "side_actions": 35,
+          "outcome": "landed"
+        },
+        {
+          "seed": 4225,
+          "reward": -485.6014170316588,
+          "steps": 217,
+          "side_actions": 66,
+          "outcome": "crash"
+        },
+        {
+          "seed": 4226,
+          "reward": -533.3080326532827,
+          "steps": 255,
+          "side_actions": 43,
+          "outcome": "crash"
+        },
+        {
+          "seed": 4227,
+          "reward": 206.12719692012533,
+          "steps": 386,
+          "side_actions": 26,
+          "outcome": "landed"
+        },
+        {
+          "seed": 4228,
+          "reward": 217.38378387131917,
+          "steps": 411,
+          "side_actions": 39,
+          "outcome": "landed"
+        },
+        {
+          "seed": 4229,
+          "reward": 256.85272268631013,
+          "steps": 376,
+          "side_actions": 27,
+          "outcome": "landed"
+        },
+        {
+          "seed": 4230,
+          "reward": 242.8550252652453,
+          "steps": 389,
+          "side_actions": 36,
+          "outcome": "landed"
+        },
+        {
+          "seed": 4231,
+          "reward": 212.30747058352148,
+          "steps": 396,
+          "side_actions": 28,
+          "outcome": "landed"
+        },
+        {
+          "seed": 4232,
+          "reward": -478.81763115184845,
+          "steps": 207,
+          "side_actions": 45,
+          "outcome": "crash"
+        },
+        {
+          "seed": 4233,
+          "reward": -83.50592038027874,
+          "steps": 169,
+          "side_actions": 32,
+          "outcome": "out_of_bounds"
+        },
+        {
+          "seed": 4234,
+          "reward": 244.5752862513235,
+          "steps": 379,
+          "side_actions": 33,
+          "outcome": "landed"
+        },
+        {
+          "seed": 4235,
+          "reward": 247.43455518671504,
+          "steps": 376,
+          "side_actions": 22,
+          "outcome": "landed"
+        },
+        {
+          "seed": 4236,
+          "reward": 237.44735256285526,
+          "steps": 446,
+          "side_actions": 43,
+          "outcome": "landed"
+        },
+        {
+          "seed": 4237,
+          "reward": -536.8436026819736,
+          "steps": 229,
+          "side_actions": 68,
+          "outcome": "crash"
+        },
+        {
+          "seed": 4238,
+          "reward": 224.6441636206282,
+          "steps": 415,
+          "side_actions": 39,
+          "outcome": "landed"
+        },
+        {
+          "seed": 4239,
+          "reward": 233.37312854888887,
+          "steps": 396,
+          "side_actions": 30,
+          "outcome": "landed"
+        }
+      ],
+      "quantum_reflection_kernel": [
+        {
+          "seed": 4200,
+          "reward": -296.191596514857,
+          "steps": 142,
+          "side_actions": 34,
+          "outcome": "out_of_bounds"
+        },
+        {
+          "seed": 4201,
+          "reward": -49.08610769547721,
+          "steps": 326,
+          "side_actions": 78,
+          "outcome": "crash"
+        },
+        {
+          "seed": 4202,
+          "reward": -31.623838189311783,
+          "steps": 321,
+          "side_actions": 50,
+          "outcome": "crash"
+        },
+        {
+          "seed": 4203,
+          "reward": -230.65271726582333,
+          "steps": 195,
+          "side_actions": 54,
+          "outcome": "crash"
+        },
+        {
+          "seed": 4204,
+          "reward": 210.36016198062794,
+          "steps": 395,
+          "side_actions": 30,
+          "outcome": "landed"
+        },
+        {
+          "seed": 4205,
+          "reward": -721.1841424004234,
+          "steps": 1000,
+          "side_actions": 203,
+          "outcome": "timeout"
+        },
+        {
+          "seed": 4206,
+          "reward": -241.04564774837084,
+          "steps": 264,
+          "side_actions": 65,
+          "outcome": "crash"
+        },
+        {
+          "seed": 4207,
+          "reward": -328.2163161950509,
+          "steps": 197,
+          "side_actions": 60,
+          "outcome": "crash"
+        },
+        {
+          "seed": 4208,
+          "reward": -59.846514388050664,
+          "steps": 343,
+          "side_actions": 42,
+          "outcome": "crash"
+        },
+        {
+          "seed": 4209,
+          "reward": -50.81927785034674,
+          "steps": 351,
+          "side_actions": 42,
+          "outcome": "crash"
+        },
+        {
+          "seed": 4210,
+          "reward": -80.48108802444827,
+          "steps": 201,
+          "side_actions": 27,
+          "outcome": "out_of_bounds"
+        },
+        {
+          "seed": 4211,
+          "reward": -104.89593789229747,
+          "steps": 304,
+          "side_actions": 78,
+          "outcome": "crash"
+        },
+        {
+          "seed": 4212,
+          "reward": -153.4832338705619,
+          "steps": 930,
+          "side_actions": 127,
+          "outcome": "crash"
+        },
+        {
+          "seed": 4213,
+          "reward": -368.6542123052186,
+          "steps": 436,
+          "side_actions": 75,
+          "outcome": "crash"
+        },
+        {
+          "seed": 4214,
+          "reward": -19.118617963733655,
+          "steps": 371,
+          "side_actions": 52,
+          "outcome": "crash"
+        },
+        {
+          "seed": 4215,
+          "reward": -333.14949493544884,
+          "steps": 484,
+          "side_actions": 65,
+          "outcome": "crash"
+        },
+        {
+          "seed": 4216,
+          "reward": -98.50241109983601,
+          "steps": 343,
+          "side_actions": 54,
+          "outcome": "out_of_bounds"
+        },
+        {
+          "seed": 4217,
+          "reward": -189.55813152065275,
+          "steps": 350,
+          "side_actions": 103,
+          "outcome": "crash"
+        },
+        {
+          "seed": 4218,
+          "reward": 166.8488931087376,
+          "steps": 392,
+          "side_actions": 128,
+          "outcome": "landed"
+        },
+        {
+          "seed": 4219,
+          "reward": -90.83065283778411,
+          "steps": 162,
+          "side_actions": 25,
+          "outcome": "out_of_bounds"
+        },
+        {
+          "seed": 4220,
+          "reward": -111.97176487832374,
+          "steps": 309,
+          "side_actions": 54,
+          "outcome": "crash"
+        },
+        {
+          "seed": 4221,
+          "reward": -66.46152973750051,
+          "steps": 322,
+          "side_actions": 48,
+          "outcome": "crash"
+        },
+        {
+          "seed": 4222,
+          "reward": -55.90938216622495,
+          "steps": 370,
+          "side_actions": 81,
+          "outcome": "crash"
+        },
+        {
+          "seed": 4223,
+          "reward": -35.75387482831856,
+          "steps": 344,
+          "side_actions": 88,
+          "outcome": "crash"
+        },
+        {
+          "seed": 4224,
+          "reward": 213.77925909425636,
+          "steps": 440,
+          "side_actions": 29,
+          "outcome": "landed"
+        },
+        {
+          "seed": 4225,
+          "reward": 254.6773271954923,
+          "steps": 402,
+          "side_actions": 65,
+          "outcome": "landed"
+        },
+        {
+          "seed": 4226,
+          "reward": -79.74080285929264,
+          "steps": 525,
+          "side_actions": 93,
+          "outcome": "crash"
+        },
+        {
+          "seed": 4227,
+          "reward": -100.6800698261321,
+          "steps": 330,
+          "side_actions": 60,
+          "outcome": "crash"
+        },
+        {
+          "seed": 4228,
+          "reward": -38.34906303843687,
+          "steps": 331,
+          "side_actions": 76,
+          "outcome": "crash"
+        },
+        {
+          "seed": 4229,
+          "reward": 192.9057131198162,
+          "steps": 396,
+          "side_actions": 57,
+          "outcome": "landed"
+        },
+        {
+          "seed": 4230,
+          "reward": 249.422231929478,
+          "steps": 415,
+          "side_actions": 48,
+          "outcome": "landed"
+        },
+        {
+          "seed": 4231,
+          "reward": -280.17393163085023,
+          "steps": 331,
+          "side_actions": 71,
+          "outcome": "crash"
+        },
+        {
+          "seed": 4232,
+          "reward": -64.97955460865487,
+          "steps": 335,
+          "side_actions": 54,
+          "outcome": "crash"
+        },
+        {
+          "seed": 4233,
+          "reward": -356.174816891208,
+          "steps": 254,
+          "side_actions": 65,
+          "outcome": "crash"
+        },
+        {
+          "seed": 4234,
+          "reward": -251.0621357911217,
+          "steps": 513,
+          "side_actions": 94,
+          "outcome": "crash"
+        },
+        {
+          "seed": 4235,
+          "reward": 246.1123107738117,
+          "steps": 384,
+          "side_actions": 15,
+          "outcome": "landed"
+        },
+        {
+          "seed": 4236,
+          "reward": 178.3413401457707,
+          "steps": 536,
+          "side_actions": 120,
+          "outcome": "landed"
+        },
+        {
+          "seed": 4237,
+          "reward": -339.6344291097704,
+          "steps": 344,
+          "side_actions": 110,
+          "outcome": "crash"
+        },
+        {
+          "seed": 4238,
+          "reward": -623.3114772917618,
+          "steps": 1000,
+          "side_actions": 155,
+          "outcome": "timeout"
+        },
+        {
+          "seed": 4239,
+          "reward": -16.96333717157752,
+          "steps": 354,
+          "side_actions": 44,
+          "outcome": "crash"
+        }
+      ]
+    },
+    "reflection_landing_change": {
+      "rbf": {
+        "points": 5.0,
+        "paired_95_points": [
+          -5.0,
+          15.0
+        ]
+      },
+      "quantum": {
+        "points": -72.5,
+        "paired_95_points": [
+          -85.0,
+          -59.937499999999766
+        ]
+      }
+    },
+    "replay": {
+      "seed": 4201,
+      "selection": "first seed where reflection changes whether the quantum pilot lands",
+      "policies": {
+        "rbf_baseline": {
+          "seed": 4201,
+          "reward": -369.19699952192394,
+          "steps": 98,
+          "side_actions": 0,
+          "outcome": "out_of_bounds",
+          "surface": [
+            [
+              0.0,
+              2.96539
+            ],
+            [
+              2.0,
+              4.33311
+            ],
+            [
+              4.0,
+              5.23725
+            ],
+            [
+              6.0,
+              4.32158
+            ],
+            [
+              8.0,
+              3.3
+            ],
+            [
+              10.0,
+              3.3
+            ],
+            [
+              12.0,
+              3.3
+            ],
+            [
+              14.0,
+              2.47003
+            ],
+            [
+              16.0,
+              3.47315
+            ],
+            [
+              18.0,
+              2.48193
+            ],
+            [
+              20.0,
+              2.96577
+            ]
+          ],
+          "pad": [
+            8.0,
+            12.0,
+            3.3333333333333335
+          ],
+          "frames": [
+            [
+              9.94313,
+              13.35588,
+              0.0066,
+              0,
+              0.0
+            ],
+            [
+              9.88625,
+              13.36844,
+              0.01304,
+              0,
+              -0.335
+            ],
+            [
+              9.82937,
+              13.37701,
+              0.01949,
+              0,
+              -0.792
+            ],
+            [
+              9.77249,
+              13.38158,
+              0.02593,
+              0,
+              -1.313
+            ],
+            [
+              9.71561,
+              13.38215,
+              0.03237,
+              0,
+              -1.899
+            ],
+            [
+              9.65948,
+              13.38721,
+              0.03931,
+              2,
+              -2.374
+            ],
+            [
+              9.60334,
+              13.38828,
+              0.04624,
+              0,
+              -3.004
+            ],
+            [
+              9.5458,
+              13.39206,
+              0.05265,
+              2,
+              -5.426
+            ],
+            [
+              9.48826,
+              13.39185,
+              0.05906,
+              0,
+              -6.031
+            ],
+            [
+              9.43072,
+              13.39401,
+              0.06565,
+              2,
+              -7.076
+            ],
+            [
+              9.37132,
+              13.40179,
+              0.07165,
+              2,
+              -10.119
+            ],
+            [
+              9.31192,
+              13.40557,
+              0.07766,
+              0,
+              -10.636
+            ],
+            [
+              9.25252,
+              13.40536,
+              0.08367,
+              0,
+              -11.214
+            ],
+            [
+              9.19415,
+              13.40591,
+              0.09035,
+              2,
+              -11.258
+            ],
+            [
+              9.13473,
+              13.41236,
+              0.09695,
+              2,
+              -13.547
+            ],
+            [
+              9.07531,
+              13.41481,
+              0.10355,
+              0,
+              -14.153
+            ],
+            [
+              9.01621,
+              13.41914,
+              0.1106,
+              2,
+              -15.019
+            ],
+            [
+              8.95615,
+              13.42599,
+              0.11752,
+              2,
+              -17.212
+            ],
+            [
+              8.89609,
+              13.42884,
+              0.12445,
+              0,
+              -17.855
+            ],
+            [
+              8.83634,
+              13.43491,
+              0.13194,
+              2,
+              -18.891
+            ],
+            [
+              8.77658,
+              13.43697,
+              0.13943,
+              0,
+              -19.606
+            ],
+            [
+              8.71526,
+              13.44099,
+              0.14658,
+              2,
+              -22.31
+            ],
+            [
+              8.65369,
+              13.44644,
+              0.15398,
+              2,
+              -23.804
+            ],
+            [
+              8.59212,
+              13.4479,
+              0.16139,
+              0,
+              -24.532
+            ],
+            [
+              8.52867,
+              13.45146,
+              0.16839,
+              2,
+              -27.514
+            ],
+            [
+              8.46366,
+              13.45923,
+              0.17531,
+              2,
+              -30.41
+            ],
+            [
+              8.39864,
+              13.46302,
+              0.18223,
+              0,
+              -31.077
+            ],
+            [
+              8.33281,
+              13.4669,
+              0.18912,
+              2,
+              -33.015
+            ],
+            [
+              8.26488,
+              13.47434,
+              0.19572,
+              2,
+              -36.357
+            ],
+            [
+              8.19695,
+              13.47778,
+              0.20232,
+              0,
+              -37.013
+            ],
+            [
+              8.12575,
+              13.48422,
+              0.20808,
+              2,
+              -41.357
+            ],
+            [
+              8.0548,
+              13.49123,
+              0.21439,
+              2,
+              -42.309
+            ],
+            [
+              7.98384,
+              13.49424,
+              0.22071,
+              0,
+              -42.961
+            ],
+            [
+              7.91172,
+              13.50019,
+              0.22719,
+              2,
+              -45.367
+            ],
+            [
+              7.83927,
+              13.51036,
+              0.23439,
+              2,
+              -47.234
+            ],
+            [
+              7.76682,
+              13.51653,
+              0.24159,
+              0,
+              -47.961
+            ],
+            [
+              7.69437,
+              13.5187,
+              0.24878,
+              0,
+              -48.728
+            ],
+            [
+              7.61937,
+              13.5224,
+              0.25546,
+              2,
+              -52.396
+            ],
+            [
+              7.54067,
+              13.53177,
+              0.26161,
+              2,
+              -57.435
+            ],
+            [
+              7.46196,
+              13.53715,
+              0.26776,
+              0,
+              -58.103
+            ],
+            [
+              7.38157,
+              13.54381,
+              0.27382,
+              2,
+              -60.951
+            ],
+            [
+              7.29984,
+              13.55645,
+              0.28051,
+              2,
+              -63.966
+            ],
+            [
+              7.21811,
+              13.56509,
+              0.28721,
+              0,
+              -64.69
+            ],
+            [
+              7.13638,
+              13.56973,
+              0.29391,
+              0,
+              -65.446
+            ],
+            [
+              7.05209,
+              13.57556,
+              0.30017,
+              2,
+              -69.166
+            ],
+            [
+              6.96609,
+              13.58679,
+              0.30696,
+              2,
+              -72.479
+            ],
+            [
+              6.88008,
+              13.59403,
+              0.31374,
+              0,
+              -73.258
+            ],
+            [
+              6.79389,
+              13.60128,
+              0.32102,
+              2,
+              -74.803
+            ],
+            [
+              6.7077,
+              13.60454,
+              0.3283,
+              0,
+              -75.664
+            ],
+            [
+              6.6183,
+              13.61283,
+              0.33552,
+              2,
+              -80.35
+            ],
+            [
+              6.52889,
+              13.61714,
+              0.34274,
+              0,
+              -81.221
+            ],
+            [
+              6.43643,
+              13.62611,
+              0.34997,
+              2,
+              -85.79
+            ],
+            [
+              6.34396,
+              13.63109,
+              0.35721,
+              0,
+              -86.681
+            ],
+            [
+              6.24791,
+              13.637,
+              0.36368,
+              2,
+              -91.49
+            ],
+            [
+              6.15048,
+              13.64452,
+              0.37049,
+              2,
+              -94.272
+            ],
+            [
+              6.05174,
+              13.65562,
+              0.378,
+              2,
+              -97.261
+            ],
+            [
+              5.95299,
+              13.66273,
+              0.38551,
+              0,
+              -98.218
+            ],
+            [
+              5.85287,
+              13.6738,
+              0.39381,
+              2,
+              -101.378
+            ],
+            [
+              5.75275,
+              13.68087,
+              0.40211,
+              0,
+              -102.432
+            ],
+            [
+              5.65262,
+              13.68395,
+              0.41041,
+              0,
+              -103.505
+            ],
+            [
+              5.55111,
+              13.68799,
+              0.41904,
+              2,
+              -106.437
+            ],
+            [
+              5.44406,
+              13.69616,
+              0.42685,
+              2,
+              -113.523
+            ],
+            [
+              5.33699,
+              13.70035,
+              0.43467,
+              0,
+              -114.589
+            ],
+            [
+              5.22671,
+              13.70432,
+              0.44187,
+              2,
+              -119.169
+            ],
+            [
+              5.11517,
+              13.70971,
+              0.44962,
+              2,
+              -121.987
+            ],
+            [
+              5.00022,
+              13.72032,
+              0.45779,
+              2,
+              -127.226
+            ],
+            [
+              4.88526,
+              13.72693,
+              0.46597,
+              0,
+              -128.385
+            ],
+            [
+              4.76548,
+              13.73686,
+              0.47367,
+              2,
+              -134.876
+            ],
+            [
+              4.64569,
+              13.74279,
+              0.48137,
+              0,
+              -136.023
+            ],
+            [
+              4.52259,
+              13.74957,
+              0.48875,
+              2,
+              -140.87
+            ],
+            [
+              4.39375,
+              13.76088,
+              0.49564,
+              2,
+              -148.303
+            ],
+            [
+              4.26491,
+              13.76819,
+              0.50253,
+              0,
+              -149.433
+            ],
+            [
+              4.1345,
+              13.77763,
+              0.51015,
+              2,
+              -152.791
+            ],
+            [
+              4.00409,
+              13.78307,
+              0.51776,
+              0,
+              -154.018
+            ],
+            [
+              3.86964,
+              13.7941,
+              0.52595,
+              2,
+              -160.025
+            ],
+            [
+              3.73519,
+              13.80114,
+              0.53414,
+              0,
+              -161.346
+            ],
+            [
+              3.5978,
+              13.81207,
+              0.54301,
+              2,
+              -166.325
+            ],
+            [
+              3.4604,
+              13.81901,
+              0.55189,
+              0,
+              -167.748
+            ],
+            [
+              3.32204,
+              13.82652,
+              0.56149,
+              2,
+              -170.715
+            ],
+            [
+              3.18367,
+              13.83005,
+              0.5711,
+              0,
+              -172.232
+            ],
+            [
+              3.03961,
+              13.83583,
+              0.58005,
+              2,
+              -179.763
+            ],
+            [
+              2.8926,
+              13.84101,
+              0.58872,
+              2,
+              -184.557
+            ],
+            [
+              2.74276,
+              13.84527,
+              0.5971,
+              2,
+              -189.177
+            ],
+            [
+              2.58819,
+              13.85144,
+              0.6052,
+              2,
+              -195.791
+            ],
+            [
+              2.43052,
+              13.85812,
+              0.61331,
+              2,
+              -200.804
+            ],
+            [
+              2.26746,
+              13.8677,
+              0.62121,
+              2,
+              -208.202
+            ],
+            [
+              2.10439,
+              13.87329,
+              0.62912,
+              0,
+              -209.746
+            ],
+            [
+              1.9379,
+              13.8785,
+              0.63673,
+              2,
+              -215.041
+            ],
+            [
+              1.76846,
+              13.8835,
+              0.64429,
+              2,
+              -219.926
+            ],
+            [
+              1.59469,
+              13.88862,
+              0.65138,
+              2,
+              -226.132
+            ],
+            [
+              1.41687,
+              13.89315,
+              0.65795,
+              2,
+              -232.021
+            ],
+            [
+              1.23447,
+              13.89983,
+              0.66458,
+              2,
+              -238.608
+            ],
+            [
+              1.04943,
+              13.90808,
+              0.67183,
+              2,
+              -243.379
+            ],
+            [
+              0.86058,
+              13.91728,
+              0.67913,
+              2,
+              -249.339
+            ],
+            [
+              0.67173,
+              13.92249,
+              0.68643,
+              0,
+              -251.062
+            ],
+            [
+              0.47913,
+              13.92637,
+              0.69317,
+              2,
+              -256.8
+            ],
+            [
+              0.28371,
+              13.93057,
+              0.70019,
+              2,
+              -261.745
+            ],
+            [
+              0.08304,
+              13.93694,
+              0.70719,
+              2,
+              -269.197
+            ],
+            [
+              -0.12371,
+              13.94406,
+              0.71347,
+              2,
+              -369.197
+            ]
+          ]
+        },
+        "quantum_baseline": {
+          "seed": 4201,
+          "reward": 254.95259974467174,
+          "steps": 391,
+          "side_actions": 52,
+          "outcome": "landed",
+          "surface": [
+            [
+              0.0,
+              2.96539
+            ],
+            [
+              2.0,
+              4.33311
+            ],
+            [
+              4.0,
+              5.23725
+            ],
+            [
+              6.0,
+              4.32158
+            ],
+            [
+              8.0,
+              3.3
+            ],
+            [
+              10.0,
+              3.3
+            ],
+            [
+              12.0,
+              3.3
+            ],
+            [
+              14.0,
+              2.47003
+            ],
+            [
+              16.0,
+              3.47315
+            ],
+            [
+              18.0,
+              2.48193
+            ],
+            [
+              20.0,
+              2.96577
+            ]
+          ],
+          "pad": [
+            8.0,
+            12.0,
+            3.3333333333333335
+          ],
+          "frames": [
+            [
+              9.94313,
+              13.35588,
+              0.0066,
+              0,
+              0.0
+            ],
+            [
+              9.8871,
+              13.36843,
+              0.01091,
+              3,
+              0.901
+            ],
+            [
+              9.83168,
+              13.37692,
+              0.01369,
+              3,
+              1.554
+            ],
+            [
+              9.77717,
+              13.38138,
+              0.01418,
+              3,
+              2.752
+            ],
+            [
+              9.72266,
+              13.38184,
+              0.01466,
+              0,
+              2.767
+            ],
+            [
+              9.66815,
+              13.3783,
+              0.01514,
+              0,
+              2.709
+            ],
+            [
+              9.61364,
+              13.37075,
+              0.01563,
+              0,
+              2.58
+            ],
+            [
+              9.5598,
+              13.35922,
+              0.01443,
+              3,
+              3.35
+            ],
+            [
+              9.50684,
+              13.34362,
+              0.01102,
+              3,
+              4.512
+            ],
+            [
+              9.45471,
+              13.32402,
+              0.00553,
+              3,
+              5.735
+            ],
+            [
+              9.40324,
+              13.30048,
+              -0.00162,
+              3,
+              6.513
+            ],
+            [
+              9.35251,
+              13.27291,
+              -0.0106,
+              3,
+              5.981
+            ],
+            [
+              9.30252,
+              13.24136,
+              -0.02147,
+              3,
+              5.206
+            ],
+            [
+              9.25349,
+              13.20576,
+              -0.03471,
+              3,
+              4.29
+            ],
+            [
+              9.20465,
+              13.17612,
+              -0.04802,
+              2,
+              4.907
+            ],
+            [
+              9.1567,
+              13.1425,
+              -0.06356,
+              3,
+              3.717
+            ],
+            [
+              9.11006,
+              13.11062,
+              -0.07865,
+              2,
+              3.994
+            ],
+            [
+              9.06261,
+              13.07482,
+              -0.09169,
+              1,
+              1.089
+            ],
+            [
+              9.01516,
+              13.04315,
+              -0.10508,
+              2,
+              1.127
+            ],
+            [
+              8.96707,
+              13.00756,
+              -0.1168,
+              1,
+              -1.453
+            ],
+            [
+              8.92036,
+              12.9751,
+              -0.12827,
+              2,
+              -0.314
+            ],
+            [
+              8.87279,
+              12.93873,
+              -0.13755,
+              1,
+              -2.89
+            ],
+            [
+              8.82652,
+              12.90366,
+              -0.14656,
+              2,
+              -2.087
+            ],
+            [
+              8.78149,
+              12.87147,
+              -0.15547,
+              2,
+              -0.869
+            ],
+            [
+              8.7356,
+              12.8354,
+              -0.16214,
+              1,
+              -3.213
+            ],
+            [
+              8.69089,
+              12.80362,
+              -0.16889,
+              2,
+              -1.399
+            ],
+            [
+              8.6453,
+              12.76805,
+              -0.17335,
+              1,
+              -3.503
+            ],
+            [
+              8.60038,
+              12.73262,
+              -0.17784,
+              2,
+              -3.145
+            ],
+            [
+              8.5562,
+              12.70098,
+              -0.18263,
+              2,
+              -1.658
+            ],
+            [
+              8.51112,
+              12.66543,
+              -0.18511,
+              1,
+              -3.635
+            ],
+            [
+              8.46566,
+              12.63362,
+              -0.18842,
+              2,
+              -3.009
+            ],
+            [
+              8.41953,
+              12.59787,
+              -0.19006,
+              1,
+              -4.621
+            ],
+            [
+              8.37622,
+              12.56678,
+              -0.19118,
+              2,
+              -0.756
+            ],
+            [
+              8.33373,
+              12.53154,
+              -0.19441,
+              3,
+              -1.016
+            ],
+            [
+              8.2943,
+              12.49991,
+              -0.19693,
+              2,
+              2.644
+            ],
+            [
+              8.2542,
+              12.46443,
+              -0.19768,
+              1,
+              1.011
+            ],
+            [
+              8.21703,
+              12.43153,
+              -0.1977,
+              2,
+              4.499
+            ],
+            [
+              8.18052,
+              12.39448,
+              -0.19942,
+              3,
+              3.993
+            ],
+            [
+              8.14492,
+              12.36373,
+              -0.20167,
+              2,
+              6.935
+            ],
+            [
+              8.10838,
+              12.32914,
+              -0.20148,
+              1,
+              5.051
+            ],
+            [
+              8.07258,
+              12.29036,
+              -0.20325,
+              3,
+              4.561
+            ],
+            [
+              8.04016,
+              12.25704,
+              -0.20438,
+              2,
+              9.411
+            ],
+            [
+              8.00883,
+              12.22609,
+              -0.20561,
+              2,
+              11.182
+            ],
+            [
+              7.97655,
+              12.19134,
+              -0.20439,
+              1,
+              9.349
+            ],
+            [
+              7.94495,
+              12.15242,
+              -0.20492,
+              3,
+              8.75
+            ],
+            [
+              7.91639,
+              12.11856,
+              -0.20493,
+              2,
+              13.359
+            ],
+            [
+              7.88875,
+              12.08048,
+              -0.20735,
+              3,
+              12.63
+            ],
+            [
+              7.86295,
+              12.04197,
+              -0.20928,
+              2,
+              13.752
+            ],
+            [
+              7.83853,
+              12.00839,
+              -0.21144,
+              2,
+              16.982
+            ],
+            [
+              7.816,
+              11.98022,
+              -0.21366,
+              2,
+              20.641
+            ],
+            [
+              7.79276,
+              11.94817,
+              -0.21406,
+              1,
+              18.642
+            ],
+            [
+              7.76876,
+              11.91233,
+              -0.21244,
+              1,
+              16.846
+            ],
+            [
+              7.74556,
+              11.87236,
+              -0.21287,
+              3,
+              15.969
+            ],
+            [
+              7.72199,
+              11.83448,
+              -0.21406,
+              2,
+              16.896
+            ],
+            [
+              7.70034,
+              11.79804,
+              -0.21492,
+              2,
+              18.99
+            ],
+            [
+              7.68179,
+              11.76464,
+              -0.21508,
+              2,
+              22.648
+            ],
+            [
+              7.66376,
+              11.73072,
+              -0.21534,
+              2,
+              22.855
+            ],
+            [
+              7.6491,
+              11.70013,
+              -0.21481,
+              2,
+              26.794
+            ],
+            [
+              7.63444,
+              11.66555,
+              -0.21427,
+              0,
+              25.12
+            ],
+            [
+              7.62257,
+              11.63693,
+              -0.21346,
+              2,
+              30.146
+            ],
+            [
+              7.6107,
+              11.60432,
+              -0.21264,
+              0,
+              28.383
+            ],
+            [
+              7.59883,
+              11.56771,
+              -0.21183,
+              0,
+              26.611
+            ],
+            [
+              7.58965,
+              11.53145,
+              -0.21022,
+              2,
+              28.262
+            ],
+            [
+              7.58018,
+              11.49616,
+              -0.20923,
+              2,
+              29.061
+            ],
+            [
+              7.57299,
+              11.46193,
+              -0.20768,
+              2,
+              30.838
+            ],
+            [
+              7.56874,
+              11.43307,
+              -0.20571,
+              2,
+              35.383
+            ],
+            [
+              7.56448,
+              11.40022,
+              -0.20374,
+              0,
+              33.447
+            ],
+            [
+              7.56022,
+              11.36337,
+              -0.20177,
+              0,
+              31.556
+            ],
+            [
+              7.55662,
+              11.3275,
+              -0.19996,
+              2,
+              32.718
+            ],
+            [
+              7.5535,
+              11.29347,
+              -0.19847,
+              2,
+              34.34
+            ],
+            [
+              7.55136,
+              11.26569,
+              -0.19747,
+              2,
+              38.793
+            ],
+            [
+              7.54922,
+              11.2339,
+              -0.19647,
+              0,
+              36.704
+            ],
+            [
+              7.54708,
+              11.19811,
+              -0.19548,
+              0,
+              34.669
+            ],
+            [
+              7.54552,
+              11.16857,
+              -0.19513,
+              2,
+              39.031
+            ],
+            [
+              7.54334,
+              11.13523,
+              -0.19312,
+              1,
+              37.112
+            ],
+            [
+              7.54111,
+              11.10674,
+              -0.19191,
+              2,
+              40.543
+            ],
+            [
+              7.53888,
+              11.07424,
+              -0.19069,
+              0,
+              38.485
+            ],
+            [
+              7.53695,
+              11.0475,
+              -0.19021,
+              2,
+              42.47
+            ],
+            [
+              7.53501,
+              11.01677,
+              -0.18972,
+              0,
+              40.311
+            ],
+            [
+              7.53241,
+              10.98212,
+              -0.18754,
+              1,
+              38.337
+            ],
+            [
+              7.52999,
+              10.95192,
+              -0.18599,
+              2,
+              41.591
+            ],
+            [
+              7.52757,
+              10.91772,
+              -0.18445,
+              0,
+              39.591
+            ],
+            [
+              7.52529,
+              10.88368,
+              -0.1832,
+              2,
+              40.03
+            ],
+            [
+              7.5238,
+              10.85318,
+              -0.18223,
+              2,
+              42.684
+            ],
+            [
+              7.52231,
+              10.81867,
+              -0.18126,
+              0,
+              40.621
+            ],
+            [
+              7.52195,
+              10.78884,
+              -0.18049,
+              2,
+              43.998
+            ],
+            [
+              7.5216,
+              10.75501,
+              -0.17972,
+              0,
+              41.901
+            ],
+            [
+              7.52151,
+              10.72215,
+              -0.17925,
+              2,
+              42.775
+            ],
+            [
+              7.52216,
+              10.69003,
+              -0.17883,
+              2,
+              43.475
+            ],
+            [
+              7.52287,
+              10.65988,
+              -0.17887,
+              2,
+              44.909
+            ],
+            [
+              7.52268,
+              10.62585,
+              -0.17659,
+              1,
+              43.053
+            ],
+            [
+              7.52396,
+              10.59535,
+              -0.17426,
+              2,
+              45.763
+            ],
+            [
+              7.52524,
+              10.56084,
+              -0.17193,
+              0,
+              43.838
+            ],
+            [
+              7.52769,
+              10.52849,
+              -0.16955,
+              2,
+              45.592
+            ],
+            [
+              7.53004,
+              10.5,
+              -0.16783,
+              2,
+              48.45
+            ],
+            [
+              7.53238,
+              10.46752,
+              -0.16612,
+              0,
+              46.449
+            ],
+            [
+              7.53616,
+              10.43599,
+              -0.16413,
+              2,
+              47.256
+            ],
+            [
+              7.54123,
+              10.40846,
+              -0.16216,
+              2,
+              49.902
+            ],
+            [
+              7.5463,
+              10.37693,
+              -0.16018,
+              0,
+              47.982
+            ],
+            [
+              7.55228,
+              10.34905,
+              -0.15836,
+              2,
+              50.387
+            ],
+            [
+              7.55827,
+              10.31717,
+              -0.15653,
+              0,
+              48.489
+            ],
+            [
+              7.56663,
+              10.285,
+              -0.15389,
+              2,
+              48.055
+            ],
+            [
+              7.57562,
+              10.25533,
+              -0.15141,
+              2,
+              49.753
+            ],
+            [
+              7.58462,
+              10.22167,
+              -0.14894,
+              0,
+              48.05
+            ],
+            [
+              7.59546,
+              10.19086,
+              -0.14609,
+              2,
+              49.507
+            ],
+            [
+              7.60593,
+              10.16119,
+              -0.14376,
+              2,
+              50.711
+            ],
+            [
+              7.6164,
+              10.12752,
+              -0.14144,
+              0,
+              49.061
+            ],
+            [
+              7.6274,
+              10.09647,
+              -0.13929,
+              2,
+              50.779
+            ],
+            [
+              7.63732,
+              10.06623,
+              -0.13796,
+              2,
+              52.004
+            ],
+            [
+              7.64936,
+              10.04125,
+              -0.13624,
+              2,
+              54.229
+            ],
+            [
+              7.6614,
+              10.01227,
+              -0.13452,
+              0,
+              52.627
+            ],
+            [
+              7.67349,
+              9.98518,
+              -0.13315,
+              2,
+              53.902
+            ],
+            [
+              7.68559,
+              9.9541,
+              -0.13177,
+              0,
+              52.253
+            ],
+            [
+              7.70015,
+              9.92715,
+              -0.12976,
+              2,
+              53.511
+            ],
+            [
+              7.71471,
+              9.89619,
+              -0.12775,
+              0,
+              52.061
+            ],
+            [
+              7.72878,
+              9.86966,
+              -0.12646,
+              2,
+              54.924
+            ],
+            [
+              7.74285,
+              9.83913,
+              -0.12517,
+              0,
+              53.382
+            ],
+            [
+              7.75847,
+              9.81172,
+              -0.12358,
+              2,
+              54.407
+            ],
+            [
+              7.7741,
+              9.78031,
+              -0.12198,
+              0,
+              52.969
+            ],
+            [
+              7.79072,
+              9.75527,
+              -0.12052,
+              2,
+              55.801
+            ],
+            [
+              7.80734,
+              9.72623,
+              -0.11906,
+              0,
+              54.444
+            ],
+            [
+              7.8253,
+              9.70129,
+              -0.11742,
+              2,
+              55.776
+            ],
+            [
+              7.84326,
+              9.67234,
+              -0.11579,
+              0,
+              54.512
+            ],
+            [
+              7.86129,
+              9.64681,
+              -0.11452,
+              2,
+              56.298
+            ],
+            [
+              7.87838,
+              9.61732,
+              -0.1109,
+              1,
+              56.003
+            ],
+            [
+              7.89646,
+              9.59366,
+              -0.10732,
+              2,
+              58.534
+            ],
+            [
+              7.91455,
+              9.566,
+              -0.10375,
+              0,
+              57.489
+            ],
+            [
+              7.93263,
+              9.53434,
+              -0.10017,
+              0,
+              56.367
+            ],
+            [
+              7.95305,
+              9.50648,
+              -0.09588,
+              2,
+              57.221
+            ],
+            [
+              7.97347,
+              9.47461,
+              -0.09159,
+              0,
+              56.283
+            ],
+            [
+              7.9944,
+              9.4492,
+              -0.08751,
+              2,
+              59.37
+            ],
+            [
+              8.01533,
+              9.41978,
+              -0.08343,
+              0,
+              58.484
+            ],
+            [
+              8.0359,
+              9.39331,
+              -0.07978,
+              2,
+              60.529
+            ],
+            [
+              8.05648,
+              9.36283,
+              -0.07613,
+              0,
+              59.563
+            ],
+            [
+              8.07881,
+              9.3377,
+              -0.072,
+              2,
+              61.163
+            ],
+            [
+              8.10114,
+              9.30857,
+              -0.06787,
+              0,
+              60.357
+            ],
+            [
+              8.12425,
+              9.28341,
+              -0.06363,
+              2,
+              61.971
+            ],
+            [
+              8.14736,
+              9.25424,
+              -0.05939,
+              0,
+              61.211
+            ],
+            [
+              8.1693,
+              9.23066,
+              -0.05595,
+              2,
+              64.804
+            ],
+            [
+              8.19124,
+              9.20307,
+              -0.05252,
+              0,
+              63.949
+            ],
+            [
+              8.21318,
+              9.17149,
+              -0.04908,
+              0,
+              63.007
+            ],
+            [
+              8.23715,
+              9.1439,
+              -0.04489,
+              2,
+              63.869
+            ],
+            [
+              8.26111,
+              9.11232,
+              -0.0407,
+              0,
+              63.091
+            ],
+            [
+              8.28617,
+              9.08119,
+              -0.03609,
+              2,
+              63.168
+            ],
+            [
+              8.31198,
+              9.05261,
+              -0.03125,
+              2,
+              64.324
+            ],
+            [
+              8.33849,
+              9.03019,
+              -0.02623,
+              2,
+              66.598
+            ],
+            [
+              8.365,
+              9.00377,
+              -0.0212,
+              0,
+              66.13
+            ],
+            [
+              8.39151,
+              8.97335,
+              -0.01618,
+              0,
+              65.565
+            ],
+            [
+              8.41949,
+              8.9485,
+              -0.01055,
+              2,
+              67.197
+            ],
+            [
+              8.44747,
+              8.91966,
+              -0.00492,
+              0,
+              66.784
+            ],
+            [
+              8.47559,
+              8.8946,
+              0.00076,
+              2,
+              68.593
+            ],
+            [
+              8.50371,
+              8.86555,
+              0.00644,
+              0,
+              67.048
+            ],
+            [
+              8.53237,
+              8.84198,
+              0.01239,
+              2,
+              68.067
+            ],
+            [
+              8.56104,
+              8.81442,
+              0.01835,
+              0,
+              66.548
+            ],
+            [
+              8.5897,
+              8.78285,
+              0.0243,
+              0,
+              64.94
+            ],
+            [
+              8.61646,
+              8.75567,
+              0.02947,
+              2,
+              67.759
+            ],
+            [
+              8.64322,
+              8.72448,
+              0.03464,
+              0,
+              66.163
+            ],
+            [
+              8.67017,
+              8.693,
+              0.03995,
+              2,
+              65.587
+            ],
+            [
+              8.69588,
+              8.66317,
+              0.0448,
+              2,
+              66.903
+            ],
+            [
+              8.71959,
+              8.63925,
+              0.04893,
+              2,
+              70.479
+            ],
+            [
+              8.7433,
+              8.61134,
+              0.05305,
+              0,
+              68.932
+            ],
+            [
+              8.76784,
+              8.57941,
+              0.05509,
+              3,
+              66.696
+            ],
+            [
+              8.79108,
+              8.54724,
+              0.05662,
+              2,
+              67.581
+            ],
+            [
+              8.81497,
+              8.51715,
+              0.05861,
+              2,
+              68.042
+            ],
+            [
+              8.83944,
+              8.49188,
+              0.06111,
+              2,
+              69.438
+            ],
+            [
+              8.86392,
+              8.46261,
+              0.06361,
+              0,
+              68.062
+            ],
+            [
+              8.88746,
+              8.43323,
+              0.06579,
+              2,
+              68.669
+            ],
+            [
+              8.91247,
+              8.40375,
+              0.06877,
+              2,
+              67.426
+            ],
+            [
+              8.93678,
+              8.37433,
+              0.07155,
+              2,
+              67.872
+            ],
+            [
+              8.95949,
+              8.34952,
+              0.07388,
+              2,
+              70.866
+            ],
+            [
+              8.98219,
+              8.3207,
+              0.0762,
+              0,
+              69.435
+            ],
+            [
+              9.00552,
+              8.29276,
+              0.07899,
+              2,
+              69.224
+            ],
+            [
+              9.02982,
+              8.26085,
+              0.07937,
+              3,
+              67.047
+            ],
+            [
+              9.05164,
+              8.23364,
+              0.07891,
+              2,
+              71.092
+            ],
+            [
+              9.0736,
+              8.20948,
+              0.07878,
+              2,
+              72.35
+            ],
+            [
+              9.09557,
+              8.18131,
+              0.07865,
+              0,
+              71.156
+            ],
+            [
+              9.11776,
+              8.15858,
+              0.07897,
+              2,
+              73.247
+            ],
+            [
+              9.13996,
+              8.13184,
+              0.07929,
+              0,
+              72.053
+            ],
+            [
+              9.16316,
+              8.10598,
+              0.08025,
+              2,
+              71.679
+            ],
+            [
+              9.18673,
+              8.08433,
+              0.08168,
+              2,
+              72.91
+            ],
+            [
+              9.21029,
+              8.05869,
+              0.08312,
+              0,
+              71.691
+            ],
+            [
+              9.23386,
+              8.02905,
+              0.08455,
+              0,
+              70.37
+            ],
+            [
+              9.25667,
+              8.0052,
+              0.08602,
+              2,
+              73.267
+            ],
+            [
+              9.27948,
+              7.97736,
+              0.08748,
+              0,
+              71.949
+            ],
+            [
+              9.3014,
+              7.95143,
+              0.08878,
+              2,
+              73.42
+            ],
+            [
+              9.32401,
+              7.9215,
+              0.08832,
+              3,
+              71.532
+            ],
+            [
+              9.34501,
+              7.89348,
+              0.08736,
+              2,
+              73.782
+            ],
+            [
+              9.36692,
+              7.87078,
+              0.08719,
+              2,
+              75.398
+            ],
+            [
+              9.38882,
+              7.84408,
+              0.08702,
+              0,
+              74.236
+            ],
+            [
+              9.41165,
+              7.82231,
+              0.08764,
+              2,
+              75.459
+            ],
+            [
+              9.43449,
+              7.79655,
+              0.08826,
+              0,
+              74.282
+            ],
+            [
+              9.45655,
+              7.77498,
+              0.08885,
+              2,
+              76.502
+            ],
+            [
+              9.47861,
+              7.74941,
+              0.08945,
+              0,
+              75.296
+            ],
+            [
+              9.49865,
+              7.72384,
+              0.08928,
+              2,
+              76.928
+            ],
+            [
+              9.51673,
+              7.69883,
+              0.08839,
+              2,
+              78.781
+            ],
+            [
+              9.53557,
+              7.67403,
+              0.08803,
+              2,
+              78.453
+            ],
+            [
+              9.55329,
+              7.65405,
+              0.08751,
+              2,
+              81.411
+            ],
+            [
+              9.571,
+              7.63007,
+              0.08698,
+              0,
+              80.141
+            ],
+            [
+              9.58872,
+              7.60209,
+              0.08646,
+              0,
+              78.766
+            ],
+            [
+              9.60699,
+              7.57733,
+              0.08648,
+              2,
+              79.986
+            ],
+            [
+              9.62511,
+              7.55709,
+              0.08677,
+              2,
+              82.019
+            ],
+            [
+              9.64324,
+              7.53285,
+              0.08706,
+              0,
+              80.676
+            ],
+            [
+              9.66137,
+              7.50461,
+              0.08736,
+              0,
+              79.229
+            ],
+            [
+              9.68005,
+              7.48132,
+              0.08826,
+              2,
+              81.091
+            ],
+            [
+              9.69872,
+              7.45402,
+              0.08917,
+              0,
+              79.629
+            ],
+            [
+              9.71493,
+              7.43282,
+              0.08935,
+              2,
+              84.157
+            ],
+            [
+              9.73115,
+              7.40763,
+              0.08954,
+              0,
+              82.684
+            ],
+            [
+              9.74753,
+              7.38453,
+              0.09006,
+              2,
+              83.572
+            ],
+            [
+              9.76392,
+              7.35744,
+              0.09058,
+              0,
+              82.027
+            ],
+            [
+              9.78057,
+              7.33471,
+              0.09157,
+              2,
+              83.886
+            ],
+            [
+              9.79722,
+              7.30798,
+              0.09256,
+              0,
+              82.314
+            ],
+            [
+              9.81304,
+              7.28264,
+              0.09339,
+              2,
+              83.551
+            ],
+            [
+              9.82948,
+              7.25341,
+              0.09266,
+              3,
+              81.599
+            ],
+            [
+              9.84623,
+              7.22972,
+              0.09248,
+              2,
+              84.171
+            ],
+            [
+              9.86298,
+              7.20203,
+              0.09229,
+              0,
+              82.705
+            ],
+            [
+              9.88028,
+              7.17657,
+              0.09263,
+              2,
+              83.487
+            ],
+            [
+              9.89589,
+              7.156,
+              0.09256,
+              2,
+              86.933
+            ],
+            [
+              9.9115,
+              7.13142,
+              0.0925,
+              0,
+              85.463
+            ],
+            [
+              9.92775,
+              7.10943,
+              0.09301,
+              2,
+              86.232
+            ],
+            [
+              9.94399,
+              7.08344,
+              0.09352,
+              0,
+              84.701
+            ],
+            [
+              9.95919,
+              7.06353,
+              0.09398,
+              2,
+              88.227
+            ],
+            [
+              9.97439,
+              7.03962,
+              0.09444,
+              0,
+              86.691
+            ],
+            [
+              9.98959,
+              7.01171,
+              0.0949,
+              0,
+              85.061
+            ],
+            [
+              10.00476,
+              6.98586,
+              0.09562,
+              2,
+              86.162
+            ],
+            [
+              10.01932,
+              6.96448,
+              0.09643,
+              2,
+              88.69
+            ],
+            [
+              10.03389,
+              6.93909,
+              0.09723,
+              0,
+              87.037
+            ],
+            [
+              10.04922,
+              6.90971,
+              0.09612,
+              3,
+              84.899
+            ],
+            [
+              10.06501,
+              6.88025,
+              0.09539,
+              2,
+              84.803
+            ],
+            [
+              10.08195,
+              6.85181,
+              0.09541,
+              2,
+              84.741
+            ],
+            [
+              10.09948,
+              6.82939,
+              0.09614,
+              2,
+              87.148
+            ],
+            [
+              10.11701,
+              6.80297,
+              0.09687,
+              0,
+              85.649
+            ],
+            [
+              10.13414,
+              6.77628,
+              0.09758,
+              2,
+              85.825
+            ],
+            [
+              10.15201,
+              6.75526,
+              0.09907,
+              2,
+              87.731
+            ],
+            [
+              10.16988,
+              6.73023,
+              0.10056,
+              0,
+              86.205
+            ],
+            [
+              10.18767,
+              6.70802,
+              0.10232,
+              2,
+              87.388
+            ],
+            [
+              10.20545,
+              6.68181,
+              0.10409,
+              0,
+              85.795
+            ],
+            [
+              10.2215,
+              6.66062,
+              0.10549,
+              2,
+              89.193
+            ],
+            [
+              10.23755,
+              6.63543,
+              0.10689,
+              0,
+              87.564
+            ],
+            [
+              10.2544,
+              6.60638,
+              0.10626,
+              3,
+              85.462
+            ],
+            [
+              10.27036,
+              6.58029,
+              0.10557,
+              2,
+              87.658
+            ],
+            [
+              10.28704,
+              6.55906,
+              0.10564,
+              2,
+              89.439
+            ],
+            [
+              10.30372,
+              6.53382,
+              0.1057,
+              0,
+              87.983
+            ],
+            [
+              10.31998,
+              6.51284,
+              0.10598,
+              2,
+              90.217
+            ],
+            [
+              10.33624,
+              6.48786,
+              0.10626,
+              0,
+              88.72
+            ],
+            [
+              10.35355,
+              6.46288,
+              0.10721,
+              2,
+              87.98
+            ],
+            [
+              10.37137,
+              6.43845,
+              0.10863,
+              2,
+              87.8
+            ],
+            [
+              10.38924,
+              6.41847,
+              0.11049,
+              2,
+              89.49
+            ],
+            [
+              10.40711,
+              6.39448,
+              0.11235,
+              0,
+              87.942
+            ],
+            [
+              10.42585,
+              6.36662,
+              0.11198,
+              3,
+              85.778
+            ],
+            [
+              10.44361,
+              6.34005,
+              0.11144,
+              2,
+              87.204
+            ],
+            [
+              10.46163,
+              6.31381,
+              0.11123,
+              2,
+              87.279
+            ],
+            [
+              10.47903,
+              6.2909,
+              0.11112,
+              2,
+              89.276
+            ],
+            [
+              10.49658,
+              6.2705,
+              0.11141,
+              2,
+              90.202
+            ],
+            [
+              10.51414,
+              6.2461,
+              0.11171,
+              0,
+              88.782
+            ],
+            [
+              10.52933,
+              6.22612,
+              0.11135,
+              2,
+              92.476
+            ],
+            [
+              10.54453,
+              6.20215,
+              0.11099,
+              0,
+              90.997
+            ],
+            [
+              10.55764,
+              6.18078,
+              0.11001,
+              2,
+              93.743
+            ],
+            [
+              10.57035,
+              6.16216,
+              0.10919,
+              2,
+              95.38
+            ],
+            [
+              10.58306,
+              6.13955,
+              0.10837,
+              0,
+              93.826
+            ],
+            [
+              10.59593,
+              6.12025,
+              0.10799,
+              2,
+              95.377
+            ],
+            [
+              10.6088,
+              6.09696,
+              0.10761,
+              0,
+              93.765
+            ],
+            [
+              10.61996,
+              6.07501,
+              0.1067,
+              2,
+              95.598
+            ],
+            [
+              10.63069,
+              6.05894,
+              0.10609,
+              2,
+              98.821
+            ],
+            [
+              10.64142,
+              6.03887,
+              0.10547,
+              0,
+              97.173
+            ],
+            [
+              10.65215,
+              6.0148,
+              0.10486,
+              0,
+              95.419
+            ],
+            [
+              10.6623,
+              5.99577,
+              0.10441,
+              2,
+              98.484
+            ],
+            [
+              10.67245,
+              5.97274,
+              0.10397,
+              0,
+              96.691
+            ],
+            [
+              10.68267,
+              5.95443,
+              0.10397,
+              2,
+              99.144
+            ],
+            [
+              10.69289,
+              5.93212,
+              0.10398,
+              0,
+              97.321
+            ],
+            [
+              10.70124,
+              5.90978,
+              0.10332,
+              2,
+              98.333
+            ],
+            [
+              10.70723,
+              5.89166,
+              0.10195,
+              2,
+              101.991
+            ],
+            [
+              10.7141,
+              5.8697,
+              0.09833,
+              3,
+              99.852
+            ],
+            [
+              10.71986,
+              5.84898,
+              0.09443,
+              2,
+              101.442
+            ],
+            [
+              10.72356,
+              5.8296,
+              0.08981,
+              2,
+              103.428
+            ],
+            [
+              10.72812,
+              5.80623,
+              0.08306,
+              3,
+              101.545
+            ],
+            [
+              10.73204,
+              5.78717,
+              0.07633,
+              2,
+              105.112
+            ],
+            [
+              10.73499,
+              5.76408,
+              0.07205,
+              1,
+              103.575
+            ],
+            [
+              10.73724,
+              5.74477,
+              0.0677,
+              2,
+              106.59
+            ],
+            [
+              10.7402,
+              5.72157,
+              0.06155,
+              3,
+              104.786
+            ],
+            [
+              10.74359,
+              5.70044,
+              0.05577,
+              2,
+              106.592
+            ],
+            [
+              10.74521,
+              5.6814,
+              0.04932,
+              2,
+              108.948
+            ],
+            [
+              10.7461,
+              5.65838,
+              0.04472,
+              1,
+              107.192
+            ],
+            [
+              10.74514,
+              5.64049,
+              0.03945,
+              2,
+              111.156
+            ],
+            [
+              10.74327,
+              5.61859,
+              0.0365,
+              1,
+              108.98
+            ],
+            [
+              10.74206,
+              5.60273,
+              0.03403,
+              2,
+              113.221
+            ],
+            [
+              10.74004,
+              5.5828,
+              0.03357,
+              1,
+              110.718
+            ],
+            [
+              10.73803,
+              5.55888,
+              0.03312,
+              0,
+              108.47
+            ],
+            [
+              10.7349,
+              5.53966,
+              0.03228,
+              2,
+              111.442
+            ],
+            [
+              10.73178,
+              5.51645,
+              0.03144,
+              0,
+              109.262
+            ],
+            [
+              10.72764,
+              5.49402,
+              0.03021,
+              2,
+              109.713
+            ],
+            [
+              10.72443,
+              5.46767,
+              0.02664,
+              3,
+              108.112
+            ],
+            [
+              10.72042,
+              5.44522,
+              0.02281,
+              2,
+              110.931
+            ],
+            [
+              10.71657,
+              5.42711,
+              0.01914,
+              2,
+              114.098
+            ],
+            [
+              10.71187,
+              5.40503,
+              0.01762,
+              1,
+              111.7
+            ],
+            [
+              10.70709,
+              5.38582,
+              0.01613,
+              2,
+              113.632
+            ],
+            [
+              10.7023,
+              5.36261,
+              0.01464,
+              0,
+              111.594
+            ],
+            [
+              10.69923,
+              5.34148,
+              0.01398,
+              2,
+              113.414
+            ],
+            [
+              10.69616,
+              5.31635,
+              0.01332,
+              0,
+              111.23
+            ],
+            [
+              10.69394,
+              5.29379,
+              0.01309,
+              2,
+              113.102
+            ],
+            [
+              10.69173,
+              5.26722,
+              0.01287,
+              0,
+              110.866
+            ],
+            [
+              10.68974,
+              5.24211,
+              0.01278,
+              2,
+              111.919
+            ],
+            [
+              10.68849,
+              5.22155,
+              0.01308,
+              2,
+              114.981
+            ],
+            [
+              10.68723,
+              5.197,
+              0.01339,
+              0,
+              112.644
+            ],
+            [
+              10.68508,
+              5.17587,
+              0.01332,
+              2,
+              114.831
+            ],
+            [
+              10.68293,
+              5.15075,
+              0.01325,
+              0,
+              112.558
+            ],
+            [
+              10.68005,
+              5.12632,
+              0.01287,
+              2,
+              113.005
+            ],
+            [
+              10.67581,
+              5.10289,
+              0.0119,
+              2,
+              113.517
+            ],
+            [
+              10.67127,
+              5.08481,
+              0.01083,
+              2,
+              116.912
+            ],
+            [
+              10.66672,
+              5.06274,
+              0.00976,
+              0,
+              114.813
+            ],
+            [
+              10.66104,
+              5.04141,
+              0.00819,
+              2,
+              115.108
+            ],
+            [
+              10.6563,
+              5.02308,
+              0.00708,
+              2,
+              117.377
+            ],
+            [
+              10.65157,
+              5.00075,
+              0.00598,
+              0,
+              115.293
+            ],
+            [
+              10.6464,
+              4.97864,
+              0.00468,
+              2,
+              115.462
+            ],
+            [
+              10.63958,
+              4.95784,
+              0.00263,
+              2,
+              115.9
+            ],
+            [
+              10.63275,
+              4.94104,
+              0.00058,
+              2,
+              118.407
+            ],
+            [
+              10.62504,
+              4.92025,
+              0.00077,
+              1,
+              115.819
+            ],
+            [
+              10.61732,
+              4.89546,
+              0.00096,
+              0,
+              113.798
+            ],
+            [
+              10.61003,
+              4.87184,
+              0.00134,
+              2,
+              114.688
+            ],
+            [
+              10.60274,
+              4.84422,
+              0.00173,
+              0,
+              112.609
+            ],
+            [
+              10.59517,
+              4.81941,
+              0.00199,
+              2,
+              114.276
+            ],
+            [
+              10.58634,
+              4.79858,
+              0.00168,
+              2,
+              116.087
+            ],
+            [
+              10.57751,
+              4.77375,
+              0.00136,
+              0,
+              114.187
+            ],
+            [
+              10.56918,
+              4.75347,
+              0.00128,
+              2,
+              117.074
+            ],
+            [
+              10.56085,
+              4.72919,
+              0.0012,
+              0,
+              115.123
+            ],
+            [
+              10.5543,
+              4.70563,
+              0.00195,
+              2,
+              116.256
+            ],
+            [
+              10.54776,
+              4.67808,
+              0.0027,
+              0,
+              114.097
+            ],
+            [
+              10.54115,
+              4.65376,
+              0.00343,
+              2,
+              116.077
+            ],
+            [
+              10.53498,
+              4.63502,
+              0.00438,
+              2,
+              119.514
+            ],
+            [
+              10.52882,
+              4.61228,
+              0.00532,
+              0,
+              117.323
+            ],
+            [
+              10.52265,
+              4.58553,
+              0.00627,
+              0,
+              115.12
+            ],
+            [
+              10.5182,
+              4.56033,
+              0.00803,
+              2,
+              116.468
+            ],
+            [
+              10.51445,
+              4.5311,
+              0.00803,
+              3,
+              114.42
+            ],
+            [
+              10.51191,
+              4.50497,
+              0.00862,
+              2,
+              116.641
+            ],
+            [
+              10.50786,
+              4.47876,
+              0.00852,
+              2,
+              116.393
+            ],
+            [
+              10.50405,
+              4.45409,
+              0.00856,
+              2,
+              117.472
+            ],
+            [
+              10.50086,
+              4.4315,
+              0.0089,
+              2,
+              118.915
+            ],
+            [
+              10.49767,
+              4.40491,
+              0.00925,
+              0,
+              116.611
+            ],
+            [
+              10.49506,
+              4.38258,
+              0.0099,
+              2,
+              119.432
+            ],
+            [
+              10.49245,
+              4.35626,
+              0.01055,
+              0,
+              117.066
+            ],
+            [
+              10.48966,
+              4.3298,
+              0.01114,
+              2,
+              116.922
+            ],
+            [
+              10.4859,
+              4.30973,
+              0.01132,
+              2,
+              120.82
+            ],
+            [
+              10.48213,
+              4.28566,
+              0.01151,
+              0,
+              118.515
+            ],
+            [
+              10.47966,
+              4.2644,
+              0.01233,
+              2,
+              120.463
+            ],
+            [
+              10.47718,
+              4.23913,
+              0.01315,
+              0,
+              118.036
+            ],
+            [
+              10.47635,
+              4.21341,
+              0.01475,
+              2,
+              117.7
+            ],
+            [
+              10.47383,
+              4.19027,
+              0.01561,
+              2,
+              119.092
+            ],
+            [
+              10.47205,
+              4.16308,
+              0.0146,
+              3,
+              116.864
+            ],
+            [
+              10.46974,
+              4.13636,
+              0.01338,
+              2,
+              117.197
+            ],
+            [
+              10.46873,
+              4.11598,
+              0.01282,
+              2,
+              121.443
+            ],
+            [
+              10.46772,
+              4.0916,
+              0.01226,
+              0,
+              119.022
+            ],
+            [
+              10.46506,
+              4.06929,
+              0.01097,
+              2,
+              120.218
+            ],
+            [
+              10.46219,
+              4.05008,
+              0.00961,
+              2,
+              122.178
+            ],
+            [
+              10.45802,
+              4.03325,
+              0.00769,
+              2,
+              123.384
+            ],
+            [
+              10.45385,
+              4.01241,
+              0.00576,
+              0,
+              121.164
+            ],
+            [
+              10.45001,
+              3.99675,
+              0.00401,
+              2,
+              124.509
+            ],
+            [
+              10.44617,
+              3.97709,
+              0.00226,
+              0,
+              122.229
+            ],
+            [
+              10.44356,
+              3.95939,
+              0.00109,
+              2,
+              123.657
+            ],
+            [
+              10.44095,
+              3.93769,
+              -9e-05,
+              0,
+              121.18
+            ],
+            [
+              10.43809,
+              3.91868,
+              -0.00138,
+              2,
+              122.489
+            ],
+            [
+              10.4348,
+              3.91356,
+              -0.00294,
+              2,
+              150.385
+            ],
+            [
+              10.43265,
+              3.91218,
+              -0.00384,
+              0,
+              152.698
+            ],
+            [
+              10.43138,
+              3.91435,
+              -0.00425,
+              0,
+              153.033
+            ],
+            [
+              10.43012,
+              3.91947,
+              -0.0046,
+              0,
+              151.287
+            ],
+            [
+              10.4297,
+              3.92523,
+              0.00191,
+              0,
+              151.193
+            ],
+            [
+              10.42878,
+              3.92743,
+              0.00447,
+              0,
+              153.059
+            ],
+            [
+              10.42789,
+              3.92742,
+              0.00447,
+              0,
+              154.054
+            ],
+            [
+              10.42756,
+              3.92741,
+              0.00448,
+              0,
+              154.621
+            ],
+            [
+              10.42763,
+              3.92741,
+              0.00447,
+              0,
+              154.876
+            ],
+            [
+              10.42779,
+              3.92741,
+              0.00444,
+              0,
+              154.795
+            ],
+            [
+              10.42787,
+              3.92741,
+              0.00443,
+              0,
+              154.876
+            ],
+            [
+              10.42787,
+              3.92741,
+              0.00443,
+              0,
+              154.952
+            ],
+            [
+              10.42784,
+              3.92741,
+              0.00444,
+              0,
+              154.927
+            ],
+            [
+              10.42783,
+              3.92741,
+              0.00444,
+              0,
+              154.936
+            ],
+            [
+              10.42782,
+              3.92741,
+              0.00444,
+              0,
+              154.95
+            ],
+            [
+              10.42783,
+              3.92741,
+              0.00444,
+              0,
+              154.949
+            ],
+            [
+              10.42783,
+              3.92741,
+              0.00444,
+              0,
+              154.949
+            ],
+            [
+              10.42783,
+              3.92741,
+              0.00444,
+              0,
+              154.952
+            ],
+            [
+              10.42783,
+              3.92741,
+              0.00444,
+              0,
+              154.952
+            ],
+            [
+              10.42783,
+              3.92741,
+              0.00444,
+              0,
+              154.952
+            ],
+            [
+              10.42783,
+              3.92741,
+              0.00444,
+              0,
+              154.952
+            ],
+            [
+              10.42783,
+              3.92741,
+              0.00444,
+              0,
+              154.953
+            ],
+            [
+              10.42783,
+              3.92741,
+              0.00444,
+              0,
+              154.953
+            ],
+            [
+              10.42783,
+              3.92741,
+              0.00444,
+              0,
+              154.953
+            ],
+            [
+              10.42783,
+              3.92741,
+              0.00444,
+              0,
+              154.953
+            ],
+            [
+              10.42783,
+              3.92741,
+              0.00444,
+              0,
+              154.953
+            ],
+            [
+              10.42783,
+              3.92741,
+              0.00444,
+              0,
+              154.953
+            ],
+            [
+              10.42783,
+              3.92741,
+              0.00444,
+              0,
+              154.953
+            ],
+            [
+              10.42783,
+              3.92741,
+              0.00444,
+              0,
+              154.953
+            ],
+            [
+              10.42783,
+              3.92741,
+              0.00444,
+              0,
+              154.953
+            ],
+            [
+              10.42783,
+              3.92741,
+              0.00444,
+              0,
+              154.953
+            ],
+            [
+              10.42783,
+              3.92741,
+              0.00444,
+              0,
+              154.953
+            ],
+            [
+              10.42783,
+              3.92741,
+              0.00444,
+              0,
+              254.953
+            ]
+          ]
+        },
+        "quantum_reflection_kernel": {
+          "seed": 4201,
+          "reward": -49.08610769547721,
+          "steps": 326,
+          "side_actions": 78,
+          "outcome": "crash",
+          "surface": [
+            [
+              0.0,
+              2.96539
+            ],
+            [
+              2.0,
+              4.33311
+            ],
+            [
+              4.0,
+              5.23725
+            ],
+            [
+              6.0,
+              4.32158
+            ],
+            [
+              8.0,
+              3.3
+            ],
+            [
+              10.0,
+              3.3
+            ],
+            [
+              12.0,
+              3.3
+            ],
+            [
+              14.0,
+              2.47003
+            ],
+            [
+              16.0,
+              3.47315
+            ],
+            [
+              18.0,
+              2.48193
+            ],
+            [
+              20.0,
+              2.96577
+            ]
+          ],
+          "pad": [
+            8.0,
+            12.0,
+            3.3333333333333335
+          ],
+          "frames": [
+            [
+              9.94313,
+              13.35588,
+              0.0066,
+              0,
+              0.0
+            ],
+            [
+              9.8871,
+              13.36843,
+              0.01091,
+              3,
+              0.901
+            ],
+            [
+              9.83168,
+              13.37692,
+              0.01369,
+              3,
+              1.554
+            ],
+            [
+              9.77717,
+              13.38138,
+              0.01418,
+              3,
+              2.752
+            ],
+            [
+              9.72362,
+              13.38182,
+              0.01223,
+              3,
+              4.191
+            ],
+            [
+              9.67098,
+              13.37831,
+              0.00803,
+              3,
+              5.697
+            ],
+            [
+              9.61912,
+              13.37081,
+              0.00187,
+              3,
+              7.173
+            ],
+            [
+              9.56792,
+              13.35931,
+              -0.00598,
+              3,
+              7.395
+            ],
+            [
+              9.51762,
+              13.34373,
+              -0.01603,
+              3,
+              7.178
+            ],
+            [
+              9.46814,
+              13.32414,
+              -0.02817,
+              3,
+              6.595
+            ],
+            [
+              9.41932,
+              13.30061,
+              -0.04196,
+              3,
+              5.552
+            ],
+            [
+              9.37124,
+              13.27302,
+              -0.05759,
+              3,
+              4.284
+            ],
+            [
+              9.32392,
+              13.24145,
+              -0.0751,
+              3,
+              2.765
+            ],
+            [
+              9.27838,
+              13.21044,
+              -0.09194,
+              2,
+              2.926
+            ],
+            [
+              9.2336,
+              13.18538,
+              -0.10884,
+              2,
+              3.557
+            ],
+            [
+              9.18883,
+              13.15634,
+              -0.12575,
+              0,
+              1.244
+            ],
+            [
+              9.14407,
+              13.12332,
+              -0.14265,
+              0,
+              -1.137
+            ],
+            [
+              9.10003,
+              13.0929,
+              -0.15966,
+              2,
+              -1.306
+            ],
+            [
+              9.05599,
+              13.05849,
+              -0.17667,
+              0,
+              -3.739
+            ],
+            [
+              9.01439,
+              13.0269,
+              -0.19311,
+              2,
+              -2.261
+            ],
+            [
+              8.97473,
+              12.99831,
+              -0.2093,
+              2,
+              -1.179
+            ],
+            [
+              8.93507,
+              12.96574,
+              -0.22549,
+              0,
+              -3.609
+            ],
+            [
+              8.89717,
+              12.93435,
+              -0.24142,
+              2,
+              -3.182
+            ],
+            [
+              8.86118,
+              12.9057,
+              -0.25723,
+              2,
+              -2.126
+            ],
+            [
+              8.8252,
+              12.87306,
+              -0.27305,
+              0,
+              -4.623
+            ],
+            [
+              8.79131,
+              12.84456,
+              -0.28894,
+              2,
+              -2.889
+            ],
+            [
+              8.75744,
+              12.81207,
+              -0.30483,
+              0,
+              -5.46
+            ],
+            [
+              8.72476,
+              12.77961,
+              -0.32075,
+              2,
+              -5.914
+            ],
+            [
+              8.69395,
+              12.75078,
+              -0.33697,
+              2,
+              -4.526
+            ],
+            [
+              8.66315,
+              12.71797,
+              -0.35318,
+              0,
+              -7.241
+            ],
+            [
+              8.63326,
+              12.68886,
+              -0.37023,
+              2,
+              -6.607
+            ],
+            [
+              8.60339,
+              12.65578,
+              -0.38728,
+              0,
+              -9.449
+            ],
+            [
+              8.57799,
+              12.62666,
+              -0.40381,
+              2,
+              -5.906
+            ],
+            [
+              8.5526,
+              12.59357,
+              -0.42033,
+              0,
+              -8.865
+            ],
+            [
+              8.53191,
+              12.56324,
+              -0.43615,
+              2,
+              -5.743
+            ],
+            [
+              8.51061,
+              12.52922,
+              -0.45013,
+              1,
+              -9.021
+            ],
+            [
+              8.4938,
+              12.49685,
+              -0.46337,
+              2,
+              -6.57
+            ],
+            [
+              8.47619,
+              12.46088,
+              -0.47421,
+              1,
+              -9.681
+            ],
+            [
+              8.46226,
+              12.43059,
+              -0.48557,
+              2,
+              -5.486
+            ],
+            [
+              8.44748,
+              12.39671,
+              -0.4944,
+              1,
+              -8.458
+            ],
+            [
+              8.43198,
+              12.35919,
+              -0.50106,
+              1,
+              -11.113
+            ],
+            [
+              8.42248,
+              12.32574,
+              -0.50708,
+              2,
+              -6.441
+            ],
+            [
+              8.41228,
+              12.28866,
+              -0.51092,
+              1,
+              -8.827
+            ],
+            [
+              8.40126,
+              12.24806,
+              -0.51219,
+              1,
+              -10.886
+            ],
+            [
+              8.3922,
+              12.2089,
+              -0.51389,
+              2,
+              -9.207
+            ],
+            [
+              8.3888,
+              12.17343,
+              -0.51506,
+              2,
+              -5.366
+            ],
+            [
+              8.38485,
+              12.13425,
+              -0.51455,
+              1,
+              -7.267
+            ],
+            [
+              8.38372,
+              12.09391,
+              -0.51354,
+              2,
+              -7.347
+            ],
+            [
+              8.38659,
+              12.05768,
+              -0.51277,
+              2,
+              -4.428
+            ],
+            [
+              8.39405,
+              12.02588,
+              -0.51206,
+              2,
+              -2.323
+            ],
+            [
+              8.40087,
+              11.99039,
+              -0.50943,
+              1,
+              -3.594
+            ],
+            [
+              8.41222,
+              11.95891,
+              -0.50679,
+              2,
+              -2.337
+            ],
+            [
+              8.4229,
+              11.92383,
+              -0.50206,
+              1,
+              -3.089
+            ],
+            [
+              8.43275,
+              11.8852,
+              -0.49475,
+              1,
+              -3.527
+            ],
+            [
+              8.44594,
+              11.84727,
+              -0.48712,
+              2,
+              -3.35
+            ],
+            [
+              8.46401,
+              11.81131,
+              -0.47878,
+              2,
+              -3.634
+            ],
+            [
+              8.48133,
+              11.77164,
+              -0.46829,
+              1,
+              -3.461
+            ],
+            [
+              8.50375,
+              11.73425,
+              -0.45701,
+              2,
+              -3.812
+            ],
+            [
+              8.53046,
+              11.70201,
+              -0.44582,
+              2,
+              -3.181
+            ],
+            [
+              8.55657,
+              11.66616,
+              -0.43269,
+              1,
+              -2.301
+            ],
+            [
+              8.58203,
+              11.62658,
+              -0.4177,
+              1,
+              -1.362
+            ],
+            [
+              8.6075,
+              11.58302,
+              -0.4027,
+              0,
+              -1.183
+            ],
+            [
+              8.63645,
+              11.53924,
+              -0.38692,
+              2,
+              -1.589
+            ],
+            [
+              8.6654,
+              11.49148,
+              -0.37113,
+              0,
+              -1.235
+            ],
+            [
+              8.69436,
+              11.43975,
+              -0.35534,
+              0,
+              -0.896
+            ],
+            [
+              8.72334,
+              11.38403,
+              -0.33955,
+              0,
+              -0.562
+            ],
+            [
+              8.75231,
+              11.32434,
+              -0.32377,
+              0,
+              -0.225
+            ],
+            [
+              8.7813,
+              11.26067,
+              -0.30798,
+              0,
+              0.123
+            ],
+            [
+              8.81029,
+              11.19302,
+              -0.2922,
+              0,
+              0.487
+            ],
+            [
+              8.83929,
+              11.12138,
+              -0.27641,
+              0,
+              0.872
+            ],
+            [
+              8.8683,
+              11.04578,
+              -0.26062,
+              0,
+              1.285
+            ],
+            [
+              8.89731,
+              10.96619,
+              -0.24484,
+              0,
+              1.727
+            ],
+            [
+              8.92632,
+              10.88262,
+              -0.22905,
+              0,
+              2.203
+            ],
+            [
+              8.95534,
+              10.79508,
+              -0.21327,
+              0,
+              2.715
+            ],
+            [
+              8.98437,
+              10.70355,
+              -0.19748,
+              0,
+              3.266
+            ],
+            [
+              9.01339,
+              10.61689,
+              -0.1825,
+              2,
+              8.669
+            ],
+            [
+              9.04539,
+              10.53412,
+              -0.16684,
+              2,
+              12.179
+            ],
+            [
+              9.07746,
+              10.45715,
+              -0.15189,
+              2,
+              17.813
+            ],
+            [
+              9.11174,
+              10.38031,
+              -0.13622,
+              2,
+              19.197
+            ],
+            [
+              9.14783,
+              10.30451,
+              -0.12004,
+              2,
+              21.287
+            ],
+            [
+              9.18354,
+              10.23318,
+              -0.10451,
+              2,
+              26.239
+            ],
+            [
+              9.21909,
+              10.16236,
+              -0.08926,
+              2,
+              28.891
+            ],
+            [
+              9.25438,
+              10.09173,
+              -0.07431,
+              2,
+              31.388
+            ],
+            [
+              9.28965,
+              10.02468,
+              -0.05964,
+              2,
+              35.503
+            ],
+            [
+              9.32526,
+              9.95911,
+              -0.04495,
+              2,
+              38.238
+            ],
+            [
+              9.36082,
+              9.8983,
+              -0.03047,
+              2,
+              42.799
+            ],
+            [
+              9.39585,
+              9.83904,
+              -0.01632,
+              2,
+              45.917
+            ],
+            [
+              9.43034,
+              9.78073,
+              -0.00245,
+              2,
+              48.71
+            ],
+            [
+              9.46471,
+              9.72325,
+              0.01135,
+              2,
+              48.88
+            ],
+            [
+              9.49802,
+              9.66765,
+              0.0247,
+              2,
+              49.698
+            ],
+            [
+              9.53006,
+              9.6132,
+              0.03752,
+              2,
+              50.318
+            ],
+            [
+              9.56194,
+              9.56244,
+              0.05039,
+              2,
+              51.459
+            ],
+            [
+              9.59488,
+              9.51375,
+              0.0639,
+              2,
+              50.87
+            ],
+            [
+              9.62752,
+              9.46732,
+              0.07745,
+              2,
+              51.204
+            ],
+            [
+              9.65813,
+              9.42452,
+              0.09034,
+              2,
+              53.356
+            ],
+            [
+              9.68715,
+              9.38205,
+              0.10267,
+              2,
+              53.712
+            ],
+            [
+              9.71622,
+              9.34074,
+              0.11528,
+              2,
+              53.296
+            ],
+            [
+              9.74433,
+              9.30349,
+              0.12786,
+              2,
+              54.872
+            ],
+            [
+              9.76995,
+              9.26954,
+              0.13974,
+              2,
+              57.166
+            ],
+            [
+              9.79631,
+              9.23173,
+              0.1497,
+              3,
+              54.255
+            ],
+            [
+              9.82149,
+              9.19623,
+              0.15955,
+              2,
+              55.422
+            ],
+            [
+              9.84764,
+              9.15682,
+              0.16692,
+              3,
+              52.553
+            ],
+            [
+              9.87235,
+              9.11979,
+              0.17412,
+              2,
+              54.225
+            ],
+            [
+              9.89484,
+              9.08723,
+              0.18099,
+              2,
+              57.383
+            ],
+            [
+              9.91819,
+              9.05083,
+              0.18564,
+              3,
+              54.864
+            ],
+            [
+              9.93953,
+              9.01516,
+              0.18977,
+              2,
+              56.381
+            ],
+            [
+              9.9608,
+              8.98098,
+              0.19435,
+              2,
+              56.935
+            ],
+            [
+              9.98281,
+              8.94293,
+              0.19703,
+              3,
+              54.685
+            ],
+            [
+              10.0022,
+              8.90506,
+              0.1989,
+              2,
+              56.459
+            ],
+            [
+              10.02053,
+              8.87263,
+              0.20116,
+              2,
+              59.934
+            ],
+            [
+              10.0395,
+              8.83637,
+              0.20174,
+              3,
+              57.918
+            ],
+            [
+              10.05658,
+              8.8017,
+              0.20199,
+              2,
+              60.081
+            ],
+            [
+              10.07352,
+              8.76723,
+              0.20256,
+              2,
+              60.448
+            ],
+            [
+              10.09011,
+              8.73725,
+              0.20376,
+              2,
+              63.08
+            ],
+            [
+              10.1073,
+              8.70346,
+              0.20337,
+              3,
+              61.155
+            ],
+            [
+              10.12129,
+              8.67348,
+              0.20227,
+              2,
+              65.321
+            ],
+            [
+              10.13445,
+              8.63928,
+              0.20332,
+              1,
+              63.85
+            ],
+            [
+              10.1468,
+              8.60831,
+              0.20469,
+              2,
+              66.167
+            ],
+            [
+              10.15978,
+              8.57344,
+              0.20443,
+              3,
+              64.049
+            ],
+            [
+              10.17037,
+              8.54472,
+              0.20404,
+              2,
+              68.952
+            ],
+            [
+              10.18163,
+              8.51209,
+              0.20192,
+              3,
+              66.95
+            ],
+            [
+              10.19162,
+              8.48356,
+              0.19997,
+              2,
+              70.291
+            ],
+            [
+              10.20068,
+              8.4508,
+              0.20046,
+              1,
+              68.613
+            ],
+            [
+              10.2075,
+              8.4211,
+              0.20058,
+              2,
+              71.443
+            ],
+            [
+              10.21497,
+              8.38747,
+              0.19906,
+              3,
+              69.341
+            ],
+            [
+              10.22038,
+              8.3595,
+              0.1975,
+              2,
+              73.836
+            ],
+            [
+              10.22661,
+              8.32769,
+              0.19381,
+              3,
+              71.933
+            ],
+            [
+              10.23359,
+              8.29212,
+              0.18812,
+              3,
+              70.343
+            ],
+            [
+              10.24061,
+              8.26069,
+              0.18314,
+              2,
+              73.627
+            ],
+            [
+              10.24832,
+              8.22533,
+              0.1764,
+              3,
+              72.052
+            ],
+            [
+              10.25374,
+              8.19617,
+              0.16945,
+              2,
+              77.526
+            ],
+            [
+              10.25987,
+              8.16322,
+              0.16066,
+              3,
+              76.205
+            ],
+            [
+              10.26668,
+              8.12639,
+              0.15011,
+              3,
+              75.064
+            ],
+            [
+              10.27137,
+              8.08999,
+              0.1389,
+              2,
+              77.259
+            ],
+            [
+              10.27577,
+              8.05909,
+              0.12817,
+              2,
+              82.121
+            ],
+            [
+              10.28097,
+              8.02439,
+              0.11539,
+              3,
+              81.182
+            ],
+            [
+              10.28548,
+              7.99368,
+              0.10271,
+              2,
+              85.346
+            ],
+            [
+              10.29062,
+              7.95904,
+              0.08844,
+              3,
+              84.525
+            ],
+            [
+              10.2932,
+              7.92972,
+              0.07337,
+              2,
+              90.201
+            ],
+            [
+              10.29503,
+              7.89634,
+              0.06016,
+              1,
+              89.465
+            ],
+            [
+              10.2951,
+              7.86365,
+              0.04627,
+              2,
+              91.664
+            ],
+            [
+              10.29642,
+              7.83512,
+              0.03313,
+              2,
+              95.735
+            ],
+            [
+              10.29688,
+              7.80255,
+              0.02217,
+              1,
+              94.708
+            ],
+            [
+              10.29815,
+              7.77051,
+              0.01163,
+              2,
+              96.212
+            ],
+            [
+              10.29985,
+              7.74106,
+              0.00132,
+              2,
+              99.037
+            ],
+            [
+              10.30079,
+              7.70768,
+              -0.00711,
+              1,
+              96.426
+            ],
+            [
+              10.30163,
+              7.68072,
+              -0.01562,
+              2,
+              99.942
+            ],
+            [
+              10.30178,
+              7.64985,
+              -0.02239,
+              1,
+              97.153
+            ],
+            [
+              10.30346,
+              7.62455,
+              -0.02856,
+              2,
+              100.183
+            ],
+            [
+              10.30426,
+              7.59522,
+              -0.03253,
+              1,
+              97.636
+            ],
+            [
+              10.30541,
+              7.56968,
+              -0.03645,
+              2,
+              99.811
+            ],
+            [
+              10.30565,
+              7.54016,
+              -0.03808,
+              1,
+              97.485
+            ],
+            [
+              10.30686,
+              7.5161,
+              -0.03943,
+              2,
+              100.991
+            ],
+            [
+              10.30718,
+              7.48802,
+              -0.03856,
+              1,
+              98.852
+            ],
+            [
+              10.30751,
+              7.46494,
+              -0.03785,
+              2,
+              102.301
+            ],
+            [
+              10.30783,
+              7.43786,
+              -0.03714,
+              0,
+              100.111
+            ],
+            [
+              10.30741,
+              7.4119,
+              -0.03686,
+              2,
+              100.972
+            ],
+            [
+              10.307,
+              7.38194,
+              -0.03658,
+              0,
+              98.783
+            ],
+            [
+              10.30577,
+              7.35371,
+              -0.03677,
+              2,
+              99.998
+            ],
+            [
+              10.30337,
+              7.33152,
+              -0.03768,
+              2,
+              103.833
+            ],
+            [
+              10.30097,
+              7.30533,
+              -0.03858,
+              0,
+              101.496
+            ],
+            [
+              10.2991,
+              7.27935,
+              -0.03932,
+              2,
+              101.709
+            ],
+            [
+              10.29628,
+              7.25324,
+              -0.04057,
+              2,
+              101.471
+            ],
+            [
+              10.2947,
+              7.22912,
+              -0.04136,
+              2,
+              102.925
+            ],
+            [
+              10.29312,
+              7.201,
+              -0.04214,
+              0,
+              100.611
+            ],
+            [
+              10.29277,
+              7.1726,
+              -0.04243,
+              2,
+              100.58
+            ],
+            [
+              10.29192,
+              7.14418,
+              -0.04303,
+              2,
+              100.616
+            ],
+            [
+              10.29295,
+              7.11547,
+              -0.04284,
+              2,
+              100.563
+            ],
+            [
+              10.29374,
+              7.08687,
+              -0.04284,
+              2,
+              100.773
+            ],
+            [
+              10.29391,
+              7.063,
+              -0.0433,
+              2,
+              103.954
+            ],
+            [
+              10.29408,
+              7.03513,
+              -0.04376,
+              0,
+              101.659
+            ],
+            [
+              10.29546,
+              7.00802,
+              -0.04375,
+              2,
+              102.222
+            ],
+            [
+              10.29863,
+              6.98187,
+              -0.04302,
+              2,
+              102.802
+            ],
+            [
+              10.30039,
+              6.96066,
+              -0.04312,
+              2,
+              106.263
+            ],
+            [
+              10.30216,
+              6.93545,
+              -0.04322,
+              0,
+              103.98
+            ],
+            [
+              10.30558,
+              6.91104,
+              -0.04265,
+              2,
+              104.383
+            ],
+            [
+              10.30901,
+              6.88262,
+              -0.04207,
+              0,
+              102.244
+            ],
+            [
+              10.31116,
+              6.85822,
+              -0.04224,
+              2,
+              105.113
+            ],
+            [
+              10.31332,
+              6.82981,
+              -0.04242,
+              0,
+              102.873
+            ],
+            [
+              10.31684,
+              6.80553,
+              -0.04211,
+              2,
+              105.464
+            ],
+            [
+              10.32036,
+              6.77724,
+              -0.04181,
+              0,
+              103.3
+            ],
+            [
+              10.32382,
+              6.74989,
+              -0.04164,
+              2,
+              104.044
+            ],
+            [
+              10.32776,
+              6.72835,
+              -0.04143,
+              2,
+              107.756
+            ],
+            [
+              10.3317,
+              6.70282,
+              -0.04122,
+              0,
+              105.569
+            ],
+            [
+              10.33552,
+              6.67926,
+              -0.04118,
+              2,
+              106.934
+            ],
+            [
+              10.33933,
+              6.65171,
+              -0.04115,
+              0,
+              104.744
+            ],
+            [
+              10.3423,
+              6.62621,
+              -0.04162,
+              2,
+              106.274
+            ],
+            [
+              10.34737,
+              6.60585,
+              -0.04129,
+              2,
+              109.087
+            ],
+            [
+              10.35244,
+              6.58148,
+              -0.04097,
+              0,
+              106.954
+            ],
+            [
+              10.35958,
+              6.56186,
+              -0.03986,
+              2,
+              109.217
+            ],
+            [
+              10.36671,
+              6.53824,
+              -0.03875,
+              0,
+              107.279
+            ],
+            [
+              10.37384,
+              6.51062,
+              -0.03764,
+              0,
+              105.33
+            ],
+            [
+              10.38035,
+              6.48833,
+              -0.03698,
+              2,
+              108.924
+            ],
+            [
+              10.38687,
+              6.46203,
+              -0.03632,
+              0,
+              106.9
+            ],
+            [
+              10.392,
+              6.43651,
+              -0.03637,
+              2,
+              107.874
+            ],
+            [
+              10.39842,
+              6.41106,
+              -0.0359,
+              2,
+              107.642
+            ],
+            [
+              10.40481,
+              6.39051,
+              -0.0356,
+              2,
+              110.69
+            ],
+            [
+              10.41121,
+              6.36595,
+              -0.03529,
+              0,
+              108.625
+            ],
+            [
+              10.41884,
+              6.34569,
+              -0.03455,
+              2,
+              110.781
+            ],
+            [
+              10.42646,
+              6.32143,
+              -0.03381,
+              0,
+              108.832
+            ],
+            [
+              10.43497,
+              6.30165,
+              -0.03279,
+              2,
+              111.129
+            ],
+            [
+              10.44348,
+              6.27787,
+              -0.03177,
+              0,
+              109.268
+            ],
+            [
+              10.45191,
+              6.25736,
+              -0.0309,
+              2,
+              111.283
+            ],
+            [
+              10.46034,
+              6.23286,
+              -0.03003,
+              0,
+              109.395
+            ],
+            [
+              10.46858,
+              6.21319,
+              -0.02937,
+              2,
+              112.334
+            ],
+            [
+              10.47682,
+              6.18953,
+              -0.02871,
+              0,
+              110.421
+            ],
+            [
+              10.48671,
+              6.16827,
+              -0.02737,
+              2,
+              111.12
+            ],
+            [
+              10.4966,
+              6.14301,
+              -0.02603,
+              0,
+              109.359
+            ],
+            [
+              10.50807,
+              6.11733,
+              -0.02401,
+              2,
+              108.595
+            ],
+            [
+              10.52076,
+              6.09593,
+              -0.02151,
+              2,
+              110.409
+            ],
+            [
+              10.53442,
+              6.07049,
+              -0.02149,
+              3,
+              107.876
+            ],
+            [
+              10.54788,
+              6.04649,
+              -0.02161,
+              2,
+              108.766
+            ],
+            [
+              10.55999,
+              6.02822,
+              -0.02246,
+              2,
+              112.3
+            ],
+            [
+              10.57144,
+              6.00601,
+              -0.02165,
+              1,
+              111.235
+            ],
+            [
+              10.58494,
+              5.99024,
+              -0.02,
+              2,
+              112.997
+            ],
+            [
+              10.59844,
+              5.97047,
+              -0.01834,
+              0,
+              111.66
+            ],
+            [
+              10.61193,
+              5.9467,
+              -0.01669,
+              0,
+              110.186
+            ],
+            [
+              10.62625,
+              5.92892,
+              -0.01473,
+              2,
+              112.59
+            ],
+            [
+              10.64056,
+              5.90714,
+              -0.01278,
+              0,
+              111.257
+            ],
+            [
+              10.65608,
+              5.88648,
+              -0.0103,
+              2,
+              111.156
+            ],
+            [
+              10.67239,
+              5.86187,
+              -0.00978,
+              3,
+              108.979
+            ],
+            [
+              10.6904,
+              5.83782,
+              -0.00849,
+              2,
+              108.192
+            ],
+            [
+              10.70928,
+              5.81958,
+              -0.00684,
+              2,
+              109.971
+            ],
+            [
+              10.72817,
+              5.79734,
+              -0.00519,
+              0,
+              108.855
+            ],
+            [
+              10.7473,
+              5.77958,
+              -0.00344,
+              2,
+              110.468
+            ],
+            [
+              10.76643,
+              5.75782,
+              -0.0017,
+              0,
+              109.386
+            ],
+            [
+              10.78533,
+              5.73611,
+              -6e-05,
+              2,
+              109.71
+            ],
+            [
+              10.80507,
+              5.71426,
+              0.00196,
+              2,
+              108.784
+            ],
+            [
+              10.82642,
+              5.6933,
+              0.00473,
+              2,
+              107.529
+            ],
+            [
+              10.84925,
+              5.67827,
+              0.00821,
+              2,
+              107.69
+            ],
+            [
+              10.87296,
+              5.65918,
+              0.00952,
+              3,
+              105.557
+            ],
+            [
+              10.89658,
+              5.63984,
+              0.01081,
+              2,
+              105.314
+            ],
+            [
+              10.92179,
+              5.62605,
+              0.01288,
+              2,
+              105.083
+            ],
+            [
+              10.94699,
+              5.60827,
+              0.01496,
+              0,
+              104.005
+            ],
+            [
+              10.9727,
+              5.59329,
+              0.0173,
+              2,
+              103.899
+            ],
+            [
+              10.9994,
+              5.57876,
+              0.02015,
+              2,
+              102.637
+            ],
+            [
+              11.02681,
+              5.5603,
+              0.02122,
+              3,
+              100.841
+            ],
+            [
+              11.05289,
+              5.54581,
+              0.02175,
+              2,
+              102.762
+            ],
+            [
+              11.07888,
+              5.53707,
+              0.02234,
+              2,
+              103.611
+            ],
+            [
+              11.10487,
+              5.52434,
+              0.02293,
+              0,
+              102.91
+            ],
+            [
+              11.13087,
+              5.50761,
+              0.02352,
+              0,
+              102.023
+            ],
+            [
+              11.15762,
+              5.49663,
+              0.02457,
+              2,
+              102.237
+            ],
+            [
+              11.18438,
+              5.48164,
+              0.02562,
+              0,
+              101.39
+            ],
+            [
+              11.2098,
+              5.47128,
+              0.02615,
+              2,
+              103.234
+            ],
+            [
+              11.23522,
+              5.45692,
+              0.02668,
+              0,
+              102.428
+            ],
+            [
+              11.26151,
+              5.44306,
+              0.02768,
+              2,
+              101.418
+            ],
+            [
+              11.28854,
+              5.4336,
+              0.02911,
+              2,
+              101.136
+            ],
+            [
+              11.31556,
+              5.42015,
+              0.03055,
+              0,
+              100.303
+            ],
+            [
+              11.34318,
+              5.4106,
+              0.03237,
+              2,
+              99.97
+            ],
+            [
+              11.3708,
+              5.39705,
+              0.03419,
+              0,
+              99.096
+            ],
+            [
+              11.39901,
+              5.38379,
+              0.03636,
+              2,
+              98.125
+            ],
+            [
+              11.42716,
+              5.37388,
+              0.03861,
+              2,
+              98.242
+            ],
+            [
+              11.4553,
+              5.35997,
+              0.04087,
+              0,
+              97.304
+            ],
+            [
+              11.4815,
+              5.34978,
+              0.04237,
+              2,
+              99.326
+            ],
+            [
+              11.5077,
+              5.33558,
+              0.04387,
+              0,
+              98.404
+            ],
+            [
+              11.53431,
+              5.32741,
+              0.04576,
+              2,
+              98.598
+            ],
+            [
+              11.56092,
+              5.31524,
+              0.04766,
+              0,
+              97.733
+            ],
+            [
+              11.58753,
+              5.29906,
+              0.04955,
+              0,
+              96.678
+            ],
+            [
+              11.61218,
+              5.28331,
+              0.05064,
+              2,
+              98.14
+            ],
+            [
+              11.63741,
+              5.27085,
+              0.05217,
+              2,
+              97.956
+            ],
+            [
+              11.66264,
+              5.25439,
+              0.0537,
+              0,
+              96.876
+            ],
+            [
+              11.68645,
+              5.23936,
+              0.0547,
+              2,
+              98.126
+            ],
+            [
+              11.71035,
+              5.23022,
+              0.056,
+              2,
+              98.846
+            ],
+            [
+              11.73425,
+              5.21708,
+              0.05729,
+              0,
+              97.91
+            ],
+            [
+              11.75815,
+              5.19994,
+              0.05859,
+              0,
+              96.768
+            ],
+            [
+              11.78188,
+              5.18785,
+              0.06005,
+              2,
+              97.737
+            ],
+            [
+              11.80562,
+              5.17177,
+              0.06152,
+              0,
+              96.615
+            ],
+            [
+              11.82979,
+              5.1604,
+              0.06343,
+              2,
+              96.836
+            ],
+            [
+              11.85397,
+              5.14503,
+              0.06535,
+              0,
+              95.707
+            ],
+            [
+              11.87643,
+              5.12969,
+              0.06659,
+              2,
+              96.792
+            ],
+            [
+              11.89683,
+              5.11866,
+              0.06714,
+              2,
+              99.341
+            ],
+            [
+              11.91723,
+              5.10362,
+              0.06769,
+              0,
+              98.243
+            ],
+            [
+              11.93763,
+              5.08459,
+              0.06824,
+              0,
+              96.93
+            ],
+            [
+              11.9561,
+              5.06694,
+              0.06807,
+              2,
+              98.745
+            ],
+            [
+              11.97487,
+              5.04893,
+              0.06815,
+              2,
+              98.111
+            ],
+            [
+              11.99313,
+              5.03525,
+              0.06826,
+              2,
+              99.664
+            ],
+            [
+              12.01139,
+              5.01757,
+              0.06836,
+              0,
+              98.357
+            ],
+            [
+              12.02899,
+              5.00366,
+              0.06841,
+              2,
+              99.891
+            ],
+            [
+              12.04658,
+              4.98576,
+              0.06845,
+              0,
+              98.538
+            ],
+            [
+              12.06456,
+              4.96992,
+              0.06886,
+              2,
+              98.636
+            ],
+            [
+              12.08254,
+              4.95008,
+              0.06928,
+              0,
+              97.156
+            ],
+            [
+              12.10041,
+              4.93577,
+              0.06994,
+              2,
+              98.859
+            ],
+            [
+              12.11828,
+              4.91746,
+              0.07061,
+              0,
+              97.416
+            ],
+            [
+              12.1344,
+              4.90292,
+              0.07072,
+              2,
+              99.888
+            ],
+            [
+              12.15052,
+              4.88439,
+              0.07084,
+              0,
+              98.395
+            ],
+            [
+              12.16613,
+              4.86748,
+              0.0709,
+              2,
+              99.152
+            ],
+            [
+              12.18218,
+              4.85373,
+              0.07139,
+              2,
+              99.581
+            ],
+            [
+              12.19823,
+              4.83597,
+              0.07189,
+              0,
+              98.075
+            ],
+            [
+              12.21324,
+              4.81814,
+              0.07204,
+              2,
+              98.541
+            ],
+            [
+              12.22704,
+              4.80105,
+              0.07179,
+              2,
+              99.493
+            ],
+            [
+              12.24144,
+              4.78902,
+              0.07211,
+              2,
+              100.594
+            ],
+            [
+              12.25583,
+              4.77298,
+              0.07243,
+              0,
+              99.102
+            ],
+            [
+              12.27023,
+              4.75295,
+              0.07275,
+              0,
+              97.379
+            ],
+            [
+              12.28335,
+              4.73778,
+              0.07278,
+              2,
+              100.118
+            ],
+            [
+              12.29647,
+              4.71861,
+              0.07281,
+              0,
+              98.381
+            ],
+            [
+              12.30986,
+              4.70171,
+              0.07318,
+              2,
+              98.882
+            ],
+            [
+              12.32324,
+              4.68081,
+              0.07354,
+              0,
+              97.036
+            ],
+            [
+              12.33577,
+              4.66039,
+              0.07366,
+              2,
+              97.551
+            ],
+            [
+              12.34875,
+              4.64259,
+              0.07422,
+              2,
+              98.127
+            ],
+            [
+              12.36264,
+              4.62775,
+              0.07542,
+              2,
+              98.269
+            ],
+            [
+              12.37652,
+              4.6089,
+              0.07663,
+              0,
+              96.45
+            ],
+            [
+              12.39059,
+              4.59465,
+              0.07823,
+              2,
+              97.731
+            ],
+            [
+              12.40387,
+              4.5764,
+              0.08182,
+              1,
+              96.416
+            ],
+            [
+              12.41627,
+              4.5541,
+              0.08761,
+              1,
+              94.549
+            ],
+            [
+              12.4277,
+              4.52772,
+              0.09588,
+              1,
+              92.174
+            ],
+            [
+              12.43826,
+              4.49721,
+              0.10632,
+              1,
+              89.208
+            ],
+            [
+              12.44791,
+              4.46257,
+              0.11911,
+              1,
+              85.841
+            ],
+            [
+              12.45674,
+              4.42391,
+              0.13395,
+              1,
+              82.143
+            ],
+            [
+              12.46479,
+              4.3812,
+              0.15076,
+              1,
+              78.119
+            ],
+            [
+              12.47195,
+              4.33433,
+              0.16987,
+              1,
+              73.732
+            ],
+            [
+              12.47843,
+              4.28338,
+              0.1907,
+              1,
+              69.111
+            ],
+            [
+              12.4842,
+              4.22836,
+              0.21333,
+              1,
+              64.273
+            ],
+            [
+              12.48915,
+              4.16916,
+              0.2381,
+              1,
+              59.086
+            ],
+            [
+              12.49317,
+              4.10576,
+              0.26533,
+              1,
+              63.579
+            ],
+            [
+              12.49516,
+              4.05291,
+              0.27464,
+              2,
+              69.686
+            ],
+            [
+              12.49649,
+              4.00093,
+              0.26381,
+              3,
+              71.694
+            ],
+            [
+              12.49723,
+              3.9496,
+              0.23315,
+              3,
+              75.363
+            ],
+            [
+              12.49757,
+              3.89877,
+              0.18193,
+              3,
+              80.752
+            ],
+            [
+              12.49769,
+              3.84794,
+              0.11227,
+              3,
+              87.332
+            ],
+            [
+              12.49794,
+              3.79567,
+              0.03153,
+              3,
+              93.81
+            ],
+            [
+              12.49677,
+              3.74785,
+              -0.04928,
+              2,
+              94.457
+            ],
+            [
+              12.49499,
+              3.69654,
+              -0.12754,
+              1,
+              73.997
+            ],
+            [
+              12.49414,
+              3.64172,
+              -0.2079,
+              3,
+              62.89
+            ],
+            [
+              12.49408,
+              3.5833,
+              -0.28996,
+              3,
+              61.525
+            ],
+            [
+              12.49535,
+              3.52525,
+              -0.35184,
+              1,
+              55.336
+            ],
+            [
+              12.49919,
+              3.46653,
+              -0.39281,
+              1,
+              50.914
+            ],
+            [
+              12.52243,
+              3.45777,
+              -0.3937,
+              1,
+              -49.086
+            ]
+          ]
+        }
+      }
+    }
+  }
+}

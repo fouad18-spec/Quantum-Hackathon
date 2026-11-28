@@ -1,0 +1,162 @@
+{
+  "physical_eight_qubit_max_probability_error": 9.992007221626409e-16,
+  "test_label_oracles": [
+    {
+      "seed": 78,
+      "landing_rate": 0.8420059788711007,
+      "optimization": {
+        "seconds": 0.31220459999985906,
+        "evaluations": 1577,
+        "equal_probe_train_success": 0.8420059788711008,
+        "optimized_train_success": 0.8420059788711008,
+        "populations": [
+          0.5,
+          0.5,
+          0.5,
+          0.5,
+          0.5,
+          0.5,
+          0.5,
+          0.5
+        ],
+        "termination": "Optimization terminated successfully.",
+        "scope": "Full pure-product probe populations, numerically optimized; globally optimal measurement for every evaluated preparation"
+      },
+      "quantum_vs_test_label_oracle": {
+        "difference": 0.017360394267464812,
+        "episode_bootstrap_ci95": [
+          -0.0017363274927434322,
+          0.04046860809130195
+        ],
+        "episodes": 86,
+        "note": "Exact expected one-copy accuracy; CI resamples complete episodes, conditional on training."
+      }
+    },
+    {
+      "seed": 79,
+      "landing_rate": 0.8420059788711007,
+      "optimization": {
+        "seconds": 0.2993789000001925,
+        "evaluations": 1689,
+        "equal_probe_train_success": 0.8420059788711008,
+        "optimized_train_success": 0.8420059788711008,
+        "populations": [
+          0.5,
+          0.5,
+          0.5,
+          0.5,
+          0.5,
+          0.5,
+          0.5,
+          0.5
+        ],
+        "termination": "Optimization terminated successfully.",
+        "scope": "Full pure-product probe populations, numerically optimized; globally optimal measurement for every evaluated preparation"
+      },
+      "quantum_vs_test_label_oracle": {
+        "difference": 0.017360394267464812,
+        "episode_bootstrap_ci95": [
+          -0.0017363274927434322,
+          0.04046860809130195
+        ],
+        "episodes": 86,
+        "note": "Exact expected one-copy accuracy; CI resamples complete episodes, conditional on training."
+      }
+    },
+    {
+      "seed": 80,
+      "landing_rate": 0.8420059788711007,
+      "optimization": {
+        "seconds": 0.3005422999995062,
+        "evaluations": 1689,
+        "equal_probe_train_success": 0.8420059788711008,
+        "optimized_train_success": 0.8420059788711008,
+        "populations": [
+          0.5,
+          0.5,
+          0.5,
+          0.5,
+          0.5,
+          0.5,
+          0.5,
+          0.5
+        ],
+        "termination": "Optimization terminated successfully.",
+        "scope": "Full pure-product probe populations, numerically optimized; globally optimal measurement for every evaluated preparation"
+      },
+      "quantum_vs_test_label_oracle": {
+        "difference": 0.017360394267464812,
+        "episode_bootstrap_ci95": [
+          -0.0017363274927434322,
+          0.04046860809130195
+        ],
+        "episodes": 86,
+        "note": "Exact expected one-copy accuracy; CI resamples complete episodes, conditional on training."
+      }
+    }
+  ],
+  "noise_visibility_per_probe": {
+    "0.999": {
+      "expected_landing_rate": 0.8586253315055177,
+      "comparison_to_ideal_product": {
+        "difference": 0.018502683793546706,
+        "episode_bootstrap_ci95": [
+          0.0019159566566709857,
+          0.038224015280906104
+        ],
+        "episodes": 86,
+        "note": "Exact expected one-copy accuracy; CI resamples complete episodes, conditional on training."
+      }
+    },
+    "0.99": {
+      "expected_landing_rate": 0.8521156096188283,
+      "comparison_to_ideal_product": {
+        "difference": 0.011992961906857277,
+        "episode_bootstrap_ci95": [
+          -0.0038234731894893096,
+          0.03086825875148284
+        ],
+        "episodes": 86,
+        "note": "Exact expected one-copy accuracy; CI resamples complete episodes, conditional on training."
+      }
+    },
+    "0.98": {
+      "expected_landing_rate": 0.8452092991549556,
+      "comparison_to_ideal_product": {
+        "difference": 0.005086651442984679,
+        "episode_bootstrap_ci95": [
+          -0.010026477057598798,
+          0.02326900399309302
+        ],
+        "episodes": 86,
+        "note": "Exact expected one-copy accuracy; CI resamples complete episodes, conditional on training."
+      }
+    },
+    "0.95": {
+      "expected_landing_rate": 0.8264025777538017,
+      "comparison_to_ideal_product": {
+        "difference": -0.013720069958169313,
+        "episode_bootstrap_ci95": [
+          -0.027636658694686452,
+          0.0023563392981131334
+        ],
+        "episodes": 86,
+        "note": "Exact expected one-copy accuracy; CI resamples complete episodes, conditional on training."
+      }
+    },
+    "0.9": {
+      "expected_landing_rate": 0.8006026220214313,
+      "comparison_to_ideal_product": {
+        "difference": -0.03952002569053967,
+        "episode_bootstrap_ci95": [
+          -0.051982192941775356,
+          -0.025464701441250282
+        ],
+        "episodes": 86,
+        "note": "Exact expected one-copy accuracy; CI resamples complete episodes, conditional on training."
+      }
+    }
+  },
+  "extra_time_control": "Four sequential phase interactions on one coherent probe per field reproduce the GHZ logical state; advantage vanishes if this extra exposure time is permitted.",
+  "limitations": "Ideal phase-sensor model; finite-sample fixed-training intervals; no global preparation certificate, gate noise or demonstrated physical spacecraft sensor."
+}

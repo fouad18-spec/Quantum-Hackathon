@@ -1,0 +1,182 @@
+{
+  "candidate": {
+    "tag": "parallel_r4_s0.4",
+    "copies": 4,
+    "strength": 0.4,
+    "columns": [
+      3,
+      4
+    ],
+    "selection": "Best screening gap among r3/s.4, r4/s.4, r4/s.6; independent-single-copy screen rejected",
+    "confirmation": "All rows in the reserved 100 episodes; no further model selection on these results",
+    "primary_metric": "Expected action accuracy; paired bootstrap by full episode",
+    "minimum_screen_effect": 0.02
+  },
+  "confirmation_rows": 38393,
+  "quantum": {
+    "expected_accuracy": 0.6038580146080198,
+    "single_copy_sampled_accuracy": 0.604745656760347,
+    "expected_confusion": [
+      [
+        6625.590087594674,
+        7.875920708088293e-05,
+        4578.4098061547475,
+        7.332199891269902e-05
+      ],
+      [
+        1216.379809761073,
+        3.5024575172879447e-05,
+        2914.620122981563,
+        3.309150015792169e-05
+      ],
+      [
+        2422.669210249234,
+        8.581076441141365e-05,
+        16558.330605891133,
+        8.775999526273281e-05
+      ],
+      [
+        898.6801345604212,
+        2.5948427532985908e-05,
+        3178.3198057064524,
+        2.6335303405268213e-05
+      ]
+    ],
+    "expected_macro_f1": 0.3272700225012709,
+    "episodes": 100
+  },
+  "product_joint_decoder": {
+    "expected_accuracy": 0.5483836857309773,
+    "single_copy_sampled_accuracy": 0.5465058734665174,
+    "expected_confusion": [
+      [
+        4148.0283360780395,
+        1.2646913533011037,
+        7054.706209909329,
+        0.0003040702708028254
+      ],
+      [
+        818.3040660462292,
+        1.8797992170930926,
+        3310.8158359200406,
+        0.00027319707401268745
+      ],
+      [
+        2076.0844955102025,
+        0.7284725757136036,
+        16904.18652908456,
+        0.00045791977481338304
+      ],
+      [
+        662.2377717697341,
+        0.46782718719553523,
+        3414.2942081994456,
+        0.00018188969542865644
+      ]
+    ],
+    "expected_macro_f1": 0.2800953576025909,
+    "episodes": 100
+  },
+  "classical_ramsey_bayes": {
+    "expected_accuracy": 0.5336060839597537,
+    "single_copy_sampled_accuracy": 0.531998020472482,
+    "expected_confusion": [
+      [
+        3845.4188104515506,
+        0.0,
+        7358.5811895484585,
+        0.0
+      ],
+      [
+        830.5422091487986,
+        0.0,
+        3300.4577908512056,
+        0.0
+      ],
+      [
+        2339.680428984729,
+        0.0,
+        16641.319571015334,
+        0.0
+      ],
+      [
+        685.5026389476155,
+        0.0,
+        3391.4973610523916,
+        0.0
+      ]
+    ],
+    "expected_macro_f1": 0.2692121639840578,
+    "episodes": 100
+  },
+  "quantum_vs_product": {
+    "difference": 0.05547432887704254,
+    "episode_bootstrap_ci95": [
+      0.0528179919047517,
+      0.05843634347517024
+    ],
+    "episodes": 100,
+    "note": "Exact expected one-copy accuracy; CI resamples complete episodes, conditional on training."
+  },
+  "quantum_vs_classical": {
+    "difference": 0.07025193064826611,
+    "episode_bootstrap_ci95": [
+      0.0671282931831541,
+      0.07372388417695344
+    ],
+    "episodes": 100,
+    "note": "Exact expected one-copy accuracy; CI resamples complete episodes, conditional on training."
+  },
+  "product_confirmation_oracle": {
+    "solver": "optimal",
+    "seconds": 0.6492355000000316,
+    "objective": "accuracy",
+    "train_lower": 0.5487138099951681,
+    "train_upper": 0.5487138797925557,
+    "duality_gap": 6.979738764734122e-08
+  },
+  "gap_above_product_oracle": 0.055144134815464096,
+  "noise_visibility_per_physical_sensor": {
+    "0.99": {
+      "expected_accuracy": 0.5955058345127453,
+      "versus_ideal_product": {
+        "difference": 0.04712214878176797,
+        "episode_bootstrap_ci95": [
+          0.044585090222934894,
+          0.049932966823699666
+        ],
+        "episodes": 100,
+        "note": "Exact expected one-copy accuracy; CI resamples complete episodes, conditional on training."
+      }
+    },
+    "0.95": {
+      "expected_accuracy": 0.5645743824827316,
+      "versus_ideal_product": {
+        "difference": 0.016190696751754313,
+        "episode_bootstrap_ci95": [
+          0.014057586251107845,
+          0.01848958634941123
+        ],
+        "episodes": 100,
+        "note": "Exact expected one-copy accuracy; CI resamples complete episodes, conditional on training."
+      }
+    },
+    "0.9": {
+      "expected_accuracy": 0.5310959431361209,
+      "versus_ideal_product": {
+        "difference": -0.017287742594856458,
+        "episode_bootstrap_ci95": [
+          -0.01910508037497082,
+          -0.015258908729318685
+        ],
+        "episodes": 100,
+        "note": "Exact expected one-copy accuracy; CI resamples complete episodes, conditional on training."
+      }
+    }
+  },
+  "extra_time_control": {
+    "accuracy_equals_quantum": true,
+    "reason": "One unentangled sensor per channel with four sequential coherent phase interactions prepares exactly the GHZ logical state.",
+    "time_cost": "Four exposure durations instead of one; removes the entangled-sensing advantage if this extra time is permitted."
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "tag": "parallel_r4_s0.4",
+  "copies": 4,
+  "strength": 0.4,
+  "columns": [
+    3,
+    4
+  ],
+  "selection": "Best screening gap among r3/s.4, r4/s.4, r4/s.6; independent-single-copy screen rejected",
+  "confirmation": "All rows in the reserved 100 episodes; no further model selection on these results",
+  "primary_metric": "Expected action accuracy; paired bootstrap by full episode",
+  "minimum_screen_effect": 0.02
+}

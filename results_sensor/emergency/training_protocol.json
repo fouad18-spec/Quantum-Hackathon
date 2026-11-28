@@ -1,0 +1,27 @@
+{
+  "train_cases": 128,
+  "screen_cases": 64,
+  "burn_frames": 8,
+  "delay_frames": 6,
+  "height_bins": [
+    0.005,
+    0.03,
+    0.06,
+    0.1
+  ],
+  "descent_rate_bins": [
+    -0.24,
+    -0.16,
+    -0.1,
+    -0.02
+  ],
+  "source": "Public LunarLander-v2 heights and vertical velocities, disjoint source episodes",
+  "initial_condition": "Stabilized vertical approach (other kinematic coordinates zero)",
+  "sensor": "Eight phase probes, four each for height and descent; one simultaneous exposure",
+  "encoder": "0.4*atan(z), normalization fitted on training cases only",
+  "mission": "Computer cold-start immediately before an irrevocable selection between two equal-budget last-burn programs",
+  "fairness": "Both know the starting prior. No earlier telemetry exists in this episode; no controller history is erased.",
+  "control": "Common lateral stabilization and contact handling; no additional vertical commands after the chosen program",
+  "labels": "Counterfactual safe-landing outcomes in LunarLander-v3; generated supervised targets, not original PPO labels",
+  "comparator": "Optimized independent probe preparations AND unrestricted globally optimal quantum readout; stronger than conventional local sensing plus classical ML"
+}

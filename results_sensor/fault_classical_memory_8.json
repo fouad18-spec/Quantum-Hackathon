@@ -1,0 +1,71 @@
+{
+  "configuration": {
+    "sensing_qubits": 8,
+    "exposures_per_frame": 1,
+    "sensor_readings": "Four independent X-basis readings of height and vertical velocity",
+    "observer": "Particle filter with dynamics fitted on training trajectories and own prior commands",
+    "policy": "HGB trained on true height/vertical-speed inputs from the identical public burn/coast training subset; applied to the inferred state distribution",
+    "particles": 512,
+    "dynamics_coefficients": [
+      -0.02667337122445637,
+      0.04662180819102915,
+      0.00011534542356420143,
+      -3.638309856070208e-05
+    ],
+    "process_std": 0.010128330367843963,
+    "known_fault_uniform_amplitude": 0.028,
+    "readout_resource": "Same eight conventional probes per frame; past outcomes stored in classical memory"
+  },
+  "mean_reward": 249.0138827611782,
+  "landing_rate": 1.0,
+  "episodes": [
+    {
+      "seed": 6000,
+      "reward": 246.03295230492375,
+      "length": 411,
+      "outcome": "landed"
+    },
+    {
+      "seed": 6001,
+      "reward": 267.7196363235497,
+      "length": 468,
+      "outcome": "landed"
+    },
+    {
+      "seed": 6002,
+      "reward": 263.84221306192296,
+      "length": 415,
+      "outcome": "landed"
+    },
+    {
+      "seed": 6003,
+      "reward": 274.88428900895263,
+      "length": 445,
+      "outcome": "landed"
+    },
+    {
+      "seed": 6004,
+      "reward": 254.92016132249705,
+      "length": 380,
+      "outcome": "landed"
+    },
+    {
+      "seed": 6005,
+      "reward": 216.36608201802943,
+      "length": 437,
+      "outcome": "landed"
+    },
+    {
+      "seed": 6006,
+      "reward": 224.4472097145924,
+      "length": 417,
+      "outcome": "landed"
+    },
+    {
+      "seed": 6007,
+      "reward": 243.89851833495769,
+      "length": 412,
+      "outcome": "landed"
+    }
+  ]
+}

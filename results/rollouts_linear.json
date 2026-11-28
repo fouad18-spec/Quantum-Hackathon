@@ -1,0 +1,1020 @@
+{
+  "episodes": [
+    {
+      "seed": 1000,
+      "reward": 259.54830105533966,
+      "length": 433,
+      "main_fires": 213,
+      "side_fires": 70,
+      "max_abs_tilt": 0.199298694729805,
+      "outcome": "landed",
+      "reward_ge_200": true
+    },
+    {
+      "seed": 1001,
+      "reward": 250.66626436544863,
+      "length": 365,
+      "main_fires": 192,
+      "side_fires": 65,
+      "max_abs_tilt": 0.16648481786251068,
+      "outcome": "landed",
+      "reward_ge_200": true
+    },
+    {
+      "seed": 1002,
+      "reward": 248.90859836277312,
+      "length": 433,
+      "main_fires": 210,
+      "side_fires": 61,
+      "max_abs_tilt": 0.10412878543138504,
+      "outcome": "landed",
+      "reward_ge_200": true
+    },
+    {
+      "seed": 1003,
+      "reward": 249.3962293257251,
+      "length": 422,
+      "main_fires": 196,
+      "side_fires": 79,
+      "max_abs_tilt": 0.13380670547485352,
+      "outcome": "landed",
+      "reward_ge_200": true
+    },
+    {
+      "seed": 1004,
+      "reward": 273.7534890367318,
+      "length": 395,
+      "main_fires": 201,
+      "side_fires": 59,
+      "max_abs_tilt": 0.23339521884918213,
+      "outcome": "landed",
+      "reward_ge_200": true
+    },
+    {
+      "seed": 1005,
+      "reward": 223.00518558474772,
+      "length": 377,
+      "main_fires": 188,
+      "side_fires": 68,
+      "max_abs_tilt": 0.09985962510108948,
+      "outcome": "landed",
+      "reward_ge_200": true
+    },
+    {
+      "seed": 1006,
+      "reward": 262.5664309453414,
+      "length": 392,
+      "main_fires": 208,
+      "side_fires": 54,
+      "max_abs_tilt": 0.24424833059310913,
+      "outcome": "landed",
+      "reward_ge_200": true
+    },
+    {
+      "seed": 1007,
+      "reward": 247.4337802070658,
+      "length": 376,
+      "main_fires": 188,
+      "side_fires": 80,
+      "max_abs_tilt": 0.20043237507343292,
+      "outcome": "landed",
+      "reward_ge_200": true
+    },
+    {
+      "seed": 1008,
+      "reward": 229.23197171747015,
+      "length": 412,
+      "main_fires": 207,
+      "side_fires": 64,
+      "max_abs_tilt": 0.06571875512599945,
+      "outcome": "landed",
+      "reward_ge_200": true
+    },
+    {
+      "seed": 1009,
+      "reward": 242.8391548926611,
+      "length": 370,
+      "main_fires": 186,
+      "side_fires": 74,
+      "max_abs_tilt": 0.14967401325702667,
+      "outcome": "landed",
+      "reward_ge_200": true
+    },
+    {
+      "seed": 1010,
+      "reward": 284.4432267082147,
+      "length": 439,
+      "main_fires": 217,
+      "side_fires": 72,
+      "max_abs_tilt": 0.2646212577819824,
+      "outcome": "landed",
+      "reward_ge_200": true
+    },
+    {
+      "seed": 1011,
+      "reward": 215.22421585310812,
+      "length": 392,
+      "main_fires": 195,
+      "side_fires": 59,
+      "max_abs_tilt": 0.07938862591981888,
+      "outcome": "landed",
+      "reward_ge_200": true
+    },
+    {
+      "seed": 1012,
+      "reward": 224.96821052676307,
+      "length": 393,
+      "main_fires": 203,
+      "side_fires": 55,
+      "max_abs_tilt": 0.08747100085020065,
+      "outcome": "landed",
+      "reward_ge_200": true
+    },
+    {
+      "seed": 1013,
+      "reward": 283.22442613498316,
+      "length": 384,
+      "main_fires": 189,
+      "side_fires": 92,
+      "max_abs_tilt": 0.3756229877471924,
+      "outcome": "landed",
+      "reward_ge_200": true
+    },
+    {
+      "seed": 1014,
+      "reward": 219.8567869372481,
+      "length": 412,
+      "main_fires": 205,
+      "side_fires": 59,
+      "max_abs_tilt": 0.09775999188423157,
+      "outcome": "landed",
+      "reward_ge_200": true
+    },
+    {
+      "seed": 1015,
+      "reward": 274.17289833074744,
+      "length": 388,
+      "main_fires": 189,
+      "side_fires": 86,
+      "max_abs_tilt": 0.2722497582435608,
+      "outcome": "landed",
+      "reward_ge_200": true
+    },
+    {
+      "seed": 1016,
+      "reward": 227.66818875154814,
+      "length": 396,
+      "main_fires": 195,
+      "side_fires": 58,
+      "max_abs_tilt": 0.1445908099412918,
+      "outcome": "landed",
+      "reward_ge_200": true
+    },
+    {
+      "seed": 1017,
+      "reward": 254.32774638169718,
+      "length": 387,
+      "main_fires": 186,
+      "side_fires": 70,
+      "max_abs_tilt": 0.1819884181022644,
+      "outcome": "landed",
+      "reward_ge_200": true
+    },
+    {
+      "seed": 1018,
+      "reward": 267.30047713401245,
+      "length": 420,
+      "main_fires": 202,
+      "side_fires": 61,
+      "max_abs_tilt": 0.24551650881767273,
+      "outcome": "landed",
+      "reward_ge_200": true
+    },
+    {
+      "seed": 1019,
+      "reward": 253.87998783219123,
+      "length": 377,
+      "main_fires": 198,
+      "side_fires": 54,
+      "max_abs_tilt": 0.13444320857524872,
+      "outcome": "landed",
+      "reward_ge_200": true
+    },
+    {
+      "seed": 1020,
+      "reward": 283.52628166960693,
+      "length": 423,
+      "main_fires": 207,
+      "side_fires": 63,
+      "max_abs_tilt": 0.27919915318489075,
+      "outcome": "landed",
+      "reward_ge_200": true
+    },
+    {
+      "seed": 1021,
+      "reward": 245.58444000275705,
+      "length": 432,
+      "main_fires": 202,
+      "side_fires": 70,
+      "max_abs_tilt": 0.04240451008081436,
+      "outcome": "landed",
+      "reward_ge_200": true
+    },
+    {
+      "seed": 1022,
+      "reward": 262.01200465289025,
+      "length": 383,
+      "main_fires": 188,
+      "side_fires": 81,
+      "max_abs_tilt": 0.19838233292102814,
+      "outcome": "landed",
+      "reward_ge_200": true
+    },
+    {
+      "seed": 1023,
+      "reward": 235.7030521262954,
+      "length": 383,
+      "main_fires": 195,
+      "side_fires": 50,
+      "max_abs_tilt": 0.1181376576423645,
+      "outcome": "landed",
+      "reward_ge_200": true
+    },
+    {
+      "seed": 1024,
+      "reward": 282.3756085620662,
+      "length": 388,
+      "main_fires": 184,
+      "side_fires": 84,
+      "max_abs_tilt": 0.31512364745140076,
+      "outcome": "landed",
+      "reward_ge_200": true
+    },
+    {
+      "seed": 1025,
+      "reward": 244.65285302221528,
+      "length": 416,
+      "main_fires": 203,
+      "side_fires": 74,
+      "max_abs_tilt": 0.07321181148290634,
+      "outcome": "landed",
+      "reward_ge_200": true
+    },
+    {
+      "seed": 1026,
+      "reward": 282.54144765689927,
+      "length": 338,
+      "main_fires": 179,
+      "side_fires": 82,
+      "max_abs_tilt": 0.4095264971256256,
+      "outcome": "landed",
+      "reward_ge_200": true
+    },
+    {
+      "seed": 1027,
+      "reward": 89.41122711818517,
+      "length": 1000,
+      "main_fires": 203,
+      "side_fires": 399,
+      "max_abs_tilt": 0.11993061006069183,
+      "outcome": "timeout",
+      "reward_ge_200": false
+    },
+    {
+      "seed": 1028,
+      "reward": 254.17004081905938,
+      "length": 410,
+      "main_fires": 206,
+      "side_fires": 49,
+      "max_abs_tilt": 0.19466280937194824,
+      "outcome": "landed",
+      "reward_ge_200": true
+    },
+    {
+      "seed": 1029,
+      "reward": 243.386369190918,
+      "length": 397,
+      "main_fires": 210,
+      "side_fires": 58,
+      "max_abs_tilt": 0.16987599432468414,
+      "outcome": "landed",
+      "reward_ge_200": true
+    },
+    {
+      "seed": 1030,
+      "reward": 247.66919516399577,
+      "length": 381,
+      "main_fires": 199,
+      "side_fires": 44,
+      "max_abs_tilt": 0.11289496719837189,
+      "outcome": "landed",
+      "reward_ge_200": true
+    },
+    {
+      "seed": 1031,
+      "reward": 248.0409614333534,
+      "length": 421,
+      "main_fires": 210,
+      "side_fires": 63,
+      "max_abs_tilt": 0.13624534010887146,
+      "outcome": "landed",
+      "reward_ge_200": true
+    },
+    {
+      "seed": 1032,
+      "reward": 271.45367079168994,
+      "length": 405,
+      "main_fires": 198,
+      "side_fires": 54,
+      "max_abs_tilt": 0.2539825737476349,
+      "outcome": "landed",
+      "reward_ge_200": true
+    },
+    {
+      "seed": 1033,
+      "reward": 250.69605418875608,
+      "length": 398,
+      "main_fires": 197,
+      "side_fires": 51,
+      "max_abs_tilt": 0.2150946408510208,
+      "outcome": "landed",
+      "reward_ge_200": true
+    },
+    {
+      "seed": 1034,
+      "reward": 245.24203613852578,
+      "length": 416,
+      "main_fires": 204,
+      "side_fires": 58,
+      "max_abs_tilt": 0.1272105872631073,
+      "outcome": "landed",
+      "reward_ge_200": true
+    },
+    {
+      "seed": 1035,
+      "reward": 235.41622144782548,
+      "length": 393,
+      "main_fires": 207,
+      "side_fires": 50,
+      "max_abs_tilt": 0.10355440527200699,
+      "outcome": "landed",
+      "reward_ge_200": true
+    },
+    {
+      "seed": 1036,
+      "reward": 239.53612731279813,
+      "length": 442,
+      "main_fires": 195,
+      "side_fires": 88,
+      "max_abs_tilt": 0.1381518542766571,
+      "outcome": "landed",
+      "reward_ge_200": true
+    },
+    {
+      "seed": 1037,
+      "reward": 284.2618376773451,
+      "length": 434,
+      "main_fires": 199,
+      "side_fires": 110,
+      "max_abs_tilt": 0.27986472845077515,
+      "outcome": "landed",
+      "reward_ge_200": true
+    },
+    {
+      "seed": 1038,
+      "reward": 254.51577245503194,
+      "length": 401,
+      "main_fires": 201,
+      "side_fires": 56,
+      "max_abs_tilt": 0.18853873014450073,
+      "outcome": "landed",
+      "reward_ge_200": true
+    },
+    {
+      "seed": 1039,
+      "reward": 257.963927307569,
+      "length": 410,
+      "main_fires": 199,
+      "side_fires": 55,
+      "max_abs_tilt": 0.21673324704170227,
+      "outcome": "landed",
+      "reward_ge_200": true
+    },
+    {
+      "seed": 1040,
+      "reward": 259.07144643287904,
+      "length": 380,
+      "main_fires": 196,
+      "side_fires": 62,
+      "max_abs_tilt": 0.19193273782730103,
+      "outcome": "landed",
+      "reward_ge_200": true
+    },
+    {
+      "seed": 1041,
+      "reward": 253.79182888606982,
+      "length": 416,
+      "main_fires": 210,
+      "side_fires": 63,
+      "max_abs_tilt": 0.17877984046936035,
+      "outcome": "landed",
+      "reward_ge_200": true
+    },
+    {
+      "seed": 1042,
+      "reward": 281.94734920128985,
+      "length": 342,
+      "main_fires": 182,
+      "side_fires": 77,
+      "max_abs_tilt": 0.44766032695770264,
+      "outcome": "landed",
+      "reward_ge_200": true
+    },
+    {
+      "seed": 1043,
+      "reward": 223.03395742496159,
+      "length": 386,
+      "main_fires": 194,
+      "side_fires": 51,
+      "max_abs_tilt": 0.05277450010180473,
+      "outcome": "landed",
+      "reward_ge_200": true
+    },
+    {
+      "seed": 1044,
+      "reward": 206.21315520933263,
+      "length": 397,
+      "main_fires": 193,
+      "side_fires": 56,
+      "max_abs_tilt": 0.07568864524364471,
+      "outcome": "landed",
+      "reward_ge_200": true
+    },
+    {
+      "seed": 1045,
+      "reward": 283.1646302752972,
+      "length": 433,
+      "main_fires": 225,
+      "side_fires": 64,
+      "max_abs_tilt": 0.287771999835968,
+      "outcome": "landed",
+      "reward_ge_200": true
+    },
+    {
+      "seed": 1046,
+      "reward": 240.95717162876542,
+      "length": 391,
+      "main_fires": 200,
+      "side_fires": 54,
+      "max_abs_tilt": 0.10740823298692703,
+      "outcome": "landed",
+      "reward_ge_200": true
+    },
+    {
+      "seed": 1047,
+      "reward": 277.34110989105307,
+      "length": 346,
+      "main_fires": 183,
+      "side_fires": 76,
+      "max_abs_tilt": 0.3463168442249298,
+      "outcome": "landed",
+      "reward_ge_200": true
+    },
+    {
+      "seed": 1048,
+      "reward": 270.8073186296794,
+      "length": 414,
+      "main_fires": 188,
+      "side_fires": 90,
+      "max_abs_tilt": 0.2329121083021164,
+      "outcome": "landed",
+      "reward_ge_200": true
+    },
+    {
+      "seed": 1049,
+      "reward": 256.46144749951713,
+      "length": 375,
+      "main_fires": 189,
+      "side_fires": 65,
+      "max_abs_tilt": 0.21485599875450134,
+      "outcome": "landed",
+      "reward_ge_200": true
+    },
+    {
+      "seed": 1050,
+      "reward": 226.431345085528,
+      "length": 390,
+      "main_fires": 200,
+      "side_fires": 53,
+      "max_abs_tilt": 0.08057279139757156,
+      "outcome": "landed",
+      "reward_ge_200": true
+    },
+    {
+      "seed": 1051,
+      "reward": 274.04310821776244,
+      "length": 416,
+      "main_fires": 214,
+      "side_fires": 52,
+      "max_abs_tilt": 0.26103439927101135,
+      "outcome": "landed",
+      "reward_ge_200": true
+    },
+    {
+      "seed": 1052,
+      "reward": 258.34992403270803,
+      "length": 439,
+      "main_fires": 201,
+      "side_fires": 63,
+      "max_abs_tilt": 0.1585146188735962,
+      "outcome": "landed",
+      "reward_ge_200": true
+    },
+    {
+      "seed": 1053,
+      "reward": 200.99768479780522,
+      "length": 389,
+      "main_fires": 196,
+      "side_fires": 63,
+      "max_abs_tilt": 0.07654385268688202,
+      "outcome": "landed",
+      "reward_ge_200": true
+    },
+    {
+      "seed": 1054,
+      "reward": 278.4305170016837,
+      "length": 358,
+      "main_fires": 181,
+      "side_fires": 79,
+      "max_abs_tilt": 0.3771063983440399,
+      "outcome": "landed",
+      "reward_ge_200": true
+    },
+    {
+      "seed": 1055,
+      "reward": 252.31829615210464,
+      "length": 415,
+      "main_fires": 188,
+      "side_fires": 83,
+      "max_abs_tilt": 0.15451151132583618,
+      "outcome": "landed",
+      "reward_ge_200": true
+    },
+    {
+      "seed": 1056,
+      "reward": 253.54802994398793,
+      "length": 374,
+      "main_fires": 201,
+      "side_fires": 55,
+      "max_abs_tilt": 0.20684707164764404,
+      "outcome": "landed",
+      "reward_ge_200": true
+    },
+    {
+      "seed": 1057,
+      "reward": 249.40442861655927,
+      "length": 419,
+      "main_fires": 214,
+      "side_fires": 62,
+      "max_abs_tilt": 0.16808028519153595,
+      "outcome": "landed",
+      "reward_ge_200": true
+    },
+    {
+      "seed": 1058,
+      "reward": 270.221850635583,
+      "length": 372,
+      "main_fires": 194,
+      "side_fires": 73,
+      "max_abs_tilt": 0.21444039046764374,
+      "outcome": "landed",
+      "reward_ge_200": true
+    },
+    {
+      "seed": 1059,
+      "reward": 252.940944013021,
+      "length": 416,
+      "main_fires": 212,
+      "side_fires": 70,
+      "max_abs_tilt": 0.18975569307804108,
+      "outcome": "landed",
+      "reward_ge_200": true
+    },
+    {
+      "seed": 1060,
+      "reward": 230.3594542156423,
+      "length": 377,
+      "main_fires": 192,
+      "side_fires": 78,
+      "max_abs_tilt": 0.08486421406269073,
+      "outcome": "landed",
+      "reward_ge_200": true
+    },
+    {
+      "seed": 1061,
+      "reward": 232.38139865778794,
+      "length": 417,
+      "main_fires": 207,
+      "side_fires": 68,
+      "max_abs_tilt": 0.07019779086112976,
+      "outcome": "landed",
+      "reward_ge_200": true
+    },
+    {
+      "seed": 1062,
+      "reward": 240.3050500763614,
+      "length": 392,
+      "main_fires": 199,
+      "side_fires": 48,
+      "max_abs_tilt": 0.14902542531490326,
+      "outcome": "landed",
+      "reward_ge_200": true
+    },
+    {
+      "seed": 1063,
+      "reward": 243.13668117734608,
+      "length": 436,
+      "main_fires": 192,
+      "side_fires": 66,
+      "max_abs_tilt": 0.11114051938056946,
+      "outcome": "landed",
+      "reward_ge_200": true
+    },
+    {
+      "seed": 1064,
+      "reward": 235.30415694377464,
+      "length": 398,
+      "main_fires": 195,
+      "side_fires": 64,
+      "max_abs_tilt": 0.12220540642738342,
+      "outcome": "landed",
+      "reward_ge_200": true
+    },
+    {
+      "seed": 1065,
+      "reward": 251.68435129864073,
+      "length": 387,
+      "main_fires": 187,
+      "side_fires": 70,
+      "max_abs_tilt": 0.17980928719043732,
+      "outcome": "landed",
+      "reward_ge_200": true
+    },
+    {
+      "seed": 1066,
+      "reward": 237.29873259899722,
+      "length": 403,
+      "main_fires": 196,
+      "side_fires": 79,
+      "max_abs_tilt": 0.07180719077587128,
+      "outcome": "landed",
+      "reward_ge_200": true
+    },
+    {
+      "seed": 1067,
+      "reward": 221.17152554283197,
+      "length": 375,
+      "main_fires": 206,
+      "side_fires": 48,
+      "max_abs_tilt": 0.07937534898519516,
+      "outcome": "landed",
+      "reward_ge_200": true
+    },
+    {
+      "seed": 1068,
+      "reward": 256.9872801683661,
+      "length": 396,
+      "main_fires": 192,
+      "side_fires": 92,
+      "max_abs_tilt": 0.1573662906885147,
+      "outcome": "landed",
+      "reward_ge_200": true
+    },
+    {
+      "seed": 1069,
+      "reward": 253.868802477362,
+      "length": 389,
+      "main_fires": 203,
+      "side_fires": 53,
+      "max_abs_tilt": 0.17500951886177063,
+      "outcome": "landed",
+      "reward_ge_200": true
+    },
+    {
+      "seed": 1070,
+      "reward": 259.49406992113995,
+      "length": 426,
+      "main_fires": 203,
+      "side_fires": 59,
+      "max_abs_tilt": 0.19862991571426392,
+      "outcome": "landed",
+      "reward_ge_200": true
+    },
+    {
+      "seed": 1071,
+      "reward": 273.0786376183288,
+      "length": 396,
+      "main_fires": 205,
+      "side_fires": 52,
+      "max_abs_tilt": 0.37024471163749695,
+      "outcome": "landed",
+      "reward_ge_200": true
+    },
+    {
+      "seed": 1072,
+      "reward": 245.78647323340746,
+      "length": 402,
+      "main_fires": 201,
+      "side_fires": 80,
+      "max_abs_tilt": 0.20115846395492554,
+      "outcome": "landed",
+      "reward_ge_200": true
+    },
+    {
+      "seed": 1073,
+      "reward": 271.01359116057296,
+      "length": 380,
+      "main_fires": 205,
+      "side_fires": 42,
+      "max_abs_tilt": 0.2310178279876709,
+      "outcome": "landed",
+      "reward_ge_200": true
+    },
+    {
+      "seed": 1074,
+      "reward": 244.4252565350292,
+      "length": 387,
+      "main_fires": 194,
+      "side_fires": 52,
+      "max_abs_tilt": 0.12073482573032379,
+      "outcome": "landed",
+      "reward_ge_200": true
+    },
+    {
+      "seed": 1075,
+      "reward": 228.45405952109326,
+      "length": 395,
+      "main_fires": 194,
+      "side_fires": 61,
+      "max_abs_tilt": 0.10895660519599915,
+      "outcome": "landed",
+      "reward_ge_200": true
+    },
+    {
+      "seed": 1076,
+      "reward": 232.11457141207555,
+      "length": 404,
+      "main_fires": 201,
+      "side_fires": 81,
+      "max_abs_tilt": 0.08968402445316315,
+      "outcome": "landed",
+      "reward_ge_200": true
+    },
+    {
+      "seed": 1077,
+      "reward": 207.14082541162088,
+      "length": 377,
+      "main_fires": 196,
+      "side_fires": 59,
+      "max_abs_tilt": 0.06952740997076035,
+      "outcome": "landed",
+      "reward_ge_200": true
+    },
+    {
+      "seed": 1078,
+      "reward": 240.6994261422037,
+      "length": 446,
+      "main_fires": 184,
+      "side_fires": 63,
+      "max_abs_tilt": 0.194360613822937,
+      "outcome": "landed",
+      "reward_ge_200": true
+    },
+    {
+      "seed": 1079,
+      "reward": 234.00983552408678,
+      "length": 366,
+      "main_fires": 197,
+      "side_fires": 59,
+      "max_abs_tilt": 0.08133599907159805,
+      "outcome": "landed",
+      "reward_ge_200": true
+    },
+    {
+      "seed": 1080,
+      "reward": 280.877677359616,
+      "length": 336,
+      "main_fires": 177,
+      "side_fires": 69,
+      "max_abs_tilt": 0.3769553005695343,
+      "outcome": "landed",
+      "reward_ge_200": true
+    },
+    {
+      "seed": 1081,
+      "reward": 256.8900571723217,
+      "length": 373,
+      "main_fires": 193,
+      "side_fires": 79,
+      "max_abs_tilt": 0.2270996868610382,
+      "outcome": "landed",
+      "reward_ge_200": true
+    },
+    {
+      "seed": 1082,
+      "reward": 241.08091293677444,
+      "length": 398,
+      "main_fires": 196,
+      "side_fires": 44,
+      "max_abs_tilt": 0.14032576978206635,
+      "outcome": "landed",
+      "reward_ge_200": true
+    },
+    {
+      "seed": 1083,
+      "reward": 214.3910374891259,
+      "length": 398,
+      "main_fires": 200,
+      "side_fires": 63,
+      "max_abs_tilt": 0.06723397970199585,
+      "outcome": "landed",
+      "reward_ge_200": true
+    },
+    {
+      "seed": 1084,
+      "reward": 238.32985363720124,
+      "length": 365,
+      "main_fires": 199,
+      "side_fires": 41,
+      "max_abs_tilt": 0.0744156539440155,
+      "outcome": "landed",
+      "reward_ge_200": true
+    },
+    {
+      "seed": 1085,
+      "reward": 241.52514693395324,
+      "length": 393,
+      "main_fires": 199,
+      "side_fires": 52,
+      "max_abs_tilt": 0.15007472038269043,
+      "outcome": "landed",
+      "reward_ge_200": true
+    },
+    {
+      "seed": 1086,
+      "reward": 227.20405178229313,
+      "length": 386,
+      "main_fires": 199,
+      "side_fires": 51,
+      "max_abs_tilt": 0.10899001359939575,
+      "outcome": "landed",
+      "reward_ge_200": true
+    },
+    {
+      "seed": 1087,
+      "reward": 255.0916438890132,
+      "length": 433,
+      "main_fires": 208,
+      "side_fires": 61,
+      "max_abs_tilt": 0.16061349213123322,
+      "outcome": "landed",
+      "reward_ge_200": true
+    },
+    {
+      "seed": 1088,
+      "reward": 211.28509328582322,
+      "length": 400,
+      "main_fires": 200,
+      "side_fires": 58,
+      "max_abs_tilt": 0.06180272996425629,
+      "outcome": "landed",
+      "reward_ge_200": true
+    },
+    {
+      "seed": 1089,
+      "reward": 263.146060865375,
+      "length": 380,
+      "main_fires": 186,
+      "side_fires": 89,
+      "max_abs_tilt": 0.35169994831085205,
+      "outcome": "landed",
+      "reward_ge_200": true
+    },
+    {
+      "seed": 1090,
+      "reward": 202.48634878717445,
+      "length": 389,
+      "main_fires": 200,
+      "side_fires": 55,
+      "max_abs_tilt": 0.04782284051179886,
+      "outcome": "landed",
+      "reward_ge_200": true
+    },
+    {
+      "seed": 1091,
+      "reward": 217.3478534271967,
+      "length": 392,
+      "main_fires": 194,
+      "side_fires": 60,
+      "max_abs_tilt": 0.04597869887948036,
+      "outcome": "landed",
+      "reward_ge_200": true
+    },
+    {
+      "seed": 1092,
+      "reward": 227.34067041772417,
+      "length": 378,
+      "main_fires": 199,
+      "side_fires": 65,
+      "max_abs_tilt": 0.05494245886802673,
+      "outcome": "landed",
+      "reward_ge_200": true
+    },
+    {
+      "seed": 1093,
+      "reward": 204.57012437500646,
+      "length": 386,
+      "main_fires": 197,
+      "side_fires": 59,
+      "max_abs_tilt": 0.08435320854187012,
+      "outcome": "landed",
+      "reward_ge_200": true
+    },
+    {
+      "seed": 1094,
+      "reward": 248.74674926240368,
+      "length": 415,
+      "main_fires": 204,
+      "side_fires": 65,
+      "max_abs_tilt": 0.19970354437828064,
+      "outcome": "landed",
+      "reward_ge_200": true
+    },
+    {
+      "seed": 1095,
+      "reward": 232.40174771343032,
+      "length": 411,
+      "main_fires": 203,
+      "side_fires": 59,
+      "max_abs_tilt": 0.051504410803318024,
+      "outcome": "landed",
+      "reward_ge_200": true
+    },
+    {
+      "seed": 1096,
+      "reward": 248.1022781293066,
+      "length": 398,
+      "main_fires": 203,
+      "side_fires": 54,
+      "max_abs_tilt": 0.16972847282886505,
+      "outcome": "landed",
+      "reward_ge_200": true
+    },
+    {
+      "seed": 1097,
+      "reward": 243.78893489585917,
+      "length": 374,
+      "main_fires": 214,
+      "side_fires": 38,
+      "max_abs_tilt": 0.04251718893647194,
+      "outcome": "landed",
+      "reward_ge_200": true
+    },
+    {
+      "seed": 1098,
+      "reward": 248.9758939883474,
+      "length": 389,
+      "main_fires": 200,
+      "side_fires": 48,
+      "max_abs_tilt": 0.2043680101633072,
+      "outcome": "landed",
+      "reward_ge_200": true
+    },
+    {
+      "seed": 1099,
+      "reward": 230.20649204404614,
+      "length": 417,
+      "main_fires": 199,
+      "side_fires": 71,
+      "max_abs_tilt": 0.06312237679958344,
+      "outcome": "landed",
+      "reward_ge_200": true
+    }
+  ],
+  "mean_reward": 245.92553050425852,
+  "reward_std": 26.01442487690569,
+  "reward_ci95": [
+    240.79850127302544,
+    250.64161504359603
+  ],
+  "landing_rate": 0.99,
+  "solved_episode_rate": 0.99,
+  "landing_ci95": [
+    0.9455138038212967,
+    0.9982325679358592
+  ],
+  "environment": "LunarLander-v3",
+  "landing_interval_method": "Wilson score 95%",
+  "policy_seed": 7,
+  "policy_name": "linear"
+}

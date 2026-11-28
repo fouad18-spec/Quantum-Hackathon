@@ -1,0 +1,57 @@
+{
+  "quantum": {
+    "fault_amplitude_normalized_delta_v": 0.028,
+    "mean_reward": 231.6745553266265,
+    "landing_rate": 1.0,
+    "episodes": [
+      {
+        "seed": 6000,
+        "reward": 233.890804978741,
+        "length": 470,
+        "outcome": "landed"
+      },
+      {
+        "seed": 6001,
+        "reward": 252.2694686764949,
+        "length": 517,
+        "outcome": "landed"
+      },
+      {
+        "seed": 6002,
+        "reward": 243.05188362981866,
+        "length": 483,
+        "outcome": "landed"
+      },
+      {
+        "seed": 6003,
+        "reward": 245.01876762644204,
+        "length": 594,
+        "outcome": "landed"
+      },
+      {
+        "seed": 6004,
+        "reward": 241.9121166269663,
+        "length": 468,
+        "outcome": "landed"
+      },
+      {
+        "seed": 6005,
+        "reward": 198.39174792666753,
+        "length": 502,
+        "outcome": "landed"
+      },
+      {
+        "seed": 6006,
+        "reward": 209.66301968873174,
+        "length": 485,
+        "outcome": "landed"
+      },
+      {
+        "seed": 6007,
+        "reward": 229.1986334591496,
+        "length": 465,
+        "outcome": "landed"
+      }
+    ]
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "candidate": "burn_s0.4",
+  "strength": 0.4,
+  "copies": 4,
+  "columns": [
+    1,
+    3
+  ],
+  "training": "Same fixed 1635 public burn/coast examples, no further fit",
+  "confirmation": "Original test episodes, not previously used in this sensor search",
+  "flight_protocol": {
+    "first_look": 32,
+    "max_episodes": 100,
+    "start_seed": 5000,
+    "alpha_per_look": 0.025,
+    "comparison": "Frozen quantum controller vs learned-dynamics classical observer",
+    "stop": "Stop for a clear failure or a two-sided paired exact sign-test p<.025 with positive reward difference. Otherwise extend to at most 100 episodes."
+  }
+}

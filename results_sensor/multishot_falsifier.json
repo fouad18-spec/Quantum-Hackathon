@@ -1,0 +1,47 @@
+{
+  "config": {
+    "shots_per_decision": 8,
+    "sensing_qubits": 8,
+    "total_signal_interactions": 64,
+    "model": "Both receive the same HGB training budget and eight noisy realizations per training state",
+    "classical": "Independent X-basis Ramsey readings; HGB directly classifies the four observed count frequencies",
+    "quantum": "Frozen balanced joint measurement; HGB classifies its four observed outcome frequencies"
+  },
+  "scores": {
+    "quantum": [
+      {
+        "seed": 101,
+        "accuracy": 0.63525390625,
+        "macro_f1": 0.38843440503913385
+      },
+      {
+        "seed": 102,
+        "accuracy": 0.64306640625,
+        "macro_f1": 0.39694579741694014
+      },
+      {
+        "seed": 103,
+        "accuracy": 0.64404296875,
+        "macro_f1": 0.4146350116951027
+      }
+    ],
+    "classical": [
+      {
+        "seed": 101,
+        "accuracy": 0.64013671875,
+        "macro_f1": 0.4367885783657181
+      },
+      {
+        "seed": 102,
+        "accuracy": 0.642578125,
+        "macro_f1": 0.4450558033519078
+      },
+      {
+        "seed": 103,
+        "accuracy": 0.64013671875,
+        "macro_f1": 0.4371795622615674
+      }
+    ]
+  },
+  "mean_accuracy_gap": -0.00016276041666674068
+}
